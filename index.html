@@ -1,0 +1,1210 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>YOUSSEFMSD EDUCATION – منصة تعليمية عالمية</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;800;900&family=Tajawal:wght@400;500;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0e23;--ink:#eef1ff;--mut:#9aa3cf;--card:rgba(255,255,255,.06);--line:rgba(255,255,255,.12);--acc:#34d399;--acc2:#8b5cf6;--gold:#fbbf24;--r:22px}
+@media (prefers-color-scheme:light){:root{--bg:#f4f6ff;--ink:#12163a;--mut:#575e8d;--card:rgba(255,255,255,.8);--line:rgba(18,22,58,.12)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:Tajawal,Tahoma,sans-serif;line-height:1.8;background:var(--bg);
+ background-image:radial-gradient(60% 40% at 85% -5%,color-mix(in srgb,var(--acc2) 40%,transparent),transparent),radial-gradient(50% 40% at 5% 10%,color-mix(in srgb,var(--acc) 28%,transparent),transparent);background-attachment:fixed}
+button{font:inherit;cursor:pointer}:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+h1,h2,h3,.logo{font-family:Cairo,Tajawal,sans-serif}
+header{position:sticky;top:12px;z-index:20;display:flex;gap:10px;align-items:center;margin:12px auto 0;max-width:1100px;width:calc(100% - 24px);padding:8px 16px;border-radius:99px;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(18px)}
+.logo{background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent;cursor:pointer;margin-inline-end:auto;font-weight:900}
+#q{flex:1;max-width:300px;padding:8px 16px;border-radius:99px;border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit}
+.btn{border:0;border-radius:99px;padding:8px 18px;background:linear-gradient(135deg,var(--acc2),var(--acc));color:#fff;font-weight:800;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px -10px var(--acc2)}
+.btn.g{background:var(--gold);color:#2a1c00}.btn.o{background:transparent;color:var(--ink);border:1px solid var(--line)}
+#usr{display:flex;align-items:center;gap:8px;font-size:.9rem}#usr img{width:30px;height:30px;border-radius:50%}
+main{max-width:1100px;margin:auto;padding:22px}
+.crumbs{display:flex;flex-wrap:wrap;gap:6px;color:var(--mut);margin-bottom:14px}.crumbs a{cursor:pointer;text-decoration:underline}
+.hero{padding:56px 0 30px}
+.hero h1{font-size:clamp(2.3rem,6.5vw,4.8rem);line-height:1.15;margin:0 0 12px;font-weight:900;background:linear-gradient(100deg,var(--ink),var(--acc) 60%,var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:60ch;color:var(--mut);font-size:1.1rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;cursor:pointer;backdrop-filter:blur(10px);transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s}
+.card:hover{transform:translateY(-8px) scale(1.01);border-color:var(--c,var(--acc));box-shadow:0 22px 44px -22px var(--c,var(--acc))}
+.card .art{height:150px;display:grid;place-items:center;background:linear-gradient(135deg,var(--c),color-mix(in srgb,var(--c) 40%,#000));color:#fff;font-size:3.6rem;position:relative;overflow:hidden}
+.card .art svg{position:absolute;inset:0;width:100%;height:100%;opacity:.25}
+.card .b{padding:14px 16px}.card h3{margin:0 0 4px}.card small{color:var(--mut)}
+.tag{display:inline-block;padding:1px 10px;border-radius:99px;font-size:.78rem;font-weight:800;background:var(--gold);color:#2a1c00}.tag.f{background:var(--acc);color:#04261a}
+.lesson{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px 28px;backdrop-filter:blur(10px)}
+.lesson h2{font-size:2rem;margin:0 0 8px}.lesson h4{margin:22px 0 6px;color:var(--acc)}.lesson ol{padding-inline-start:22px}
+.ex{background:rgba(255,255,255,.05);border-inline-start:4px solid var(--gold);padding:10px 14px;border-radius:12px;margin:8px 0}
+.sum{background:linear-gradient(135deg,var(--acc2),var(--acc));color:#fff;padding:14px 18px;border-radius:16px;font-weight:500}
+.fig{background:rgba(255,255,255,.05);border-radius:16px;padding:10px;text-align:center}
+.vid a{display:inline-block;margin:4px 0 4px 8px;padding:6px 14px;border-radius:99px;background:var(--acc);color:#04261a;text-decoration:none;font-weight:800}
+.lock{text-align:center;padding:40px 20px;border:2px dashed var(--gold);border-radius:var(--r)}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:16px}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;text-align:center}
+.plan.best{border:2px solid var(--gold);box-shadow:0 0 40px -14px var(--gold)}.plan .p{font-size:2.1rem;font-weight:900}.plan ul{list-style:none;padding:0;color:var(--mut)}
+dialog{border:1px solid var(--line);border-radius:var(--r);background:var(--bg);color:var(--ink);max-width:420px;width:92%;padding:24px}dialog::backdrop{background:#000a}
+input,textarea,select{width:100%;padding:8px 12px;margin:4px 0 10px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.05);color:var(--ink);font:inherit}
+select option{color:#000}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:18px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px}.stat b{font-size:1.8rem;display:block}
+table{width:100%;border-collapse:collapse}td,th{padding:6px 8px;border-bottom:1px solid var(--line);text-align:start}
+.view{animation:in .5s ease both}@keyframes in{from{opacity:0;transform:translateY(16px)}}
+#login{position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:20px;background:var(--bg);background-image:radial-gradient(60% 50% at 80% 0,color-mix(in srgb,var(--acc2) 45%,transparent),transparent),radial-gradient(50% 50% at 10% 100%,color-mix(in srgb,var(--acc) 35%,transparent),transparent)}
+#login .box{max-width:420px;width:100%;text-align:center;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:34px 26px;backdrop-filter:blur(20px)}
+#login h1{font-size:1.6rem;margin:6px 0}#login p{color:var(--mut)}#gbtn{display:flex;justify-content:center;margin:18px 0;min-height:44px}
+
+.hero2{position:relative;text-align:center;padding:70px 10px 50px;overflow:hidden}
+.orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:.55;animation:float 9s ease-in-out infinite;pointer-events:none}
+.o1{width:300px;height:300px;background:var(--acc2);top:-60px;inset-inline-start:-40px}.o2{width:260px;height:260px;background:var(--acc);bottom:-40px;inset-inline-end:0;animation-delay:-4s}
+@keyframes float{50%{transform:translate(30px,-28px) scale(1.1)}}
+.pill{display:inline-block;padding:4px 16px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--gold);font-weight:800;margin-bottom:16px}
+.hero2 h1{position:relative;font-size:clamp(2.4rem,7vw,5.4rem);line-height:1.12;margin:0 0 14px;font-weight:900}
+.hero2 h1 em{font-style:normal;background:linear-gradient(100deg,var(--gold),var(--acc),var(--acc2),var(--gold));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:300% 0}}
+.hero2 p{position:relative;max-width:62ch;margin:0 auto 22px;color:var(--mut);font-size:1.15rem}
+.cta{position:relative;display:flex;gap:10px;justify-content:center;flex-wrap:wrap}.cta .btn{padding:12px 28px;font-size:1.05rem}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:10px 0 40px}
+.strip div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;text-align:center}.strip b{display:block;font-size:2.3rem;font-family:Cairo;font-weight:900;color:var(--acc)}
+.sec{margin:46px 0 16px;font-size:clamp(1.6rem,4vw,2.4rem);font-weight:900}.sec small{display:block;font-size:1rem;color:var(--mut);font-weight:400}
+.steps,.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.st,.ft{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px;transition:transform .3s,border-color .3s}.st:hover,.ft:hover{transform:translateY(-5px);border-color:var(--acc)}
+.st i{font-style:normal;display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:linear-gradient(135deg,var(--acc2),var(--acc));font-weight:900;margin-bottom:10px;color:#fff}
+.ft .ic{font-size:2rem}.ft h3,.st h3{margin:6px 0 2px}.ft p,.st p{margin:0;color:var(--mut)}
+.band{margin:50px 0 20px;text-align:center;padding:40px 20px;border-radius:30px;background:linear-gradient(135deg,color-mix(in srgb,var(--acc2) 70%,#000),color-mix(in srgb,var(--acc) 60%,#000));color:#fff}
+.band h2{margin:0 0 8px;font-size:2rem}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .7s,transform .7s}.rv.in2{opacity:1;transform:none}
+#login[hidden]{display:none}
+#login{align-items:stretch}
+#login .wrap{margin:auto;display:grid;grid-template-columns:1fr 1fr;max-width:860px;width:100%;border-radius:30px;overflow:hidden;border:1px solid var(--line);background:var(--card);backdrop-filter:blur(22px)}
+#login .brand{padding:36px 30px;background:linear-gradient(160deg,var(--acc2),color-mix(in srgb,var(--acc) 70%,#000));color:#fff;text-align:start}
+#login .brand h2{font-size:1.9rem;line-height:1.3;margin:10px 0}#login .brand li{margin:6px 0}#login .brand ul{padding-inline-start:20px}
+#login .form{padding:36px 28px;text-align:center}
+.soc{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:11px;border-radius:99px;border:0;font-weight:800;margin:8px 0;color:#fff}
+.soc.fb{background:#1877f2}.soc.gg{background:#fff;color:#1f1f1f}.soc:hover{filter:brightness(1.1)}
+.or{display:flex;align-items:center;gap:10px;color:var(--mut);margin:12px 0}.or:before,.or:after{content:"";flex:1;height:1px;background:var(--line)}
+@media (max-width:700px){#login .wrap{grid-template-columns:1fr}#login .brand{display:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo" dir="ltr" style="font-family:Tajawal,sans-serif;font-weight:800;letter-spacing:.04em;font-size:1.25rem" onclick="go([])">YOUSSEFMSD EDUCATION</div>
+  <input id="q" type="search" placeholder="ابحث عن درس أو مادة…" aria-label="بحث">
+  <span id="usr"></span><button class="btn o" id="planBtn" onclick="showPlans()">الاشتراكات</button>
+  <button class="btn g" onclick="adminView()">لوحة الإدارة</button>
+</header>
+<main id="app"></main>
+<dialog id="sdlg"><div id="sbody"></div><button class="btn o" onclick="sdlg.close()">حسناً</button></dialog>
+<div id="login" hidden><div class="wrap">
+ <div class="brand"><div class="logo" dir="ltr" style="color:#fff;-webkit-text-fill-color:#fff;font-size:1.1rem">YOUSSEFMSD EDUCATION</div>
+  <h2>ادخل إلى مدرستك الأسطورية</h2>
+  <ul><li>أربعة برامج تعليمية في مكان واحد</li><li>حفظ تقدّمك واشتراكك على كل أجهزتك</li><li>دروس مفصّلة مع رسوم وفيديوهات</li></ul></div>
+ <div class="form"><h1 style="margin:0 0 4px">تسجيل الدخول</h1><p style="color:var(--mut);margin:0 0 14px">اختر الطريقة الأسهل لك</p>
+  <button class="soc gg" onclick="gLogin()"><svg width="20" height="20" viewBox="0 0 48 48"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.5 5.4 2.6 13.2l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z"/><path fill="#4285F4" d="M46.5 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.7c-.6 3-2.2 5.5-4.7 7.2l7.6 5.9c4.4-4.1 6.9-10.1 6.9-17.6z"/><path fill="#FBBC05" d="M10.5 28.7a14.5 14.5 0 0 1 0-9.4l-7.9-6.1a24 24 0 0 0 0 21.6l7.9-6.1z"/><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.6-5.9c-2.1 1.4-4.9 2.3-8.3 2.3-6.3 0-11.6-4.1-13.5-9.8l-7.9 6.1C6.5 42.6 14.6 48 24 48z"/></svg>المتابعة عبر Google</button>
+  <button class="soc fb" onclick="fbLogin()"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg>المتابعة عبر Facebook</button>
+  <div class="or">أو</div>
+  <input id="lname" placeholder="الاسم" autocomplete="name"><input id="lmail" type="email" placeholder="البريد الإلكتروني" autocomplete="email">
+  <button class="btn" style="width:100%" onclick="localAcc()">إنشاء حساب على هذا الجهاز</button>
+  <button class="btn o" style="width:100%;margin-top:8px" onclick="guest()">متابعة كضيف</button>
+  <p id="gnote" style="font-size:.82rem;color:var(--mut);margin-top:12px"></p></div>
+</div></div>
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script async defer crossorigin="anonymous" src="https://connect.facebook.net/ar_AR/sdk.js"></script>
+
+<dialog id="pay">
+  <h3 id="payT">الدفع</h3>
+  <label>الاسم على البطاقة<input id="cn" autocomplete="cc-name"></label>
+  <label>رقم البطاقة<input id="cc" inputmode="numeric" placeholder="0000 0000 0000 0000" autocomplete="cc-number"></label>
+  <div style="display:flex;gap:8px"><input id="ce" placeholder="MM/YY"><input id="cv" placeholder="CVC"></div>
+  <p id="payMsg" style="color:var(--mut);font-size:.85rem">وضع تجريبي: لا يتم خصم أي مبلغ. اربط بوابة حقيقية (Stripe / Konnect / Flouci) في دالة <code>charge()</code>.</p>
+  <button class="btn g" onclick="charge()">ادفع الآن</button>
+  <button class="btn o" onclick="pay.close()">إلغاء</button>
+</dialog>
+
+<script>
+/* ===================== 1) بنية البيانات ===================== */
+const PLANS=[
+ {id:"free",name:"مجاني",price:0,per:"",perks:["كل الدروس الأساسية مجاناً","الأمثلة والملخصات والرسوم","البحث والتصفح الكامل"]},
+ {id:"month",name:"شهري",price:9,per:"/شهر",perks:["الشرح الموسّع لكل الدروس","الفيديوهات المنتقاة","إلغاء في أي وقت"]},
+ {id:"year",name:"سنوي",price:79,per:"/سنة",best:1,perks:["كل مزايا الشهري","وفّر 27%","تحديثات المحتوى الجديدة"]},
+ {id:"full",name:"وصول كامل",price:199,per:" مرة واحدة",perks:["وصول دائم لكل البرامج الأربعة","كل السنوات والمواد"]}
+];
+const rng=(a,b)=>Array.from({length:b-a+1},(_,i)=>a+i);
+const mk=(pre,names)=>names.map(n=>({name:n,subjects:[]}));
+const DATA={
+ tn:{name:"البرنامج التونسي",icon:"🇹🇳",c:"#c4283c",sub:"من الابتدائي إلى البكالوريا",
+  groups:[
+   {g:"الابتدائي",levels:rng(1,6).map(n=>"السنة "+n+" ابتدائي")},
+   {g:"الإعدادي",levels:["السابعة أساسي","الثامنة أساسي","التاسعة أساسي"]},
+   {g:"الثانوي",levels:["الأولى ثانوي (جذع مشترك)","الثانية ثانوي","الثالثة ثانوي","البكالوريا (رياضيات · علوم تجريبية · اقتصاد وتصرف · تقنية · إعلامية · آداب)"]}]},
+ uk:{name:"البرنامج البريطاني",icon:"🇬🇧",c:"#1f3d8a",sub:"Key Stage 1 → A-Level",
+  groups:[{g:"Primary",levels:["Reception",...rng(1,6).map(n=>"Year "+n)]},{g:"Secondary",levels:rng(7,11).map(n=>"Year "+n+(n==11?" (GCSE)":""))},{g:"Sixth Form",levels:["Year 12 (AS)","Year 13 (A-Level)"]}]},
+ fr:{name:"البرنامج الفرنسي",icon:"🇫🇷",c:"#2a5db0",sub:"CP → Baccalauréat",
+  groups:[{g:"École",levels:["CP","CE1","CE2","CM1","CM2"]},{g:"Collège",levels:["6e","5e","4e","3e"]},{g:"Lycée",levels:["Seconde","Première","Terminale (Bac)"]}]},
+ us:{name:"البرنامج الأمريكي",icon:"🇺🇸",c:"#b0381f",sub:"Elementary → High School",
+  groups:[{g:"Elementary",levels:["Kindergarten",...rng(1,5).map(n=>"Grade "+n)]},{g:"Middle School",levels:rng(6,8).map(n=>"Grade "+n)},{g:"High School",levels:rng(9,12).map(n=>"Grade "+n)}]}
+};
+/* المواد: الدروس مدرجة كاملة أدناه لأول سنة ومادة (تونس · السنة 1 ابتدائي · الرياضيات) */
+const SUBJ_TN1=[{id:"math",name:"الرياضيات",icon:"➕",lessons:[
+ {id:"l1",t:"الأعداد من 1 إلى 10",free:1,diagram:"count",
+  steps:["نعدّ الأشياء بالترتيب: واحد، اثنان، ثلاثة… دون أن نعدّ الشيء نفسه مرتين.","نكتب كل عدد بالرقم: 1 2 3 4 5 6 7 8 9 10.","كل عدد أكبر من الذي قبله بواحد.","نقارن بين عددين: العدد الأبعد في العدّ هو الأكبر."],
+  ex:["عدّ 4 أقلام ثم اكتب العدد 4.","أيّهما أكبر: 7 أم 5؟ الجواب: 7."],
+  sum:"عدّ بالترتيب، اكتب الرقم، وقارن بين الأعداد.",
+  videos:[["فيديو: تعلّم الأعداد","https://www.youtube.com/results?search_query=تعلم+الأعداد+من+1+إلى+10+للأطفال"]]},
+ {id:"l2",t:"الجمع (حتى 10)",diagram:"add",
+  steps:["الجمع يعني ضمّ مجموعتين لنعرف العدد الكلي.","نرمز له بالعلامة + والنتيجة تأتي بعد العلامة =.","نبدأ من العدد الأكبر ونعدّ تصاعدياً: 5 + 2 → 6، 7.","نغيّر الترتيب فلا تتغير النتيجة: 3 + 4 = 4 + 3."],
+  ex:["3 + 2 = 5","6 + 4 = 10"],
+  sum:"الجمع ضمّ مجموعتين، والنتيجة لا تتغير بتبديل الترتيب.",
+  videos:[["فيديو: الجمع للصغار","https://www.youtube.com/results?search_query=الجمع+للأطفال+السنة+الأولى+ابتدائي"]]},
+ {id:"l3",t:"الأشكال الهندسية الأولى",diagram:"shapes",
+  steps:["المربع له 4 أضلاع متساوية و4 زوايا.","المثلث له 3 أضلاع و3 زوايا.","الدائرة ليس لها أضلاع ولا زوايا.","المستطيل له 4 أضلاع، كل ضلعين متقابلين متساويان."],
+  ex:["اذكر شكل العجلة: دائرة.","اذكر شكل النافذة: مستطيل."],
+  sum:"نتعرّف الشكل بعدد أضلاعه وزواياه.",
+  videos:[["فيديو: الأشكال الهندسية","https://www.youtube.com/results?search_query=الأشكال+الهندسية+للأطفال+بالعربية"]]}
+]}];
+
+/* ===================== 2) الرسوم التوضيحية المولّدة ===================== */
+const DIAG={
+ count:()=>`<svg viewBox="0 0 440 90" width="100%" role="img" aria-label="عدّ من 1 إلى 10">${rng(1,10).map(i=>`<circle cx="${i*40}" cy="34" r="14" fill="#0fa3a3"/><text x="${i*40}" y="40" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">${i}</text><text x="${i*40}" y="78" text-anchor="middle" fill="currentColor" font-size="12">${["","واحد","اثنان","ثلاثة","أربعة","خمسة","ستة","سبعة","ثمانية","تسعة","عشرة"][i]}</text>`).join("")}</svg>`,
+ add:()=>`<svg viewBox="0 0 400 100" width="100%" role="img" aria-label="3 + 2 = 5">${rng(0,2).map(i=>`<rect x="${20+i*30}" y="30" width="24" height="24" rx="5" fill="#f2b134"/>`).join("")}<text x="125" y="50" font-size="28" fill="currentColor">+</text>${rng(0,1).map(i=>`<rect x="${150+i*30}" y="30" width="24" height="24" rx="5" fill="#0fa3a3"/>`).join("")}<text x="225" y="50" font-size="28" fill="currentColor">=</text>${rng(0,4).map(i=>`<rect x="${255+i*28}" y="30" width="22" height="22" rx="5" fill="#c4283c"/>`).join("")}<text x="200" y="90" text-anchor="middle" font-size="16" fill="currentColor">3 + 2 = 5</text></svg>`,
+ shapes:()=>`<svg viewBox="0 0 440 120" width="100%" role="img" aria-label="مربع ومثلث ودائرة ومستطيل"><rect x="20" y="20" width="60" height="60" fill="#0fa3a3"/><polygon points="140,80 170,20 200,80" fill="#f2b134"/><circle cx="260" cy="50" r="32" fill="#c4283c"/><rect x="320" y="30" width="90" height="50" fill="#5b4bd6"/><g font-size="13" fill="currentColor" text-anchor="middle"><text x="50" y="105">مربع</text><text x="170" y="105">مثلث</text><text x="260" y="105">دائرة</text><text x="365" y="105">مستطيل</text></g></svg>`
+};
+const pat=c=>`<svg viewBox="0 0 200 150"><g fill="none" stroke="#fff" stroke-width="2">${rng(0,6).map(i=>`<circle cx="${20+i*28}" cy="${i%2?40:100}" r="${14+i*3}"/>`).join("")}</g></svg>`;
+
+/* ===================== 3) الحالة والتخزين ===================== */
+let S={plan:"free",sales:[],extra:{}};
+try{Object.assign(S,JSON.parse(localStorage.getItem("acad")||"{}"))}catch(e){}
+const save=()=>{try{localStorage.setItem("acad",JSON.stringify(S))}catch(e){}};
+let path=[],pending=null;
+const $=s=>document.querySelector(s),app=$("#app");
+const SUBJ={
+ tn:[["العربية","الرياضيات","الفرنسية","الإيقاظ العلمي","التربية الإسلامية","التربية المدنية"],["العربية","الرياضيات","الفرنسية","الإنجليزية","علوم الحياة والأرض","الفيزياء","التاريخ","الجغرافيا","الإعلامية","التربية الإسلامية"],["العربية","الرياضيات","الفرنسية","الإنجليزية","الفيزياء","علوم الحياة والأرض","التاريخ والجغرافيا","الفلسفة","الإعلامية"]],
+ uk:[["English","Maths","Science","History","Geography","Computing"],["English","Maths","Science","History","Geography","Computing","Modern Languages"],["Maths","Further Maths","Physics","Chemistry","Biology","English Literature","Economics"]],
+ fr:[["Français","Mathématiques","Questionner le monde","Anglais","EPS"],["Français","Mathématiques","Histoire-Géographie","SVT","Physique-Chimie","Anglais","Technologie"],["Français","Mathématiques","Histoire-Géographie","SVT","Physique-Chimie","Anglais","Philosophie","SES"]],
+ us:[["English Language Arts","Math","Science","Social Studies"],["English Language Arts","Math","Science","Social Studies"],["English","Algebra / Geometry / Calculus","Biology / Chemistry / Physics","US History","Government & Economics"]]};
+const ICONS={"العربية":"📖","الرياضيات":"➕","Maths":"➕","Math":"➕","Mathématiques":"➕","Science":"🔬","SVT":"🧬","الفيزياء":"⚛️","Physics":"⚛️","Chemistry":"🧪","Biology":"🧬"};
+DIAG.letters=()=>`<svg viewBox="0 0 440 110" width="100%" role="img" aria-label="الحروف والحركات"><g font-size="44" fill="currentColor" text-anchor="middle"><text x="60" y="55">أ</text><text x="140" y="55">ب</text><text x="220" y="55">ت</text><text x="300" y="55">ث</text></g><g font-size="34" fill="#c4283c" text-anchor="middle"><text x="140" y="100">بَ</text><text x="220" y="100">بُ</text><text x="300" y="100">بِ</text></g><g font-size="12" fill="currentColor" text-anchor="middle"><text x="400" y="100">فتحة · ضمة · كسرة</text></g></svg>`;
+const ARAB1={id:"ar",name:"العربية",icon:"📖",lessons:[
+ {id:"a1",t:"الحروف الهجائية (أ ب ت ث)",free:1,diagram:"letters",
+  steps:["اللغة العربية فيها 28 حرفاً.","نبدأ بالحروف: أ ب ت ث، وننطق كل حرف بوضوح.","نكتب الحرف من اليمين إلى اليسار.","نبحث عن الحرف في أول الكلمة: أرنب، بطة، تفاحة، ثعلب."],
+  ex:["اذكر كلمة تبدأ بحرف الباء: بطة.","ما أول حرف في كلمة تفاحة؟ التاء."],
+  sum:"نتعلم الحرف بالنطق ثم الكتابة من اليمين إلى اليسار.",
+  videos:[["فيديو: الحروف الهجائية","https://www.youtube.com/results?search_query=تعليم+الحروف+الهجائية+للأطفال"]]},
+ {id:"a2",t:"الحركات القصيرة: الفتحة والضمة والكسرة",diagram:"letters",
+  steps:["الفتحة علامة صغيرة فوق الحرف: بَ.","الضمة علامة صغيرة فوق الحرف على شكل واو: بُ.","الكسرة علامة صغيرة تحت الحرف: بِ.","الحركة تغيّر نطق الحرف، فننطقها قصيرة."],
+  ex:["انطق: دَ دُ دِ.","اقرأ: بَطَّة."],
+  sum:"الحركات الثلاث تغيّر نطق الحرف: فتحة وضمة وكسرة.",
+  videos:[["فيديو: الحركات","https://www.youtube.com/results?search_query=تعليم+الحركات+الفتحة+الضمة+الكسرة+للأطفال"]]}]};
+const L=(t,steps,ex,sum,q,free)=>({id:"g"+Math.abs([...t].reduce((a,c)=>a*31+c.charCodeAt(0)|0,7)),t,free:free?1:0,steps,ex,sum,videos:[["فيديو: "+t,"https://www.youtube.com/results?search_query="+encodeURIComponent(q)]]});
+const TN1=[ARAB1,SUBJ_TN1[0],...[
+ ["fr","الفرنسية","🥖",[
+  L("Les voyelles : a, e, i, o, u",["En français, il y a des voyelles : a, e, i, o, u et y.","On les prononce en ouvrant la bouche : a comme avion, i comme ici.","On les repère dans les mots : ami → a, i."],["Entoure les voyelles dans « ami » : a et i.","Trouve la voyelle de « sol » : o."],"Les voyelles sont a, e, i, o, u, y.","apprendre les voyelles français enfants",1),
+  L("Les consonnes b, m, l et les syllabes",["Les autres lettres sont des consonnes : b, m, l…","Une consonne + une voyelle forment une syllabe : ba, bi, bo.","Avec les syllabes on lit des mots : ma-ma, la-lu-ne."],["Lis : ma, mi, mo.","Lis le mot : la-lu-ne."],"Consonne + voyelle = syllabe.","syllabes ba bi bo ma mi mo cp")]],
+ ["sc","الإيقاظ العلمي","🔬",[
+  L("الحواس الخمس",["نملك خمس حواس: البصر بالعينين، السمع بالأذنين، الشم بالأنف، الذوق باللسان، اللمس بالجلد.","كل حاسة تعطينا معلومة عن العالم حولنا.","نحافظ على حواسنا: لا ندخل أشياء في الأذن ولا نحدّق في الشمس."],["بأيّ عضو نسمع صوت الجرس؟ بالأذنين.","أيّ حاسة نستعملها لنعرف أن الحليب حلو؟ حاسة الذوق."],"لنا خمس حواس، ولكل حاسة عضو خاص بها.","الحواس الخمس للأطفال بالعربية",1),
+  L("الكائنات الحية والأشياء الجامدة",["الكائن الحي يتغذى وينمو ويتحرك أو يتغير ويتكاثر.","الإنسان والحيوان والنبات كائنات حية.","الحجر والكرسي والماء أشياء جامدة: لا تنمو ولا تتغذى."],["صنّف: قطة (حي)، حجر (جامد)، وردة (حي).","لماذا الكرسي جامد؟ لأنه لا ينمو ولا يتغذى."],"الكائنات الحية تتغذى وتنمو، والأشياء الجامدة لا.","الكائنات الحية والجامدة للأطفال")]],
+ ["is","التربية الإسلامية","🕌",[
+  L("الوضوء",["نبدأ بالنية وقول: بسم الله.","نغسل اليدين ثم نتمضمض ونستنشق.","نغسل الوجه ثم اليدين إلى المرفقين.","نمسح الرأس ثم نغسل الرجلين إلى الكعبين."],["رتّب: غسل الوجه قبل مسح الرأس.","ماذا نقول عند بدء الوضوء؟ بسم الله."],"الوضوء طهارة نؤديها بالترتيب قبل الصلاة.","تعليم الوضوء للأطفال",1),
+  L("الصلوات الخمس",["الصلوات الخمس هي: الفجر والظهر والعصر والمغرب والعشاء.","نصلي كل صلاة في وقتها.","نتهيأ للصلاة بالوضوء ولباس نظيف."],["ما أول صلاة في اليوم؟ الفجر.","كم صلاة نؤدي في اليوم؟ خمس صلوات."],"نؤدي خمس صلوات في اليوم، لكل صلاة وقتها.","الصلوات الخمس للأطفال")]],
+ ["cv","التربية المدنية","🤝",[
+  L("آداب الصف",["نحيّي المعلم والزملاء بالسلام.","نرفع أيدينا قبل أن نتكلم.","نستمع لزميلنا حين يتحدث.","نحافظ على أدواتنا وأدوات غيرنا."],["ماذا نفعل لنتكلم في القسم؟ نرفع يدنا.","كيف نحيّي معلمنا؟ بالسلام."],"الاحترام وحسن الإنصات يجعلان القسم هادئاً ومفيداً.","آداب الصف للأطفال",1),
+  L("المحافظة على النظافة",["نرمي الفضلات في سلة المهملات.","نغسل أيدينا قبل الأكل وبعده.","نحافظ على نظافة الساحة والقسم."],["أين نرمي ورقة فارغة؟ في سلة المهملات.","متى نغسل أيدينا؟ قبل الأكل وبعده."],"النظافة عادة تحمينا وتجمّل المكان.","النظافة للأطفال")]]
+ ].map(([id,name,icon,lessons])=>({id,name,icon,lessons}))];
+SUBJ_TN1[0].lessons.push(
+ L("الطرح (حتى 10)",["الطرح يعني أن نأخذ من مجموعة فنعرف كم بقي.","نرمز له بالعلامة − : 5 − 2 = 3.","نعدّ تنازلياً من العدد الأول.","نتحقق بالجمع: 3 + 2 = 5."],["7 − 3 = 4","10 − 5 = 5"],"الطرح هو معرفة ما تبقّى بعد أخذ جزء من المجموعة.","الطرح للأطفال السنة الأولى ابتدائي"),
+ L("المقارنة بين الأعداد",["نستعمل > و < و = للمقارنة.","العدد الأكبر يوجد بعد الأصغر عند العدّ.","نضع فم العلامة نحو العدد الأكبر: 8 > 5."],["قارن: 6 … 9 → 6 < 9","قارن: 4 … 4 → 4 = 4"],"نقارن الأعداد بالعلامات > و < و =.","مقارنة الأعداد للأطفال"));
+const L2=(t,st,ex,sm)=>L(t,st,ex,sm,t+" للأطفال");
+TN1[1].lessons.push(
+ L2("العدّ حتى 20",["نعدّ بالترتيب: 11، 12، 13… حتى 20.","بعد 10 نواصل العدّ بإضافة واحد في كل مرة.","نلمس كل شيء مرة واحدة أثناء العدّ."],["عدّ 14 كرة.","ما العدد بعد 19؟ 20."],"نعدّ حتى 20 بالترتيب."),
+ L2("السابق واللاحق",["السابق هو العدد الذي يأتي قبل العدد.","اللاحق هو العدد الذي يأتي بعده.","سابق 6 هو 5 ولاحقه 7."],["لاحق 9 هو 10.","سابق 4 هو 3."],"السابق ينقص واحداً واللاحق يزيد واحداً."),
+ L2("الأعداد من 11 إلى 19",["العدد 11 = عشرة + واحد.","العدد 15 = عشرة + 5.","كل عدد من 11 إلى 19 فيه عشرة وآحاد."],["13 = 10 + 3","18 = 10 + 8"],"الأعداد من 11 إلى 19 هي عشرة زائد آحاد."),
+ L2("مسائل الجمع",["نقرأ المسألة ونحدد ما نعرفه.","نختار العملية: الضمّ يعني الجمع.","نكتب الجملة الحسابية ثم الجواب."],["عند سالم 3 كرات وأعطاه أخوه 2. كم أصبح عنده؟ 3 + 2 = 5.","في الصحن 4 تمرات وأضفنا 3. المجموع 7."],"في مسألة الجمع نضمّ العددين."),
+ L2("مسائل الطرح",["الطرح يعني أخذ جزء أو الإنقاص.","نحدد العدد الأول ثم ما أُخذ منه.","نكتب الجملة ونعطي الجواب."],["كان معي 8 أقلام وضاع 3. 8 − 3 = 5.","أكلت 2 من 6 حبات. بقي 4."],"في مسألة الطرح نعرف ما تبقّى."),
+ L2("أطول وأقصر",["نقارن الأطوال بوضع الأشياء جنباً إلى جنب من نفس البداية.","الشيء الذي يمتد أكثر هو الأطول.","الشيء الأقل امتداداً هو الأقصر."],["القلم الأكبر هو الأطول.","الشجرة أطول من الزهرة."],"نقارن الطول بتسوية البداية ثم النظر إلى النهاية."),
+ L2("أيام الأسبوع",["الأسبوع سبعة أيام.","الأيام: الاثنين، الثلاثاء، الأربعاء، الخميس، الجمعة، السبت، الأحد.","بعد كل سبعة أيام يبدأ أسبوع جديد."],["اليوم بعد الخميس هو الجمعة.","كم يوماً في الأسبوع؟ سبعة."],"الأسبوع سبعة أيام تتكرر."),
+ L2("التموقع في الفضاء",["نحدد المكان بكلمات: فوق، تحت، أمام، خلف، يمين، يسار.","نرتب مكان الشيء بالنسبة لشيء آخر.","اليمين هي جهة اليد التي نكتب بها غالباً."],["الكتاب فوق الطاولة.","الكرة تحت الكرسي."],"نصف مكان الشيء بكلمات التموقع."));
+TN1[0].lessons.push(
+ L2("الحروف ج ح خ",["ننطق الجيم والحاء والخاء بمخارج مختلفة.","نكتبها في أول الكلمة وفي وسطها وفي آخرها.","كلمات: جمل، حصان، خبز."],["ما أول حرف في كلمة جمل؟ الجيم.","ما أول حرف في خبز؟ الخاء."],"نتعلم ج ح خ نطقاً وكتابة."),
+ L2("الحروف د ذ ر ز",["هذه الحروف لا تتصل بما بعدها.","ننطق الدال والذال والراء والزاي بوضوح.","كلمات: دجاجة، ذرة، رمان، زهرة."],["ابدأ بحرف الراء: رمان.","ابدأ بحرف الزاي: زهرة."],"د ذ ر ز حروف لا تتصل بما بعدها."),
+ L2("الحروف س ش ص ض",["السين والشين تُنطقان بالنقاط أو بدونها.","الصاد والضاد من الحروف المفخمة.","كلمات: سمكة، شمس، صقر، ضفدع."],["ابدأ بحرف الشين: شمس.","ابدأ بحرف الضاد: ضفدع."],"س ش ص ض: نميّز بالنقاط والتفخيم."),
+ L2("الحروف ط ظ ع غ",["الطاء والظاء حرفان مفخمان.","العين والغين تخرجان من الحلق.","كلمات: طائر، ظبي، عصفور، غيمة."],["ابدأ بحرف الغين: غيمة.","ابدأ بحرف الطاء: طائر."],"ط ظ ع غ: حروف مفخمة وحلقية."),
+ L2("الحروف ف ق ك ل",["الفاء نقطة فوق والقاف نقطتان فوق.","الكاف واللام حرفان متصلان.","كلمات: فيل، قمر، كتاب، ليمون."],["ابدأ بحرف القاف: قمر.","ابدأ بحرف الكاف: كتاب."],"ف ق ك ل نتعرفها بالنطق والنقاط."),
+ L2("الحروف م ن هـ و ي",["الميم والنون والهاء والواو والياء آخر الحروف.","الواو والياء قد تكونان مدّاً أو حرفين.","كلمات: ماء، نمر، هلال، وردة، يد."],["ابدأ بحرف الياء: يد.","ابدأ بحرف النون: نمر."],"بذلك نكون أنهينا حروف العربية الثمانية والعشرين."),
+ L2("المدود: ا و ي",["المد بالألف بعد حرف مفتوح: با.","المد بالواو بعد حرف مضموم: بو.","المد بالياء بعد حرف مكسور: بي."],["اقرأ: ماما، بابا.","اقرأ: دور، ديك."],"المد يطيل الصوت بحرف الألف أو الواو أو الياء."),
+ L2("الشدّة والسكون",["الشدّة علامة فوق الحرف تعني حرفين متماثلين: بطّة.","السكون علامة على الحرف الذي لا حركة له: مَدْرَسة.","ننطق الحرف المشدّد بضغط ثم نفكّه."],["اقرأ: جدّ.","اقرأ: قلْم."],"الشدّة تضاعف الحرف والسكون يوقف الحركة."));
+TN1[2].lessons.push(
+ L("Les lettres p, t, r",["On apprend les lettres p, t, r.","On forme les syllabes : pa, pi ; ta, ti ; ra, ri.","On lit des mots : papa, tapis, rat."],["Lis : pa, pi, po.","Lis : papa."],"On lit des syllabes avec p, t, r.","lettres p t r cp"),
+ L("Les lettres s, d, f",["On apprend s, d, f.","Syllabes : sa, si ; da, di ; fa, fi.","Mots : salade, dodo, farine."],["Lis : sa, so.","Lis : dodo."],"On lit des syllabes avec s, d, f.","lettres s d f cp"),
+ L("Les sons « ou » et « on »",["« ou » s'écrit avec deux lettres mais fait un seul son.","« on » aussi : mon, bon.","Mots : poule, pont, savon."],["Lis : ou, on.","Lis : pont."],"Deux lettres peuvent faire un seul son.","sons ou on cp"),
+ L("Les jours de la semaine",["Il y a sept jours : lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche.","Après samedi vient dimanche.","On connaît les jours d'école et le week-end."],["Quel jour vient après mardi ? Mercredi.","Combien de jours dans une semaine ? Sept."],"Une semaine, c'est sept jours.","jours de la semaine français enfants"),
+ L("Les couleurs",["rouge, bleu, jaune, vert.","On les nomme et on les montre.","On dit : la fleur est rouge."],["De quelle couleur est le ciel ? Bleu.","De quelle couleur est l'herbe ? Verte."],"On nomme les couleurs de base.","couleurs français enfants"),
+ L("Se présenter",["On dit : Bonjour ! Je m'appelle…","On dit son âge : J'ai six ans.","On dit : Je suis à l'école."],["Réponds : Comment tu t'appelles ?","Réponds : Quel âge as-tu ?"],"On se présente avec des phrases courtes.","se présenter en français enfants"));
+TN1[3].lessons.push(
+ L2("الغذاء الصحي",["نأكل الفواكه والخضر والحليب والخبز.","نقلل من الحلويات والمشروبات المحلاة.","نغسل الفواكه قبل أكلها."],["أيّها صحي: تفاحة أم حلوى؟ التفاحة.","ماذا نفعل قبل أكل الفاكهة؟ نغسلها."],"الغذاء الصحي متنوّع ونظيف."),
+ L2("الماء وأهميته",["الماء ضروري لكل الكائنات الحية.","نشرب الماء النظيف.","نحافظ على الماء ولا نبذّره."],["اذكر استعمالاً للماء: الشرب والغسل.","ماذا نفعل لنوفر الماء؟ نغلق الصنبور."],"الماء ضروري للحياة فلا نبذّره."),
+ L2("النباتات وأجزاؤها",["للنبتة جذر وساق وأوراق وزهرة.","الجذر يمتص الماء من التربة.","النبتة تحتاج إلى الماء والضوء."],["أين الجذر؟ تحت التراب.","ماذا تحتاج النبتة لتنمو؟ ماء وضوء."],"النبتة لها أجزاء ولكل جزء دور."),
+ L2("الحيوانات المنزلية والبرية",["الحيوانات المنزلية تعيش مع الإنسان: القط والأبقار.","الحيوانات البرية تعيش في الطبيعة: الأسد والذئب.","نعتني بالحيوان ولا نؤذيه."],["صنّف: دجاجة (منزلي)، أسد (بري).","أين يعيش الذئب؟ في الغابة."],"نميّز بين الحيوان المنزلي والبري."));
+TN1[4].lessons.push(
+ L2("أركان الإسلام",["أركان الإسلام خمسة.","الشهادتان والصلاة والزكاة والصوم والحج.","نتعلمها خطوة بخطوة."],["كم ركناً للإسلام؟ خمسة.","اذكر ركنين: الصلاة والصوم."],"للإسلام خمسة أركان."),
+ L2("بر الوالدين",["نطيع والدينا في الخير.","نشكرهم ونتكلم معهم بلطف.","نساعدهم في البيت."],["كيف نشكر أمنا؟ نقول: شكراً.","كيف نساعد؟ نرتب غرفتنا."],"بر الوالدين طاعة وشكر ومساعدة."),
+ L2("الصدق",["الصدق أن نقول الحقيقة.","الصادق يحبه الناس ويثقون به.","نعترف بخطئنا ولا نكذب."],["كسرتُ الكأس، فأقول الحقيقة.","لماذا نصدق؟ ليثق بنا الناس."],"الصدق خلق جميل."),
+ L2("آداب الأكل",["نغسل أيدينا قبل الأكل.","نقول: بسم الله ونأكل بيميننا.","نحمد الله بعد الأكل ولا نسرف."],["ماذا نقول قبل الأكل؟ بسم الله.","ماذا نقول بعده؟ الحمد لله."],"للأكل آداب نحافظ عليها."));
+TN1[5].lessons.push(
+ L2("أفراد الأسرة",["الأسرة تتكون من الأب والأم والإخوة.","كل فرد له دور.","نحب أسرتنا ونتعاون."],["اذكر أفراد أسرتك.","كيف نساعد أمنا؟ نرتب الأغراض."],"الأسرة أفراد يتعاونون ويحبون بعضهم."),
+ L2("إشارات المرور",["الضوء الأحمر يعني قف.","الضوء الأخضر يعني تمرّ.","نعبر من ممر الراجلين ونمسك يد الكبير."],["ماذا يعني الأحمر؟ قف.","أين نعبر الطريق؟ من ممر الراجلين."],"نحترم إشارات المرور لنكون في أمان."),
+ L2("الاحترام والتعاون",["نحترم الكبير والصغير.","نتعاون في اللعب والعمل.","نقول: من فضلك وشكراً."],["اطلب قلماً بأدب: من فضلك.","ماذا نقول بعد المساعدة؟ شكراً."],"الاحترام والتعاون يجعلان الحياة جميلة."));
+const BANK={
+ "tn|السنة 2 ابتدائي|s1":[
+  L("الأعداد حتى 99",["العدد المكتوب برقمين يتكون من عشرات وآحاد.","كل عشرة آحاد تساوي عشرة واحدة.","34 تعني 3 عشرات و4 آحاد."],["52 = 5 عشرات و2 آحاد.","اكتب العدد: 6 عشرات و1 آحاد → 61."],"العدد من رقمين = عشرات + آحاد.","الأعداد حتى 99 السنة الثانية ابتدائي",1),
+  L("الجمع دون احتفاظ",["نكتب العددين تحت بعضهما: الآحاد تحت الآحاد والعشرات تحت العشرات.","نجمع الآحاد أولاً ثم العشرات.","23 + 14: آحاد 3+4=7، عشرات 2+1=3 → 37."],["41 + 25 = 66","32 + 16 = 48"],"نجمع الآحاد ثم العشرات.","الجمع بدون احتفاظ السنة الثانية ابتدائي")],
+ "uk|Year 1|s1":[
+  L("Counting to 20",["Count forwards: one, two, three… up to twenty.","Numbers 11 to 19 are called the teen numbers.","Count objects one at a time and touch each one once."],["Count the crayons: 12.","What comes after 15? 16."],"We count to 20 by touching each object once.","year 1 counting to 20 maths",1),
+  L("Adding within 10 (number bonds)",["Adding means putting two groups together.","Number bonds are pairs that make a number: 6 + 4 = 10.","Start with the bigger number and count on."],["3 + 5 = 8","7 + 2 = 9"],"Number bonds are pairs that make a total.","year 1 number bonds to 10")],
+ "fr|CP|s1":[
+  L("Les nombres de 0 à 10",["On compte : zéro, un, deux, trois… dix.","On écrit chaque nombre avec un chiffre : 0 1 2 3 4 5 6 7 8 9, puis 10.","On range les nombres du plus petit au plus grand."],["Écris le nombre sept : 7.","Quel nombre vient après 4 ? 5."],"On compte, on écrit et on range les nombres de 0 à 10.","les nombres de 0 à 10 cp",1),
+  L("L'addition jusqu'à 10",["Additionner, c'est réunir deux groupes.","On utilise le signe + pour additionner et = pour le résultat.","On peut compter en avançant : 4 + 2 → 5, 6."],["3 + 3 = 6","5 + 4 = 9"],"Additionner, c'est réunir pour trouver le total.","addition cp jusqu'à 10")],
+ "us|Kindergarten|s1":[
+  L("Counting to 20",["Say the numbers in order from 1 to 20.","Count objects and match one number to each object.","The last number you say tells how many there are."],["Count 8 apples: eight.","What number comes after 19? 20."],"The last number counted tells how many.","kindergarten counting to 20",1),
+  L("Shapes: circle, square, triangle",["A circle is round and has no corners.","A square has 4 equal sides and 4 corners.","A triangle has 3 sides and 3 corners."],["A wheel is a circle.","A slice of pizza is a triangle."],"We name shapes by their sides and corners.","kindergarten shapes circle square triangle")]
+};
+const Y2="tn|السنة 2 ابتدائي|";
+BANK[Y2+"s1"].push(
+ L2("مقارنة الأعداد وترتيبها",["نقارن عدد العشرات أولاً.","إن تساوت العشرات نقارن الآحاد.","نرتب من الأصغر إلى الأكبر أو العكس."],["47 < 52","رتّب: 63، 36، 45 → 36، 45، 63."],"نقارن العشرات ثم الآحاد."),
+ L2("الأعداد الزوجية والفردية",["العدد الزوجي ينقسم إلى مجموعتين متساويتين.","أرقام آحاده: 0 2 4 6 8.","الفردي أرقام آحاده: 1 3 5 7 9."],["24 زوجي.","37 فردي."],"نعرف الزوجي من رقم الآحاد."),
+ L2("الجمع بالاحتفاظ",["إذا زاد مجموع الآحاد عن 9 نكتب الآحاد ونحتفظ بعشرة.","نضيف العشرة المحتفظ بها إلى عمود العشرات.","27 + 15: آحاد 12 → نكتب 2 ونحتفظ بواحد، عشرات 2+1+1=4 → 42."],["38 + 24 = 62","45 + 18 = 63"],"نحتفظ بعشرة عندما يتجاوز مجموع الآحاد 9."),
+ L2("الطرح دون احتفاظ",["نكتب العددين تحت بعضهما.","نطرح الآحاد ثم العشرات.","68 − 25: آحاد 8−5=3، عشرات 6−2=4 → 43."],["79 − 36 = 43","54 − 22 = 32"],"نطرح الآحاد ثم العشرات."),
+ L2("الطرح بالاستلاف",["إذا كانت آحاد الأول أصغر نستلف عشرة من العشرات.","نضيف 10 إلى الآحاد وننقص واحداً من العشرات.","52 − 17: آحاد 12−7=5، عشرات 4−1=3 → 35."],["63 − 28 = 35","41 − 19 = 22"],"نستلف عشرة عندما تكون آحاد الأول أصغر."),
+ L2("الضعف والنصف",["ضعف العدد هو جمعه مع نفسه: ضعف 4 هو 8.","نصف العدد الزوجي هو تقسيمه إلى جزأين متساويين: نصف 10 هو 5.","الضعف والنصف عمليتان متعاكستان."],["ضعف 7 = 14","نصف 12 = 6"],"الضعف جمع مع النفس والنصف تقسيم إلى جزأين."),
+ L2("قراءة الساعة",["الساعة فيها عقرب صغير للساعات وكبير للدقائق.","عندما يشير الكبير إلى 12 تكون ساعة كاملة.","عندما يشير الكبير إلى 6 تكون النصف."],["العقرب الصغير على 3 والكبير على 12: الثالثة.","الصغير على 5 والكبير على 6: الخامسة والنصف."],"نقرأ الساعة بالعقربين."),
+ L2("الدينار والمليمات",["الدينار التونسي هو وحدة النقد.","الدينار يساوي 1000 مليم.","نجمع النقود لنعرف ثمن الأشياء."],["ثمن الخبز 200 مليم وثمن الحليب 1000 مليم: المجموع 1200 مليم.","كم مليماً في دينارين؟ 2000."],"الدينار 1000 مليم ونجمع الأثمان."),
+ L2("القطعة المستقيمة",["القطعة المستقيمة لها بداية ونهاية.","نرسمها بالمسطرة وقلم الرصاص.","نقيس طولها بالمسطرة."],["ارسم قطعة طولها 5 سم.","كم تقيس القطعة من 0 إلى 7؟ 7 سم."],"نرسم القطعة بالمسطرة ونقيس طولها."),
+ L2("مسائل جمع وطرح",["نقرأ المسألة ونستخرج الأعداد.","نختار الجمع أو الطرح.","نكتب العملية والجواب بجملة كاملة."],["في المكتبة 35 كتاباً وأُضيف 12. المجموع 47.","كان معي 50 مليماً وصرفت 20. بقي 30."],"نختار العملية بحسب معنى المسألة."));
+BANK[Y2+"s0"]=[
+ L2("الجملة الاسمية",["الجملة الاسمية تبدأ باسم.","تتكون من مبتدأ وخبر: الولد مجتهد.","نقرأها بتشكيل صحيح."],["كوّن جملة اسمية: الشمس ساطعة.","ما المبتدأ في: الباب مفتوح؟ الباب."],"الجملة الاسمية تبدأ باسم."),
+ L2("الجملة الفعلية",["الجملة الفعلية تبدأ بفعل.","بعد الفعل يأتي الفاعل: كتب الولد.","الفعل يدل على حدث."],["كوّن جملة: ركضت الطفلة.","ما الفعل في: أكل الولد؟ أكل."],"الجملة الفعلية تبدأ بفعل."),
+ L2("المفرد والمثنى",["المفرد يدل على واحد: كتاب.","المثنى يدل على اثنين: كتابان.","نضيف ألفاً ونوناً للمثنى."],["ثنِّ: ولد → ولدان.","مفرد: قلمان → قلم."],"المثنى يدل على اثنين وعلامته ان."),
+ L2("المذكر والمؤنث",["المذكر: ولد.","المؤنث: بنت، وعلامة التأنيث غالباً التاء المربوطة.","نحوّل: معلم → معلمة."],["حوّل: طالب → طالبة.","ما مؤنث ممرض؟ ممرضة."],"التاء المربوطة علامة التأنيث."),
+ L2("أل الشمسية والقمرية",["القمرية تُنطق: القمر.","الشمسية لا تُنطق لامها: الشمس.","نتعرف على الحرف بعد أل."],["القمر: أل قمرية.","الشمس: أل شمسية."],"نميّز بحسب الحرف بعد أل."),
+ L2("التاء المربوطة والمفتوحة",["التاء المربوطة في آخر الاسم المؤنث: مدرسة.","المفتوحة تكون في آخر الكلمة بحرف ت: بنت.","التاء المربوطة تُنطق هاءً عند الوقف."],["اكتب: مدرسة.","اكتب: بيت."],"المربوطة في الاسم المؤنث والمفتوحة بحرف ت."),
+ L2("علامات الترقيم",["النقطة في آخر الجملة.","علامة الاستفهام بعد السؤال.","علامة التعجب بعد التعجب."],["ضع علامة: ما اسمك","ضع علامة: ما أجمل الربيع"],"علامات الترقيم تساعد على فهم الجملة."),
+ L2("الضمائر هو وهي",["هو للمذكر الغائب.","هي للمؤنث الغائب.","نستبدل بهما الاسم: الولد ذهب → هو ذهب."],["استبدل: فاطمة تقرأ → هي تقرأ.","ما الضمير لـ سالم؟ هو."],"هو للمذكر وهي للمؤنث.")];
+BANK[Y2+"s2"]=[
+ L("Le nom : masculin et féminin",["Un nom désigne une personne, un animal ou une chose.","Masculin : un garçon, un chat.","Féminin : une fille, une chatte."],["Un ou une : ___ table → une table.","Un ou une : ___ livre → un livre."],"Un nom est masculin ou féminin.","le nom masculin féminin ce1"),
+ L("Le singulier et le pluriel",["Singulier : un seul.","Pluriel : plusieurs, souvent avec un s.","un chat → des chats."],["Mets au pluriel : un livre.","Mets au singulier : des tables."],"Au pluriel on ajoute souvent un s.","singulier pluriel ce1"),
+ L("Les articles : le, la, les",["Le s'emploie devant un nom masculin.","La s'emploie devant un nom féminin.","Les s'emploie devant un pluriel."],["___ chat → le chat.","___ fleurs → les fleurs."],"Le, la, les accompagnent le nom.","articles le la les"),
+ L("Le verbe être",["Je suis, tu es, il est.","Nous sommes, vous êtes, ils sont.","On l'utilise pour dire qui l'on est."],["Je ___ content → suis.","Ils ___ à l'école → sont."],"Être se conjugue au présent.","verbe être présent ce1"),
+ L("Le verbe avoir",["J'ai, tu as, il a.","Nous avons, vous avez, ils ont.","On l'utilise pour dire ce que l'on possède."],["J'___ un chat → ai.","Nous ___ un jardin → avons."],"Avoir se conjugue au présent.","verbe avoir présent ce1"),
+ L("La phrase",["Une phrase commence par une majuscule.","Elle finit par un point.","Elle a un sens."],["Remets en ordre : mange / Le / pomme / une / garçon.","Ajoute la majuscule : la maison est grande."],"Une phrase a une majuscule, un point et un sens.","la phrase majuscule point ce1")];
+BANK[Y2+"s3"]=[
+ L2("الفصول الأربعة",["الفصول: الخريف والشتاء والربيع والصيف.","لكل فصل طقس خاص.","نلبس ملابس مناسبة لكل فصل."],["في أي فصل يكثر المطر؟ الشتاء.","في أي فصل نلبس الخفيف؟ الصيف."],"السنة فيها أربعة فصول."),
+ L2("الضوء والظل",["الضوء يأتي من الشمس والمصباح.","الظل يتكوّن عندما يمنع جسم الضوء.","يتغير طول الظل بحسب موضع الشمس."],["متى يكون ظلك طويلاً؟ في الصباح الباكر والمساء.","ما سبب الظل؟ جسم يحجب الضوء."],"الظل ينتج عن حجب الضوء."),
+ L2("حالات الماء",["الماء سائل في الحالة العادية.","يتحول إلى جليد عند البرودة.","يتحول إلى بخار عند التسخين."],["ماذا يحدث للثلج عند الدفء؟ يذوب.","ماذا يحدث للماء عند الغليان؟ يتبخر."],"للماء ثلاث حالات: صلب وسائل وغاز.")];
+BANK[Y2+"s4"]=[
+ L2("الأمانة",["الأمانة أن نحفظ ما عندنا لغيرنا.","نرد الأشياء المستعارة.","الأمين يحبه الناس."],["استعرتُ قلماً فأرده.","أجد محفظة فأسلمها لصاحبها."],"الأمانة حفظ حقوق الآخرين."),
+ L2("التعاون",["التعاون هو العمل مع الآخرين.","نتعاون في الدراسة واللعب.","التعاون يجعل العمل أسهل."],["ساعد زميلاً في حمل حقيبته.","نرتب القسم معاً."],"التعاون يجعل العمل أسهل وأجمل."),
+ L2("الرفق بالحيوان",["الحيوان مخلوق من خلق الله.","نطعمه ونسقيه ولا نؤذيه.","الرفق بالحيوان عمل صالح."],["أضع الماء للقط.","لا أرمي الحجارة على الطيور."],"نرفق بالحيوان ونعتني به.")];
+BANK[Y2+"s5"]=[
+ L2("حقوق الطفل",["لكل طفل حق في التعليم.","ولكل طفل حق في اللعب والصحة.","نحترم حقوق غيرنا أيضاً."],["من حقك أن تتعلم.","لا يجوز أن نمنع أحداً من اللعب."],"لكل طفل حقوق نحترمها."),
+ L2("المحافظة على الممتلكات العامة",["الممتلكات العامة للجميع: الحدائق والمقاعد.","لا نكتب على الجدران ولا نكسر المقاعد.","نبلّغ الكبار عن أي ضرر."],["لا أقطف زهور الحديقة.","أنظّف مكاني قبل المغادرة."],"الممتلكات العامة ملك الجميع فنحافظ عليها.")];
+BANK[Y2+"s1"].push(
+ L2("تحليل العدد إلى عشرات وآحاد",["نفصل العدد إلى عشراته وآحاده.","58 = 50 + 8.","نستعمل ذلك للجمع والمقارنة."],["73 = 70 + 3","حلّل 46: 40 + 6."],"كل عدد يُحلَّل إلى عشرات وآحاد."),
+ L2("جمع ثلاثة أعداد",["نجمع أول عددين ثم نضيف الثالث.","يمكننا تغيير ترتيب الأعداد دون تغيير النتيجة.","نبحث عن أعداد مجموعها عشرة لتسهيل الحساب."],["4 + 6 + 5 = 15","12 + 8 + 10 = 30"],"نجمع الأعداد بالتتابع أو بتجميع العشرات."),
+ L2("المجموعات المتساوية",["نكوّن مجموعات فيها نفس العدد.","نجمع العدد نفسه عدة مرات: 3 + 3 + 3 = 9.","هذه خطوة أولى نحو الضرب."],["4 مجموعات في كل واحدة 2: 2+2+2+2 = 8.","3 مجموعات في كل واحدة 5: 15."],"المجموعات المتساوية تُجمع بتكرار العدد نفسه."),
+ L2("المربع والمستطيل",["المربع له 4 أضلاع متساوية.","المستطيل له ضلعان طويلان وضلعان قصيران.","كلاهما له 4 زوايا قائمة."],["كم ضلعاً للمستطيل؟ 4.","هل أضلاع المربع متساوية؟ نعم."],"المربع والمستطيل لهما 4 أضلاع و4 زوايا قائمة."));
+BANK[Y2+"s0"].push(
+ L2("الاسم: إنسان وحيوان ونبات وجماد",["الاسم كلمة تدل على إنسان: معلم.","أو حيوان: قط، أو نبات: وردة، أو جماد: كرسي.","نصنّف الأسماء بحسب معناها."],["صنّف: أسد (حيوان)، شجرة (نبات).","اذكر اسم جماد: باب."],"الاسم يدل على إنسان أو حيوان أو نبات أو جماد."),
+ L2("الفعل الماضي والمضارع",["الماضي حدث انتهى: كتب.","المضارع حدث يحدث الآن: يكتب.","نميّز بحسب زمن الحدث."],["حوّل إلى المضارع: ذهب → يذهب.","حوّل إلى الماضي: يلعب → لعب."],"الماضي حدث مضى والمضارع حدث الآن."),
+ L2("النعت أو الصفة",["الصفة كلمة تصف الاسم: ولد طويل.","تتبع الاسم في التذكير والتأنيث: بنت طويلة.","نستعملها لنزيد المعنى وضوحاً."],["صف القمر: القمر منير.","صف الوردة: وردة جميلة."],"الصفة تصف الاسم وتوافقه في النوع."),
+ L2("حروف الجر: في، على، من",["في تدل على المكان: الكتاب في الحقيبة.","على تدل على الاستعلاء: القلم على الطاولة.","من تدل على البداية: خرجت من البيت."],["أكمل: الطائر ___ الشجرة (على).","أكمل: أعيش ___ تونس (في)."],"حروف الجر تربط الاسم بما قبله."));
+BANK[Y2+"s2"].push(
+ L("L'adjectif",["L'adjectif décrit le nom : un grand chat.","Il s'accorde avec le nom : une grande maison.","On met un e au féminin."],["Accorde : une fille (petit) → petite.","Accorde : un livre (neuf) → neuf."],"L'adjectif décrit le nom et s'accorde avec lui.","adjectif qualificatif ce1"),
+ L("Le verbe aller",["Je vais, tu vas, il va.","Nous allons, vous allez, ils vont.","Aller indique un déplacement."],["Je ___ à l'école → vais.","Ils ___ au parc → vont."],"Aller se conjugue au présent.","verbe aller présent ce1"),
+ L("Les mois de l'année",["Il y a douze mois : janvier, février, mars, avril, mai, juin, juillet, août, septembre, octobre, novembre, décembre.","On les écrit sans majuscule.","On les range dans l'ordre."],["Quel mois vient après mars ? Avril.","Combien de mois dans une année ? Douze."],"Une année, c'est douze mois.","les mois de l'année français enfants"),
+ L("Les pronoms je, tu, il, elle",["Je parle de moi.","Tu parles à quelqu'un.","Il remplace un garçon et elle une fille."],["Remplace : Marie chante → elle chante.","Remplace : Paul court → il court."],"Les pronoms remplacent les noms.","pronoms personnels je tu il elle ce1"));
+BANK[Y2+"s3"].push(
+ L2("جسم الإنسان وأعضاؤه",["الجسم فيه رأس وجذع وأطراف.","للعضلات والعظام دور في الحركة.","نحافظ على أجسامنا بالغذاء والنوم والنظافة."],["بماذا نمشي؟ بالرجلين.","ما الذي يحمينا في الرأس؟ الجمجمة."],"الجسم أعضاء لكل عضو دور."),
+ L2("الهواء",["الهواء حولنا ولا نراه.","نشعر به عندما يتحرك: الريح.","نتنفس الهواء ونحافظ على نظافته."],["ماذا يحمل الطائرة الورقية؟ الريح.","كيف نحافظ على الهواء؟ لا نحرق الفضلات."],"الهواء ضروري للتنفس ولنظافته."));
+BANK[Y2+"s4"].push(
+ L2("الإيمان بالله",["نؤمن بأن الله خلقنا.","نشكر الله على نعمه.","نتذكر الله في أعمالنا."],["اذكر نعمة: الماء.","ماذا نقول بعد الأكل؟ الحمد لله."],"نؤمن بالله ونشكره على نعمه."));
+BANK[Y2+"s5"].push(
+ L2("قواعد السلامة في البيت",["لا نلمس الكهرباء ولا النار.","نضع الأدوية في مكان آمن.","نطلب من الكبير مساعدتنا عند الحاجة."],["من نطلب إذا شممنا غازاً؟ الكبار.","هل نلعب بالأسلاك؟ لا."],"السلامة في البيت مسؤولية الجميع."));
+const Y3="tn|السنة 3 ابتدائي|";
+BANK[Y3+"s1"]=[
+ L2("الأعداد حتى 999",["العدد من ثلاثة أرقام: مئات وعشرات وآحاد.","347 = 3 مئات و4 عشرات و7 آحاد.","10 عشرات تساوي مئة."],["628 = 6 مئات و2 عشرتان و8 آحاد.","اكتب: 5 مئات و0 عشرات و9 آحاد → 509."],"العدد الثلاثي = مئات + عشرات + آحاد.",),
+ L2("جمع الأعداد الثلاثية",["نرتب الأعداد: آحاد تحت آحاد ومئات تحت مئات.","نجمع من اليمين ونحتفظ عند الحاجة.","245 + 178: آحاد 13 → 3 ونحتفظ 1، عشرات 4+7+1=12 → 2 ونحتفظ 1، مئات 2+1+1=4 → 423."],["312 + 245 = 557","289 + 134 = 423"],"نجمع من اليمين ونحتفظ بالعشرة أو المئة."),
+ L2("طرح الأعداد الثلاثية",["نطرح من اليمين ونستلف عند الحاجة.","نتحقق بالجمع: الناتج + المطروح = الأصل.","534 − 217 = 317."],["758 − 324 = 434","603 − 245 = 358"],"نطرح من اليمين ونتحقق بالجمع."),
+ L2("جدولا الضرب في 2 و3",["الضرب هو جمع متكرر لنفس العدد.","2 × 4 = 8 و3 × 4 = 12.","ترتيب العاملين لا يغيّر الناتج."],["3 × 5 = 15","2 × 9 = 18"],"الضرب جمع متكرر وجدولا 2 و3 أساس الحفظ."),
+ L2("جدولا الضرب في 4 و5",["4 × 3 = 12 و4 × 5 = 20.","ناتج الضرب في 5 ينتهي بـ 0 أو 5.","4 ضعف ضعف العدد."],["5 × 7 = 35","4 × 6 = 24"],"ناتج جدول 5 ينتهي بـ 0 أو 5."),
+ L2("القسمة كتقاسم",["نقسم مجموعة إلى أجزاء متساوية.","12 ÷ 3 = 4 لأن 3 × 4 = 12.","القسمة عكس الضرب."],["15 ÷ 5 = 3","20 ÷ 4 = 5"],"القسمة تقاسم متساوٍ وهي عكس الضرب."),
+ L2("محيط المربع والمستطيل",["المحيط هو مجموع أطوال الأضلاع.","محيط المربع = 4 × الضلع.","محيط المستطيل = (الطول + العرض) × 2."],["مربع ضلعه 5 سم: محيطه 20 سم.","مستطيل 6 و3: محيطه 18 سم."],"المحيط مجموع أضلاع الشكل."),
+ L2("الزاوية القائمة",["الزاوية القائمة تشبه زاوية الورقة.","نتحقق منها بالقائمة (الكوس).","في المربع والمستطيل أربع زوايا قائمة."],["كم زاوية قائمة في المستطيل؟ أربع.","هل زاوية السبّورة قائمة؟ نعم."],"الزاوية القائمة نتحقق منها بالقائمة."),
+ L2("الكيلوغرام والغرام",["الكيلوغرام يساوي 1000 غرام.","نقيس الكتلة بالميزان.","نحوّل: 2 كغ = 2000 غ."],["3 كغ = 3000 غ.","5000 غ = 5 كغ."],"كغ = 1000 غ.")];
+BANK[Y3+"s0"]=[
+ L2("فعل الأمر",["فعل الأمر يطلب حدوث شيء: اكتب.","نخاطب به الحاضر: اقرأ.","يختلف مع المؤنث: اكتبي."],["حوّل إلى أمر: يلعب → العب.","اجعل الأمر للبنت: اجلس → اجلسي."],"فعل الأمر يطلب فعل شيء."),
+ L2("جمع المذكر السالم",["نجمع المذكر بإضافة ون أو ين: معلمون.","يبقى مفرده سالماً دون تغيير.","نقول: جاء المعلمون ورأيت المعلمين."],["اجمع: مهندس → مهندسون.","اجمع: لاعب → لاعبون."],"جمع المذكر السالم بإضافة ون أو ين."),
+ L2("جمع المؤنث السالم",["نضيف ألفاً وتاء: معلمات.","نحذف التاء المربوطة قبل الإضافة: معلمة → معلمات.","يبقى المفرد سالماً."],["اجمع: طالبة → طالبات.","اجمع: وردة → وردات."],"جمع المؤنث السالم بإضافة ات."),
+ L2("جمع التكسير",["يتغير شكل المفرد: كتاب → كتب.","لا توجد قاعدة واحدة فنحفظ الأمثلة.","أمثلة: رجل → رجال، قلم → أقلام."],["اجمع: باب → أبواب.","اجمع: ولد → أولاد."],"في جمع التكسير يتغير شكل المفرد."),
+ L2("المرادف",["المرادف كلمة تقاربها في المعنى: كبير = ضخم.","نستعمله لنتجنب التكرار.","نختار المرادف المناسب للجملة."],["مرادف جميل: حسن.","مرادف سريع: عاجل."],"المرادفات كلمات متقاربة المعنى."),
+ L2("الضد",["الضد كلمة معناها عكس الأخرى: طويل ≠ قصير.","ضد النهار الليل.","نستعمله للمقارنة."],["ضد قوي: ضعيف.","ضد سهل: صعب."],"الضد هو العكس في المعنى.")];
+BANK[Y3+"s2"]=[
+ L("Le présent des verbes en -er",["Chanter : je chante, tu chantes, il chante.","Nous chantons, vous chantez, ils chantent.","On garde le radical et on change la terminaison."],["Je (jouer) → joue.","Ils (parler) → parlent."],"Les verbes en -er ont des terminaisons régulières.","présent verbes en er ce2"),
+ L("Le futur proche",["On utilise aller + infinitif : je vais manger.","Il indique ce qui va arriver bientôt.","Je vais, tu vas, il va, nous allons…"],["Je vais jouer.","Nous allons lire."],"Le futur proche = aller + infinitif.","futur proche ce2"),
+ L("Le groupe nominal",["Un groupe nominal contient un nom.","Il a souvent un article et un adjectif : le petit chat.","On peut le remplacer par un pronom."],["Souligne le nom : la grande maison.","Complète : un ___ chien (gentil)."],"Le groupe nominal s'organise autour du nom.","groupe nominal ce2"),
+ L("a ou à ?",["a est le verbe avoir : il a faim.","à est une préposition : je vais à l'école.","On remplace a par avait pour tester."],["Il ___ un chat → a.","Je vais ___ Tunis → à."],"On teste a avec avait.","a à homophones ce2"),
+ L("et ou est ?",["et relie deux mots : un chat et un chien.","est est le verbe être : il est grand.","On remplace est par était."],["Paul ___ content → est.","Un livre ___ un stylo → et."],"On teste est avec était.","et est homophones ce2"),
+ L("La phrase interrogative",["On pose une question avec un point d'interrogation.","On utilise : qui, que, où, quand, pourquoi.","On inverse ou on utilise est-ce que."],["Transforme : Tu viens → Viens-tu ?","Écris une question avec où."],"La phrase interrogative se termine par ?.","phrase interrogative ce2")];
+BANK[Y3+"s3"]=[
+ L2("نموّ النبات",["البذرة تحتاج إلى ماء وحرارة لتنبت.","يخرج الجذر ثم الساق.","تنمو النبتة وتحمل أزهاراً وثماراً."],["ماذا تحتاج البذرة لتنبت؟ ماء وحرارة.","ما يخرج أولاً؟ الجذر."],"النبتة تنمو بالماء والضوء والتربة."),
+ L2("الحيوانات البيّاضة والولودة",["البيّاضة تضع بيضاً: الدجاجة.","الولودة تلد صغاراً: البقرة.","لكل حيوان طريقته في التكاثر."],["صنّف: تمساح (بيّاض)، قطة (ولود).","كيف يولد الكتكوت؟ من بيضة."],"بعض الحيوانات تبيض وبعضها يلد."),
+ L2("التربة",["التربة تتكون من رمل وطين وبقايا نباتية.","تنمو فيها الجذور.","نحافظ عليها من التلوث."],["اذكر مكوناً للتربة: الرمل.","لماذا نحافظ على التربة؟ لتنمو النباتات."],"التربة وسط حياة النباتات."),
+ L2("المغناطيس",["المغناطيس يجذب بعض المعادن كالحديد.","له قطبان: شمالي وجنوبي.","الأقطاب المتشابهة تتنافر والمختلفة تتجاذب."],["هل يجذب المغناطيس الخشب؟ لا.","هل يجذب المسمار؟ نعم لأنه حديد."],"المغناطيس يجذب الحديد وله قطبان.")];
+BANK[Y3+"s4"]=[
+ L2("الإحسان إلى الجار",["نسلم على جيراننا.","نساعدهم ولا نزعجهم.","نشاركهم الفرح ونواسيهم في الحزن."],["كيف نحترم الجار؟ بعدم الضجيج.","ماذا نقول للجار؟ السلام عليكم."],"الإحسان إلى الجار خلق إسلامي."),
+ L2("الطهارة والنظافة",["الطهارة شرط للصلاة.","نغسل الأيدي ونقص الأظافر.","النظافة تحمينا من الأمراض."],["متى نغسل الأيدي؟ قبل الأكل.","ما شرط الصلاة؟ الطهارة."],"النظافة من الإيمان.")];
+BANK[Y3+"s5"]=[
+ L2("حماية البيئة",["نرمي الفضلات في أماكنها.","نغرس الأشجار ونوفر الماء.","نحافظ على الحدائق والشواطئ."],["أين نرمي القارورة؟ في سلة المهملات.","اذكر عملاً لحماية البيئة: غرس شجرة."],"حماية البيئة مسؤولية الجميع."),
+ L2("احترام الاختلاف",["الناس مختلفون في الشكل واللغة والرأي.","نتقبل الاختلاف دون سخرية.","نتحاور بهدوء ونحترم الآخر."],["لا أسخر من زميلي.","أستمع لرأي غيري."],"احترام الاختلاف أساس العيش المشترك.")];
+BANK[Y3+"s1"].push(
+ L2("جدولا الضرب في 6 و7",["6 × 4 = 24 و7 × 4 = 28.","نستعمل جدول 5 لنبني 6: 6×4 = 5×4 + 4.","نراجع الجداول بالتكرار."],["6 × 7 = 42","7 × 8 = 56"],"نحفظ جدولي 6 و7 بالتدرج."),
+ L2("جدولا الضرب في 8 و9",["8 × 3 = 24 و9 × 3 = 27.","في جدول 9 مجموع رقمي الناتج يساوي 9.","9 × 6 = 54 لأن 5 + 4 = 9."],["8 × 7 = 56","9 × 9 = 81"],"نحفظ جدولي 8 و9 بالحيل المساعدة."),
+ L2("النصف والربع",["نصف الشيء جزءان متساويان: ½.","ربع الشيء أربعة أجزاء متساوية: ¼.","نصف 8 هو 4 وربع 8 هو 2."],["نصف 10 = 5","ربع 12 = 3"],"النصف والربع أجزاء متساوية من الكل."),
+ L2("القسمة مع الباقي",["نقسم قدر المستطاع ثم يبقى جزء.","17 ÷ 5 = 3 والباقي 2.","الباقي دائماً أصغر من القاسم."],["14 ÷ 4 = 3 والباقي 2","20 ÷ 6 = 3 والباقي 2"],"الباقي أصغر من القاسم."),
+ L2("اللتر والمليلتر",["اللتر وحدة لقياس السعة.","اللتر يساوي 1000 مليلتر.","2 ل = 2000 مل."],["3 ل = 3000 مل.","1500 مل = 1 ل و500 مل."],"ل = 1000 مل."),
+ L2("الساعة والدقائق",["الساعة 60 دقيقة.","نصف الساعة 30 دقيقة وربعها 15.","نقرأ الوقت بالساعات والدقائق."],["ساعتان = 120 دقيقة.","الثالثة وخمس عشرة دقيقة."],"الساعة 60 دقيقة."));
+BANK[Y3+"s0"].push(
+ L2("النفي: لم ولا وما",["نفي الماضي بـ ما أو لم: ما كتبت، لم أكتب.","نفي الحاضر بـ لا: لا أكتب.","النفي يغيّر معنى الجملة."],["انفِ: ذهب الولد → لم يذهب الولد.","انفِ: أحب الشاي → لا أحب الشاي."],"النفي يقلب المعنى بأدوات لم ولا وما."),
+ L2("الاستفهام: ما، من، أين",["من لمن يعقل: من جاء؟","ما لما لا يعقل: ما هذا؟","أين للمكان: أين الكتاب؟"],["اسأل عن المكان: أين تسكن؟","اسأل عن الشخص: من هذا؟"],"أدوات الاستفهام تختلف بحسب المسؤول عنه."),
+ L2("المضاف والمضاف إليه",["الإضافة تربط اسمين: كتاب الولد.","الأول مضاف والثاني مضاف إليه.","المضاف إليه يكون مجروراً."],["حدد المضاف: باب البيت → باب.","كوّن إضافة: قلم + علي."],"المضاف إليه يأتي بعد المضاف."),
+ L2("الفاعل",["الفاعل من قام بالفعل: كتب الولدُ.","يأتي بعد الفعل ويكون مرفوعاً.","نسأل: من فعل؟"],["من الفاعل في: لعب الطفل؟ الطفل.","كوّن جملة فيها فاعل."],"الفاعل من قام بالفعل وهو مرفوع."),
+ L2("همزة الوصل والقطع",["همزة القطع تُنطق دائماً: أخذ.","همزة الوصل تُنطق في بداية الكلام فقط: استمع.","نكتب القطع بهمزة والوصل بألف دون همزة."],["أيّها قطع: أرنب أم اسم؟ أرنب.","أيّها وصل: انطلق."],"القطع تُنطق دائماً والوصل في الابتداء فقط."));
+BANK[Y3+"s2"].push(
+ L("Le passé composé avec avoir",["Il se forme avec avoir au présent + participe passé.","J'ai mangé, tu as chanté.","On l'emploie pour une action terminée."],["Il (jouer) → a joué.","Nous (finir) → avons fini."],"Passé composé = avoir + participe passé.","passé composé avec avoir ce2"),
+ L("Le pluriel des noms",["Règle générale : on ajoute s.","Les noms en -eau prennent x : un gâteau → des gâteaux.","Certains noms ne changent pas : un nez → des nez."],["Pluriel de cheval : chevaux.","Pluriel de table : tables."],"Au pluriel on ajoute s ou x.","pluriel des noms ce2"),
+ L("Les mots de la même famille",["Ils partagent un même radical : jardin, jardinier.","Ils ont des sens proches.","Ils aident à comprendre l'orthographe."],["Cherche : terre → terrain.","Famille de lait : laitier, laitage."],"Une famille de mots a le même radical.","famille de mots ce2"),
+ L("Le récit : début, milieu, fin",["Le début présente les personnages et le lieu.","Le milieu raconte les événements.","La fin donne la conclusion."],["Remets en ordre trois phrases d'une histoire.","Invente une fin à : Un chat perdu…"],"Un récit a un début, un milieu et une fin.","écrire un récit ce2"));
+BANK[Y3+"s3"].push(
+ L2("الجهاز التنفسي",["نستنشق الهواء بالأنف.","يمر إلى القصبة الهوائية ثم الرئتين.","نزفر الهواء المحمل بغاز ثاني أكسيد الكربون."],["ما العضو الذي يتنفس به الإنسان؟ الرئتان.","كم مرة نتنفس؟ باستمرار."],"التنفس يدخل الهواء ويخرجه عبر الرئتين."),
+ L2("الجهاز الهضمي",["نمضغ الطعام بالأسنان.","يمر من المريء إلى المعدة.","يتم امتصاص الغذاء في الأمعاء."],["أين يبدأ الهضم؟ في الفم.","ما دور المعدة؟ هضم الطعام."],"الهضم يحوّل الطعام إلى مواد يستفيد منها الجسم."),
+ L2("الأسنان والعناية بها",["للإنسان أسنان قاطعة وأنياب وطواحن.","ننظف أسناننا بالفرشاة بعد الأكل.","نقلل من السكريات."],["ما دور الأسنان القاطعة؟ قطع الطعام.","كم مرة نفرش أسناننا؟ مرتين في اليوم."],"نحافظ على أسناننا بالتنظيف وقلة السكريات."));
+BANK[Y3+"s4"].push(
+ L2("الصيام",["الصيام ركن من أركان الإسلام.","نصوم من الفجر إلى المغرب.","في رمضان نتقرب إلى الله ونتصدق."],["متى يبدأ الصوم؟ عند الفجر.","اذكر عملاً صالحاً في رمضان: الصدقة."],"الصيام تهذيب للنفس وتقرّب إلى الله."),
+ L2("التسامح",["التسامح أن نعفو عمن أخطأ.","التسامح يزيل الخصام.","نعتذر حين نخطئ."],["اعتذر لزميلك إن أخطأت.","اعفُ عن من يعتذر إليك."],"التسامح يصفي القلوب."));
+BANK[Y3+"s5"].push(
+ L2("المواطنة والعلم التونسي",["العلم التونسي أحمر فيه هلال ونجمة.","نحترم العلم ونحفظ النشيد الوطني.","المواطن يحب وطنه ويحافظ عليه."],["ما لون العلم؟ أحمر وأبيض.","كيف نحترم العلم؟ بالوقوف والتحية."],"المواطنة حب الوطن والمحافظة عليه."));
+const Y4="tn|السنة 4 ابتدائي|";
+BANK[Y4+"s1"]=[
+ L2("الأعداد حتى 9999",["العدد الرباعي: آلاف ومئات وعشرات وآحاد.","4 235 = 4 آلاف و2 مئتان و3 عشرات و5 آحاد.","نقرأ العدد من اليسار بالآلاف."],["7 081 = 7 آلاف و0 مئات و8 عشرات و1 آحاد.","اكتب: 3 آلاف و5 مئات → 3 500."],"العدد الرباعي = آلاف + مئات + عشرات + آحاد."),
+ L2("الجمع والطرح حتى 9999",["نرتب العددين بحسب المنازل.","نجمع أو نطرح من اليمين.","نتحقق من النتيجة بالعملية العكسية."],["3 456 + 2 189 = 5 645","7 000 − 2 345 = 4 655"],"نرتب المنازل ونحسب من اليمين."),
+ L2("الضرب في عدد من رقم واحد",["نضرب الآحاد ثم العشرات ثم المئات.","23 × 3: 3×3=9 و2×3=6 → 69.","نحتفظ عند تجاوز 9."],["45 × 2 = 90","132 × 3 = 396"],"نضرب من اليمين ونحتفظ عند الحاجة."),
+ L2("القسمة على عدد من رقم واحد",["نقسم من اليسار رقماً رقماً.","84 ÷ 4 = 21.","نتحقق بالضرب: 21 × 4 = 84."],["96 ÷ 3 = 32","75 ÷ 5 = 15"],"القسمة تحقق بالضرب."),
+ L2("الكسور: جزء من الكل",["الكسر يعبّر عن جزء من كل مقسوم بالتساوي.","3/4 يعني 3 أجزاء من 4.","البسط فوق والمقام تحت."],["ما البسط في 2/5؟ 2.","نصف = 1/2."],"الكسر جزء من كل مقسوم بالتساوي."),
+ L2("مقارنة كسور بسيطة",["إذا تساوى المقام نقارن البسط: 3/5 > 2/5.","إذا تساوى البسط فالأكبر ما مقامه أصغر: 1/2 > 1/4.","نستعمل الرسم للمقارنة."],["قارن: 2/6 … 5/6 → <.","قارن: 1/3 … 1/5 → >."],"نقارن الكسور بحسب المقام والبسط."),
+ L2("المتر والسنتيمتر والكيلومتر",["المتر = 100 سم والكيلومتر = 1000 م.","نختار الوحدة بحسب الطول.","نحوّل: 3 م = 300 سم."],["2 كم = 2000 م.","450 سم = 4 م و50 سم."],"م = 100 سم و كم = 1000 م."),
+ L2("المساحة: عدّ المربعات",["المساحة هي مقدار سطح الشكل.","نعدّ المربعات التي تغطيه.","المساحة بوحدات المربع."],["مستطيل 3 × 4 مربعات: مساحته 12.","ما مساحة مربع ضلعه 3؟ 9."],"المساحة عدد المربعات التي تغطي الشكل.")];
+BANK[Y4+"s0"]=[
+ L2("المبتدأ والخبر",["المبتدأ اسم يبدأ به الكلام.","الخبر ما يتم به المعنى.","كلاهما مرفوع: الطالبُ مجتهدٌ."],["حدد المبتدأ: السماءُ صافيةٌ.","حدد الخبر: الجوُّ باردٌ."],"المبتدأ والخبر مرفوعان."),
+ L2("المفعول به",["المفعول به ما وقع عليه الفعل.","يكون منصوباً: قرأ الولدُ كتاباً.","نسأل: ماذا فعل؟"],["حدد المفعول: شرب الطفلُ الحليبَ.","كوّن جملة فيها مفعول به."],"المفعول به منصوب ويقع عليه الفعل."),
+ L2("الضمائر المتصلة",["هي ضمائر تتصل بالكلمة: كتابي، كتابك.","ياء المتكلم وكاف المخاطب وهاء الغائب.","تدل على الملكية."],["حوّل: كتاب لي → كتابي.","كتاب له → كتابه."],"الضمائر المتصلة تتصل بالكلمة وتدل على الملكية."),
+ L2("أسلوب النداء",["ننادي بـ يا: يا محمد.","المنادى يُنصب إذا كان مضافاً.","نستعمله للتنبيه والطلب."],["نادِ المعلم: يا معلمُ.","ناد صديقك."],"النداء بـ يا لطلب الانتباه."),
+ L2("أسلوب التعجب",["نعبّر عن الدهشة: ما أجملَ الربيع!","نستعمل علامة التعجب.","صيغة: ما أفعلَ + اسم."],["عبّر عن جمال القمر: ما أجملَ القمرَ!","ما أعظمَ الجبلَ!"],"التعجب يعبر عن الدهشة بصيغة ما أفعل.")];
+BANK[Y4+"s2"]=[
+ L("L'imparfait : introduction",["L'imparfait décrit une habitude ou un décor du passé.","Je chantais, tu chantais, il chantait.","Terminaisons : -ais, -ais, -ait, -ions, -iez, -aient."],["Hier, je (jouer) → jouais.","Ils (manger) → mangeaient."],"L'imparfait décrit le passé en cours ou habituel.","imparfait introduction ce2"),
+ L("La phrase négative",["On entoure le verbe : ne … pas.","Je ne mange pas.","À la phrase négative on a aussi ne … jamais, ne … plus."],["Mets à la négative : Il joue.","Je ne vois plus."],"La négation entoure le verbe : ne … pas.","phrase négative ce2"),
+ L("Le passé composé avec être",["Quelques verbes utilisent être : aller, venir, arriver.","Je suis allé, elle est venue.","Le participe s'accorde avec le sujet."],["Elle est (partir) → partie.","Ils sont (arriver) → arrivés."],"Avec être, le participe s'accorde avec le sujet.","passé composé avec être"),
+ L("on / ont",["on est un pronom : on joue.","ont est le verbe avoir : ils ont faim.","On remplace ont par avaient."],["Ils ___ un chien → ont.","___ part → on."],"ont = avaient, on = il.","on ont homophones"),
+ L("son / sont",["son est un déterminant : son livre.","sont est le verbe être : ils sont là.","On remplace sont par étaient."],["Ils ___ contents → sont.","___ chat dort → son."],"sont = étaient.","son sont homophones")];
+BANK[Y4+"s3"]=[
+ L2("دورة الماء في الطبيعة",["تبخر الماء من البحار بفعل الشمس.","يتكاثف البخار فتتكون السحب.","ينزل المطر ويعود الماء إلى الأنهار والبحار."],["ما سبب التبخر؟ حرارة الشمس.","ما الذي يتكون من البخار؟ السحب."],"الماء يتبخر ويتكاثف ثم يسقط مطراً."),
+ L2("السلسلة الغذائية",["النبات ينتج غذاءه بنفسه.","الحيوان العاشب يأكل النبات.","الحيوان اللاحم يأكل العاشب."],["رتّب: عشب ← أرنب ← ثعلب.","ماذا يأكل الأرنب؟ العشب."],"السلسلة الغذائية تبيّن من يأكل من.")];
+BANK[Y4+"s4"]=[L2("الإيمان بالملائكة",["الملائكة خلق من نور.","هم مطيعون لله.","منهم جبريل الذي نزل بالوحي."],["من الملك الذي نزل بالوحي؟ جبريل.","مم خُلقت الملائكة؟ من نور."],"نؤمن بالملائكة جزءاً من الإيمان.")];
+BANK[Y4+"s5"]=[L2("حقوق التلميذ وواجباته",["من حقك التعليم والصحة واللعب.","من واجبك الحضور والاجتهاد واحترام النظام.","الحقوق والواجبات متلازمة."],["اذكر حقاً: التعليم.","اذكر واجباً: احترام المعلم."],"لكل حق واجب يقابله.")];
+BANK[Y4+"s1"].push(
+ L2("الضرب في عدد من رقمين",["نضرب في الآحاد ثم في العشرات.","نضع صفراً تحت الآحاد عند الضرب في العشرات.","24 × 12 = 48 + 240 = 288."],["13 × 11 = 143","25 × 14 = 350"],"نضرب في الآحاد ثم العشرات ونجمع."),
+ L2("الكسور المتكافئة",["كسران متكافئان لهما نفس القيمة.","نضرب البسط والمقام في العدد نفسه: 1/2 = 2/4.","نختصر بقسمة البسط والمقام على العدد نفسه."],["3/6 = 1/2","2/3 = 4/6"],"نضرب أو نقسم البسط والمقام بنفس العدد."),
+ L2("جمع كسور لها مقام واحد",["نجمع البسطين ونبقي المقام.","2/7 + 3/7 = 5/7.","نختصر إن أمكن."],["1/5 + 2/5 = 3/5","3/8 + 4/8 = 7/8"],"عند توحد المقام نجمع البسطين فقط."),
+ L2("مدخل إلى الأعداد العشرية",["نقسم الواحد إلى عشرة أجزاء: 0,1.","الفاصلة تفصل الصحيح عن الجزء العشري.","3,5 تعني 3 وخمسة أعشار."],["0,7 = سبعة أعشار.","اقرأ 4,2: أربعة وفاصل اثنان."],"الأعداد العشرية تعبر عن أجزاء من الواحد."),
+ L2("مساحة المستطيل",["مساحة المستطيل = الطول × العرض.","الوحدة سم² أو م².","المربع حالة خاصة: ضلع × ضلع."],["مستطيل 8 × 5 = 40 سم².","مربع ضلعه 6 = 36 سم²."],"المساحة = الطول × العرض."),
+ L2("الزوايا: حادة ومنفرجة",["الزاوية القائمة 90 درجة.","الحادة أصغر من القائمة.","المنفرجة أكبر من القائمة."],["زاوية 45° حادة.","زاوية 120° منفرجة."],"نصنّف الزاوية بمقارنتها بالقائمة."),
+ L2("المستقيمان المتوازيان والمتعامدان",["المتوازيان لا يلتقيان أبداً.","المتعامدان يلتقيان بزاوية قائمة.","نتحقق بالمسطرة والقائمة."],["قضبان السكة متوازية.","ضلعا المربع المتجاوران متعامدان."],"المتوازيان لا يلتقيان والمتعامدان يشكلان زاوية قائمة."),
+ L2("مسائل من خطوتين",["نقرأ ونحدد المطلوب.","نحل المسألة على مرحلتين.","نكتب الجواب بجملة."],["اشترى علي 3 كراريس بـ 2 د لكل واحد ودفع 10 د. كم بقي؟ 4 د.","في الصندوق 24 كرة اقتسمها 4 أطفال ثم أضيف لكل طفل 2."],"في المسألة المركبة نحلها خطوة خطوة."));
+BANK[Y4+"s0"].push(
+ L2("أقسام الكلام: اسم وفعل وحرف",["الاسم يدل على إنسان أو حيوان أو شيء.","الفعل يدل على حدث وزمن.","الحرف لا معنى له وحده: في، على."],["صنّف: كتب، قلم، في.","حدد الفعل: يلعب الولد."],"الكلام اسم وفعل وحرف."),
+ L2("النعت والمنعوت",["النعت يصف الاسم: رجل كريم.","المنعوت هو الاسم الموصوف.","يتبعه في الإعراب والتذكير والتأنيث."],["حدد النعت: بنت ذكية.","اجعل النعت: رجل (شجاع)."],"النعت يتبع منعوته."),
+ L2("حروف العطف: الواو والفاء",["الواو تجمع: حضر علي وسالم.","الفاء تفيد الترتيب: قام فجلس.","الاسم بعد العطف يتبع ما قبله في الإعراب."],["اربط بالواو: جاء الأب … الأم.","اربط بالفاء: دخل … جلس."],"الواو للجمع والفاء للترتيب."),
+ L2("ظرف الزمان والمكان",["ظرف الزمان: اليوم، صباحاً.","ظرف المكان: فوق، تحت، أمام.","يُنصب في الجملة."],["اذكر ظرف مكان: خلف.","اذكر ظرف زمان: غداً."],"الظرف يحدد الزمان أو المكان."),
+ L2("التعبير الكتابي: الفقرة الوصفية",["نختار ما نصفه: حديقة.","نصف الشكل والألوان والأصوات.","نرتب الجمل ونختم بانطباعنا."],["صف مدرستك في 5 جمل.","صف حيواناً تحبه."],"الفقرة الوصفية ترتب التفاصيل لتصوير المشهد."),
+ L2("الهمزة المتوسطة",["الهمزة في وسط الكلمة تُكتب على ألف أو واو أو ياء.","نختار بحسب حركتها وحركة ما قبلها.","أمثلة: سأل، سُئل، رئيس."],["اكتب: ر؟يس → رئيس.","اكتب: مس؟ول → مسؤول."],"كتابة الهمزة تتبع الحركتين.") );
+BANK[Y4+"s2"].push(
+ L("Le futur simple",["On le forme avec l'infinitif + les terminaisons : -ai, -as, -a, -ons, -ez, -ont.","Je chanterai, tu chanteras, il chantera.","Il parle de ce qui arrivera."],["Demain, je (jouer) → jouerai.","Nous (manger) → mangerons."],"Le futur simple se forme sur l'infinitif.","futur simple ce2"),
+ L("Le sujet du verbe",["Le sujet fait l'action.","On le trouve avec : qui est-ce qui ?","Le verbe s'accorde avec le sujet."],["Trouve le sujet : Les enfants jouent.","Accorde : Le chat (dormir) → dort."],"Le verbe s'accorde avec son sujet.","sujet du verbe ce2"),
+ L("Les types de phrases",["Déclarative : elle raconte.","Interrogative : elle pose une question.","Impérative et exclamative : elles ordonnent et expriment."],["Quel type : Viens ici ! → impérative.","Écris une phrase exclamative."],"Il y a quatre types de phrases.","types de phrases ce2"),
+ L("Synonymes et antonymes",["Les synonymes ont un sens proche : joli, beau.","Les antonymes ont un sens opposé : grand, petit.","Ils enrichissent le vocabulaire."],["Antonyme de chaud : froid.","Synonyme de content : heureux."],"Synonymes proches, antonymes opposés.","synonymes antonymes ce2"),
+ L("Le texte descriptif",["On décrit un lieu, une personne ou un objet.","On utilise des adjectifs et des verbes d'état.","On organise la description : du général au détail."],["Décris ton école en trois phrases.","Décris un animal."],"Une description organise les détails.","texte descriptif ce2"));
+BANK[Y4+"s3"].push(
+ L2("القلب والدورة الدموية",["القلب عضلة تضخ الدم.","الدم ينقل الأكسجين والغذاء إلى الجسم.","النبض يدل على دقات القلب."],["أين نسمع النبض؟ في المعصم.","ماذا ينقل الدم؟ الأكسجين والغذاء."],"القلب يضخ الدم في الجسم."),
+ L2("الحرارة والمقياس",["نقيس الحرارة بالمقياس الحراري.","وحدتها الدرجة المئوية.","الماء يغلي عند 100°."],["الجليد يذوب عند 0°.","ما أداة قياس الحرارة؟ المقياس."],"الحرارة تقاس بالدرجة المئوية."),
+ L2("الدارة الكهربائية البسيطة",["تتكون من عمود ومصباح وأسلاك.","تضيء الدارة المغلقة.","نحذر من الكهرباء ولا نلمس المآخذ."],["متى يضيء المصباح؟ عند غلق الدارة.","هل نلعب بالمآخذ؟ لا."],"الدارة المغلقة يمر فيها التيار."),
+ L2("الأرض والنظام الشمسي",["الشمس نجم في وسط النظام.","تدور الكواكب حولها وبينها الأرض.","القمر يدور حول الأرض."],["كم كوكباً؟ ثمانية.","ما الذي يدور حول الأرض؟ القمر."],"الأرض كوكب يدور حول الشمس."));
+BANK[Y4+"s4"].push(
+ L2("الإيمان بالكتب السماوية",["أنزل الله كتباً على الرسل.","منها التوراة والإنجيل والزبور.","القرآن آخرها وهو محفوظ."],["ما كتابنا؟ القرآن.","كم ركناً للإيمان؟ ستة."],"نؤمن بالكتب السماوية والقرآن آخرها."),
+ L2("الصدقة",["الصدقة إعطاء المحتاج.","تجلب المحبة وتطهّر المال.","نتصدق ولو بقليل."],["اذكر صدقة بسيطة: ابتسامة.","ماذا نعطي الفقير؟ ما نستطيع."],"الصدقة خير ينفع المحتاج."),
+ L2("آداب المسجد",["ندخل المسجد بالرجل اليمنى.","نحافظ على نظافته والهدوء.","نصلي في صف منتظم."],["ماذا نفعل عند الدخول؟ نبدأ باليمنى.","هل نصيح في المسجد؟ لا."],"للمسجد آداب نحافظ عليها."));
+BANK[Y4+"s5"].push(
+ L2("الانتخاب في القسم",["ننتخب رئيس القسم بالتصويت.","لكل تلميذ صوت واحد.","نحترم نتيجة الأغلبية."],["كم صوتاً لكل تلميذ؟ صوت واحد.","ما معنى الأغلبية؟ أكثر الأصوات."],"الانتخاب تدريب على الديمقراطية."),
+ L2("التضامن",["التضامن مساعدة من يحتاج.","نتقاسم مع الآخرين.","يقوّي الروابط بين الناس."],["ساعد زميلاً مريضاً بنقل الدروس.","شارك في حملة جمع الكتب."],"التضامن قوة المجتمع."));
+const Y5="tn|السنة 5 ابتدائي|";
+BANK[Y5+"s1"]=[
+ L2("الأعداد حتى 999 999",["العدد السداسي: مئات الآلاف وعشرات الآلاف والآلاف ثم المئات والعشرات والآحاد.","نقرأ كل ثلاث منازل معاً: 245 318 = مئتان وخمسة وأربعون ألفاً وثلاثمئة وثمانية عشر.","نقارن بدءاً من أعلى منزلة."],["قارن: 450 000 … 405 000 → >.","حلّل 73 205 = 70 000 + 3 000 + 200 + 5."],"نقرأ العدد ثلاث منازل ثلاث منازل."),
+ L2("الضرب في عدد من ثلاثة أرقام",["نضرب في الآحاد ثم العشرات ثم المئات.","نزيح كل ناتج جزئي إلى اليسار منزلة.","132 × 123 = 396 + 2 640 + 13 200 = 16 236."],["21 × 102 = 2 142","45 × 110 = 4 950"],"نضرب جزئياً ونزيح ثم نجمع."),
+ L2("القسمة على عدد من رقمين",["نقدّر خارج القسمة بالتقريب.","نضرب ونطرح ونُنزل الرقم التالي.","384 ÷ 12 = 32."],["840 ÷ 21 = 40","585 ÷ 13 = 45"],"نقدّر ثم نضرب ونطرح وننزل رقماً."),
+ L2("مقارنة الأعداد العشرية",["نقارن الجزء الصحيح أولاً.","ثم نقارن الأعشار فالأجزاء من مئة.","3,45 > 3,4 لأن 5 أجزاء من مئة إضافية."],["قارن: 2,5 … 2,05 → >.","رتب: 1,2 ، 1,02 ، 1,20 → 1,02 < 1,2 = 1,20."],"نقارن الصحيح ثم الأعشار فالأجزاء."),
+ L2("جمع وطرح الأعداد العشرية",["نرتب الفاصلة تحت الفاصلة.","نكمل بالأصفار عند الحاجة.","3,5 + 2,75 = 6,25."],["4,6 − 1,35 = 3,25","2,4 + 5,8 = 8,2"],"نصف الفواصل ثم نحسب كالأعداد الصحيحة."),
+ L2("جمع كسور لها مقامان مختلفان",["نوحّد المقام بإيجاد مضاعف مشترك.","1/2 + 1/4 = 2/4 + 1/4 = 3/4.","نختصر الناتج."],["1/3 + 1/6 = 3/6","2/5 + 1/10 = 5/10 = 1/2"],"نوحد المقامات ثم نجمع البسطين."),
+ L2("النسبة المئوية",["النسبة المئوية كسر مقامه 100.","25% = 25/100 = 1/4.","50% هي النصف."],["10% من 200 = 20.","50% من 80 = 40."],"النسبة المئوية كسر مقامه 100."),
+ L2("المتوسط الحسابي",["نجمع القيم ثم نقسم على عددها.","المتوسط بين 4 و6 و8 هو (4+6+8) ÷ 3 = 6.","يبيّن القيمة المركزية."],["متوسط 10 و20: 15.","متوسط 3 و5 و7 و9: 6."],"المتوسط = المجموع ÷ العدد."),
+ L2("مساحة المثلث",["مساحة المثلث = (القاعدة × الارتفاع) ÷ 2.","الارتفاع عمودي على القاعدة.","المثلث نصف متوازي أضلاع."],["قاعدة 6 وارتفاع 4: المساحة 12.","قاعدة 10 وارتفاع 5: 25."],"مساحة المثلث نصف حاصل ضرب القاعدة في الارتفاع."),
+ L2("الدائرة: المركز والقطر ونصف القطر",["المركز نقطة ثابتة في الوسط.","نصف القطر من المركز إلى المحيط.","القطر ضعف نصف القطر."],["نصف قطر 4 ← قطر 8.","قطر 10 ← نصف قطر 5."],"القطر ضعف نصف القطر.")];
+BANK[Y5+"s0"]=[
+ L2("كان وأخواتها",["كان تدخل على الجملة الاسمية.","ترفع المبتدأ وتنصب الخبر: كان الجوُّ جميلاً.","أخواتها: أصبح، أمسى، ظلّ، ليس."],["حوّل: الولد مجتهد → كان الولد مجتهداً.","ليس الطقس باردا."],"كان ترفع المبتدأ وتنصب الخبر."),
+ L2("إنّ وأخواتها",["إنّ تدخل على الجملة الاسمية.","تنصب المبتدأ وترفع الخبر: إنّ العلمَ نورٌ.","أخواتها: أنّ، كأنّ، لكنّ، ليت، لعلّ."],["أدخل إنّ: الصدق منجاة.","كأنّ البحر مرآة."],"إنّ تنصب المبتدأ وترفع الخبر."),
+ L2("الحال",["الحال يبيّن هيئة الفاعل أو المفعول.","يكون منصوباً: جاء الولد ضاحكاً.","نسأل: كيف؟"],["حدد الحال: دخل الطفل مسرعاً.","كوّن جملة فيها حال."],"الحال يبيّن الهيئة وهو منصوب."),
+ L2("أسلوب الشرط",["أدوات الشرط: إن، من، ما، متى.","جملة الشرط وجملة الجواب.","من يجتهد ينجح."],["أكمل: إن تدرس ___ (تنجح).","ما تزرع تحصد."],"الشرط يربط سبباً بنتيجته."),
+ L2("الأمر والنهي",["الأمر طلب الفعل: اكتب.","النهي طلب الترك: لا تكتب.","الأمر يبنى والنهي بـ لا الناهية."],["انه عن الكذب: لا تكذب.","أمر بالصدق: اصدق."],"الأمر للفعل والنهي للترك."),
+ L2("كتابة رسالة",["نكتب المكان والتاريخ والتحية.","نعرض الموضوع في فقرات.","نختم بالدعاء والاسم."],["اكتب رسالة إلى صديق.","اكتب شكراً لمعلم."],"الرسالة لها تحية وموضوع وخاتمة."),
+ L2("الجملة الخبرية والإنشائية",["الخبرية تحتمل الصدق والكذب.","الإنشائية أمر أو نهي أو استفهام أو تعجب.","نميّز بالنية والأسلوب."],["صنف: كم عمرك؟ إنشائية.","صنف: الشمس ساطعة. خبرية."],"الخبر يُصدَّق أو يُكذَّب والإنشاء لا.")];
+BANK[Y5+"s2"]=[
+ L("L'imparfait et le passé composé",["L'imparfait décrit le décor et les habitudes.","Le passé composé raconte les actions ponctuelles.","Il pleuvait quand je suis sorti."],["Il (faire) beau, nous (partir) → faisait, sommes partis.","Complète avec le bon temps."],"Imparfait pour le décor, passé composé pour l'événement.","imparfait passé composé cm1"),
+ L("Les pronoms relatifs qui et que",["Qui remplace le sujet : le chat qui dort.","Que remplace le complément : le livre que je lis.","Ils relient deux phrases."],["Relie : Voici un garçon. Il chante. → Voici un garçon qui chante.","Le film que j'aime."],"Qui = sujet, que = complément.","pronoms relatifs qui que"),
+ L("Les compléments circonstanciels",["Ils indiquent le lieu, le temps ou la manière.","On peut les déplacer.","Hier, nous sommes allés au parc."],["Trouve le lieu : Il joue dans la cour.","Trouve le temps : Le matin, je lis."],"Le complément circonstanciel donne lieu, temps ou manière.","complément circonstanciel cm1"),
+ L("Le discours direct",["On rapporte les paroles entre guillemets.","On met un tiret ou deux-points.","Il dit : « Je viens. »"],["Écris un dialogue de trois répliques.","Ponctue : il demande tu viens."],"Le discours direct rapporte les paroles exactes.","discours direct cm1"),
+ L("Le futur et le conditionnel",["Le futur exprime ce qui arrivera.","Le conditionnel exprime un souhait ou une hypothèse.","J'irai si je peux ; j'irais si j'avais le temps."],["Futur : Demain, je (partir) → partirai.","Conditionnel : Je (vouloir) → voudrais."],"Futur certain, conditionnel hypothétique.","futur conditionnel présent cm1"),
+ L("Rédiger un dialogue",["On identifie les personnages.","On change de ligne à chaque réplique.","On utilise des verbes de parole."],["Écris un dialogue au marché.","Écris un dialogue entre deux amis."],"Un dialogue alterne les répliques.","écrire un dialogue cm1")];
+BANK[Y5+"s3"]=[
+ L2("الطاقة وأشكالها",["الطاقة قدرة على إنجاز عمل.","أشكالها: حركية وحرارية وضوئية وكهربائية.","تتحول الطاقة من شكل إلى آخر."],["المصباح يحوّل الكهرباء إلى ضوء.","السيارة تحوّل الوقود إلى حركة."],"الطاقة تتحول من شكل إلى آخر."),
+ L2("الضوء والانعكاس",["الضوء ينتقل في خط مستقيم.","المرآة تعكس الضوء.","زاوية السقوط تساوي زاوية الانعكاس."],["لماذا نرى أنفسنا في المرآة؟ لأنها تعكس الضوء.","هل ينتقل الضوء منحنياً؟ لا."],"المرآة تعكس الضوء بزاوية مساوية."),
+ L2("النظام البيئي",["النظام البيئي يضم كائنات حية وبيئتها.","بين الكائنات علاقات غذائية.","إذا اختل عنصر تأثر الباقي."],["اذكر عنصراً من نظام بيئي: الغابة.","ماذا يحدث لو اختفت النباتات؟ ينقص الغذاء."],"عناصر النظام البيئي مترابطة."),
+ L2("الغذاء المتوازن",["الغذاء المتوازن فيه نشويات وبروتينات وفيتامينات.","نشرب الماء ونقلل السكر والملح.","نأكل ثلاث وجبات منتظمة."],["اذكر مصدر بروتين: اللحم والبيض والبقول.","هل الإفراط في الحلويات مفيد؟ لا."],"التوازن الغذائي يحمينا من الأمراض.")];
+BANK[Y5+"s4"]=[
+ L2("الإيمان باليوم الآخر",["اليوم الآخر يوم الحساب.","نؤمن بأن الله يجازي كل إنسان بعمله.","يدفعنا هذا الإيمان إلى فعل الخير."],["ما الثمرة؟ نعمل الخير.","ماذا نؤمن في اليوم الآخر؟ الحساب."],"الإيمان باليوم الآخر يدفع إلى العمل الصالح."),
+ L2("زكاة الفطر",["تُخرج في نهاية رمضان.","تساعد الفقراء ليفرحوا بالعيد.","نخرجها قبل صلاة العيد."],["متى نخرجها؟ قبل صلاة العيد.","لمن نعطيها؟ للفقراء."],"زكاة الفطر طهرة للصائم وطعمة للمساكين."),
+ L2("آداب الحوار",["نستمع للمتحدث دون مقاطعة.","نحترم الرأي المخالف.","نتحدث بهدوء وأدب."],["كيف نعبر عن اختلافنا؟ بأدب.","هل نقاطع المتحدث؟ لا."],"الحوار الراقي استماع واحترام.")];
+BANK[Y5+"s5"]=[
+ L2("حقوق الإنسان",["لكل إنسان حق في الحياة والكرامة.","لا فرق بين الناس في اللون والدين.","نحترم حقوق غيرنا كما نطلب حقوقنا."],["اذكر حقاً: التعليم.","هل يجوز السخرية من مظهر أحد؟ لا."],"حقوق الإنسان للجميع."),
+ L2("ترشيد الاستهلاك",["لا نبذّر الماء والكهرباء والطعام.","نشتري ما نحتاج.","التبذير يضر بنا وبالبيئة."],["أطفئ الضوء عند الخروج.","لا ألقي الطعام الصالح."],"ترشيد الاستهلاك يحفظ الموارد.")];
+BANK[Y5+"s1"].push(
+ L2("الضرب والقسمة على 10 و100 و1000",["الضرب في 10 يزيح الفاصلة منزلة إلى اليمين.","القسمة على 10 تزيحها منزلة إلى اليسار.","3,4 × 100 = 340 و45 ÷ 10 = 4,5."],["2,5 × 10 = 25","780 ÷ 100 = 7,8"],"نزيح الفاصلة بعدد أصفار العدد."),
+ L2("الحجم",["الحجم هو المساحة التي يشغلها الجسم.","حجم متوازي المستطيلات = الطول × العرض × الارتفاع.","الوحدة سم³ أو م³."],["4 × 3 × 2 = 24 سم³.","مكعب ضلعه 3: حجمه 27."],"الحجم = الطول × العرض × الارتفاع."),
+ L2("التناسب",["كميتان متناسبتان إذا تضاعفت إحداهما تضاعفت الأخرى.","إذا كان ثمن 2 كلغ 6 د فثمن 4 كلغ 12 د.","نستعمل قاعدة الثلاثة."],["3 أقلام بـ 6 د: 5 أقلام بـ 10 د.","كم يقطع عداء في 2 ساعة إذا قطع 5 كم في ساعة؟ 10 كم."],"التناسب علاقة ثابتة بين كميتين."),
+ L2("التماثل المحوري",["محور التماثل خط يقسم الشكل إلى نصفين متطابقين.","للمربع أربعة محاور.","نرسم المناظر بطي الورقة."],["كم محوراً للدائرة؟ عدد لا نهائي.","كم محوراً للمستطيل؟ اثنان."],"محور التماثل يقسم الشكل إلى نصفين متطابقين."),
+ L2("المضاعفات والقواسم",["مضاعفات 3: 3، 6، 9، 12.","قواسم 12: 1، 2، 3، 4، 6، 12.","العدد الأولي له قاسمان فقط."],["هل 15 مضاعف لـ 5؟ نعم.","قواسم 10: 1 و2 و5 و10."],"المضاعف ناتج الضرب والقاسم يقسم العدد دون باق."));
+BANK[Y5+"s0"].push(
+ L2("الأسماء الخمسة",["هي: أبو، أخو، حمو، فو، ذو.","ترفع بالواو وتنصب بالألف وتجر بالياء.","شرطها أن تُضاف: جاء أبوك."],["أعرب: رأيت أباك.","سلمت على أخيه."],"الأسماء الخمسة تُعرب بالحروف."),
+ L2("إعراب المثنى وجمع المذكر",["المثنى يرفع بالألف وينصب ويجر بالياء.","جمع المذكر السالم يرفع بالواو وينصب ويجر بالياء.","جاء المعلمان والمعلمون."],["أعرب: رأيت الطالبين.","اجمع مرفوعاً: معلم → معلمون."],"المثنى وجمع المذكر يُعربان بالحروف."),
+ L2("تلخيص نص",["نقرأ النص مرتين.","نحدد الفكرة الرئيسية وأهم الأفكار.","نكتبها بأسلوبنا في أقل من ربع النص."],["لخص فقرة من درس.","ما الفكرة الرئيسية؟ المقصود الأهم."],"التلخيص يحافظ على الفكرة بأقل الكلمات."),
+ L2("الأمثال والحكم",["المثل جملة موجزة تشبه حالة بحالة.","الحكمة قول فيه خلاصة تجربة.","نستعملها في الحديث والكتابة."],["معنى: في الصيف ضيعت اللبن؟ تفويت الفرصة.","اذكر حكمة: العلم نور."],"الأمثال والحكم تختصر التجارب."));
+BANK[Y5+"s2"].push(
+ L("Les accords dans le groupe nominal",["Le déterminant et l'adjectif s'accordent avec le nom.","Les petites filles sont gentilles.","On vérifie genre et nombre."],["Accorde : des (beau) fleurs.","Mets au féminin : un grand arbre."],"Tout s'accorde autour du nom.","accord groupe nominal cm1"),
+ L("Les verbes du 3e groupe au présent",["Aller, venir, faire, dire, prendre sont du 3e groupe.","Je fais, tu fais, il fait ; nous faisons.","Ils ont des formes irrégulières."],["Je (prendre) → prends.","Ils (venir) → viennent."],"Les verbes du 3e groupe sont irréguliers.","verbes du 3e groupe présent cm1"),
+ L("ce/se et ces/ses",["ce : déterminant (ce livre).","se : pronom (il se lave).","ces/ses : pluriels de ce / son."],["___ garçon se lave.","Il range ___ livres."],"Ce/ces désignent, se pronom, ses possède.","ce se ces ses homophones"),
+ L("La comparaison",["La comparaison rapproche deux choses.","On emploie comme : fort comme un lion.","Elle embellit le texte."],["Complète : rapide comme ___ → l'éclair.","Invente une comparaison."],"La comparaison utilise comme.","comparaison figure de style cm1"));
+BANK[Y5+"s3"].push(
+ L2("الصوت وانتشاره",["الصوت ينتج عن اهتزاز.","ينتقل في الهواء والماء والمواد.","لا ينتقل في الفراغ."],["لماذا نسمع الجرس؟ لأنه يهتز.","هل ينتقل الصوت في الفراغ؟ لا."],"الصوت اهتزاز ينتقل عبر وسط."),
+ L2("الجراثيم والنظافة",["الجراثيم كائنات صغيرة لا تُرى بالعين.","بعضها يسبب الأمراض.","النظافة تمنع انتشارها."],["كيف نحمي أنفسنا؟ نغسل أيدينا.","هل كل الجراثيم ضارة؟ لا."],"النظافة تحمي من الجراثيم."),
+ L2("أنواع الصخور",["الصخور الرسوبية تتكون من الرواسب.","النارية من تبريد الصهارة.","المتحولة تتحول بالحرارة والضغط."],["الغرانيت صخر ناري.","الحجر الجيري رسوبي."],"للصخور ثلاثة أنواع بحسب تكوّنها."));
+BANK[Y5+"s4"].push(L2("السنة النبوية",["السنة أقوال النبي وأفعاله.","هي المصدر الثاني بعد القرآن.","نقتدي به في أخلاقنا."],["اذكر خلقاً للنبي: الصدق.","ما المصدر الأول؟ القرآن."],"السنة النبوية مصدر للتشريع بعد القرآن."));
+BANK[Y5+"s5"].push(L2("التطوع",["التطوع عمل نافع بلا مقابل.","نشارك في تنظيف الحي أو مساعدة المحتاج.","يقوّي روح المسؤولية."],["اذكر عملاً تطوعياً: جمع الكتب.","ما فائدة التطوع؟ خدمة المجتمع."],"التطوع عطاء يخدم المجتمع."));
+const Y6="tn|السنة 6 ابتدائي|";
+BANK[Y6+"s1"]=[
+ L2("تقريب الأعداد",["نحدد المنزلة المطلوبة.","إن كان الرقم التالي 5 فأكثر نزيد واحداً.","3 678 إلى أقرب مئة 3 700."],["قرّب 4 321 إلى أقرب ألف: 4 000.","قرّب 7,86 إلى أقرب عُشر: 7,9."],"نقرّب بحسب الرقم التالي للمنزلة."),
+ L2("ضرب الأعداد العشرية",["نتجاهل الفاصلة ونضرب.","نعدّ مجموع الأرقام بعد الفاصلة.","2,5 × 1,2 = 3,00 = 3."],["1,5 × 2 = 3","0,4 × 0,3 = 0,12"],"نضرب كالصحيح ثم نعيد الفاصلة."),
+ L2("قسمة عدد عشري على عدد صحيح",["نقسم الجزء الصحيح ثم نضع الفاصلة.","نواصل القسمة على الأجزاء العشرية.","7,5 ÷ 5 = 1,5."],["9,6 ÷ 3 = 3,2","4,5 ÷ 9 = 0,5"],"نضع الفاصلة في الناتج عند تجاوز الجزء الصحيح."),
+ L2("ضرب الكسور",["نضرب البسطين ثم المقامين.","2/3 × 3/4 = 6/12 = 1/2.","نختصر قبل الضرب لتسهيل الحساب."],["1/2 × 1/3 = 1/6","3/5 × 2/3 = 6/15 = 2/5"],"نضرب البسط في البسط والمقام في المقام."),
+ L2("محيط الدائرة",["محيط الدائرة = 2 × π × نصف القطر.","نأخذ π ≈ 3,14.","القطر × π يعطي المحيط أيضاً."],["نصف القطر 5: 2 × 3,14 × 5 = 31,4.","قطر 10: المحيط 31,4."],"المحيط = 2 × π × نصف القطر."),
+ L2("مساحة القرص",["مساحة القرص = π × نصف القطر × نصف القطر.","الوحدة سم².","نصف القطر 3: 3,14 × 9 = 28,26."],["نصف القطر 2: 12,56 سم².","قطر 8: نصف القطر 4: 50,24."],"المساحة = π × نق²."),
+ L2("قياس الزوايا بالمنقلة",["نضع مركز المنقلة على رأس الزاوية.","نطابق أحد الضلعين مع الصفر.","نقرأ القياس عند الضلع الآخر."],["زاوية قائمة = 90°.","زاوية مستقيمة = 180°."],"نقيس الزاوية بالمنقلة من الصفر.")];
+BANK[Y6+"s0"]=[
+ L2("المفعول المطلق",["المفعول المطلق مصدر منصوب يؤكد الفعل.","ضربتُ ضرباً.","قد يبيّن النوع أو العدد."],["أكمل: جرى الولد ___ (جرياً).","أعرب: فرحت فرحاً."],"المفعول المطلق يؤكد الفعل أو يبيّنه."),
+ L2("الاسم الموصول",["الاسم الموصول يحتاج إلى جملة بعده تسمى الصلة.","الذي، التي، اللذان، اللواتي.","جاء الذي نجح."],["أكمل: رأيت الطالب ___ نجح.","استعمل التي في جملة."],"الموصول يحتاج صلة تكمله."),
+ L2("اسم الفاعل",["اسم الفاعل يدل على من قام بالفعل.","يأتي من الثلاثي على وزن فاعل: كاتب.","كاتب، قارئ، ذاهب."],["صغ اسم الفاعل من: درس → دارس.","من لعب → لاعب."],"اسم الفاعل يدل على من فعل."),
+ L2("اسم المفعول",["اسم المفعول يدل على من وقع عليه الفعل.","على وزن مفعول: مكتوب.","مفتوح، مسموع."],["صغ من: كتب → مكتوب.","من فتح → مفتوح."],"اسم المفعول على وزن مفعول.")];
+BANK[Y6+"s2"]=[
+ L("Le plus-que-parfait",["On le forme avec l'imparfait de avoir/être + participe passé.","J'avais mangé quand il est arrivé.","Il exprime une action antérieure."],["Il (finir) avant → avait fini.","Nous (partir) → étions partis."],"Le plus-que-parfait est antérieur au passé.","plus-que-parfait cm2"),
+ L("Les propositions subordonnées simples",["Une subordonnée dépend d'une principale.","Elle commence par que, qui, quand, parce que.","Je pense qu'il viendra."],["Souligne : Je sais que tu viens.","Complète : Il rit parce que ___."],"Une subordonnée complète la principale.","proposition subordonnée cm2"),
+ L("L'accord du participe passé avec avoir",["Il s'accorde avec le COD placé avant.","Les pommes que j'ai mangées.","Sinon il reste invariable."],["Accorde : La lettre que j'ai (écrire).","J'ai (voir) les filles."],"Avec avoir, accord avec le COD placé avant.","accord participe passé avoir"),
+ L("Le résumé de texte",["On lit pour repérer l'idée essentielle.","On supprime les détails.","On reformule avec ses mots."],["Résume un conte en 3 phrases.","Quelle est l'idée principale ?"],"Résumer, c'est garder l'essentiel.","résumé de texte cm2")];
+BANK[Y6+"s3"]=[
+ L2("الخلية",["الخلية وحدة بناء الكائن الحي.","تتكون من غشاء وسيتوبلازم ونواة.","نراها بالمجهر."],["ما أداة رؤية الخلية؟ المجهر.","ما الذي يتحكم في الخلية؟ النواة."],"الخلية أصغر وحدة حية."),
+ L2("التكاثر عند النباتات",["بعض النباتات تتكاثر بالبذور.","وأخرى بالعقل والدرنات.","الزهرة عضو التكاثر."],["اذكر نباتاً يتكاثر بالدرنات: البطاطس.","ما دور الزهرة؟ إنتاج البذور."],"النباتات تتكاثر بالبذور أو بأجزاء النبتة.")];
+BANK[Y6+"s4"]=[L2("الهجرة النبوية",["هاجر النبي من مكة إلى المدينة.","رافقه أبو بكر الصديق.","آخى بين المهاجرين والأنصار."],["إلى أين هاجر النبي؟ المدينة.","من رافقه؟ أبو بكر."],"الهجرة بداية بناء مجتمع التآخي.")];
+BANK[Y6+"s5"]=[L2("تحمل المسؤولية",["المسؤولية أن نؤدي ما علينا.","نتحمل نتائج أفعالنا.","نبدأ بمسؤولياتنا الصغيرة."],["رتب غرفتك.","اعتذر إن أخطأت."],"المسؤولية التزام بنتائج أفعالنا.")];
+SUBJ_TN1[0].lessons[0].more="الأعداد من 1 إلى 10 هي أساس كل الرياضيات. ابدأ بتدريب الطفل على العدّ بأشياء حقيقية: أقلام، ملاعق، حبات تمر. اجعله يلمس كل شيء مرة واحدة ويقول العدد بصوت عال. ثم اعرض عليه بطاقات الأرقام ليطابق بين الكمية والرقم. بعد ذلك اسأله عن العدد الأكبر والأصغر بوضع مجموعتين أمامه. أخطاء شائعة: العدّ بسرعة دون لمس، أو عدّ الشيء نفسه مرتين. علاجها: ضع الأشياء في صف مستقيم وحرّكها إلى الجانب بعد عدّها. تمرين منزلي: عدّ درجات السلم والصحون على المائدة يومياً.";
+SUBJ_TN1[0].lessons[1].more="الجمع في هذا العمر هو ضمّ كميتين. استعمل الأشياء الملموسة أولاً ثم انتقل إلى الرسم ثم إلى الأرقام. علّم الطفل استراتيجية العدّ التصاعدي: ابدأ من العدد الأكبر وأضف الأصغر. مثال: 6 + 3، قل ستة ثم سبعة ثمانية تسعة. اربط بين الجمع وحياة الطفل: كم لعبة عندك وكم ستصبح إن أُعطيت اثنتين؟ ركّز على أن الترتيب لا يغيّر النتيجة (3 + 4 = 4 + 3) لأنها تختصر الحفظ. تمرين: لعبة النرد، يرمي الطفل نردين ويجمع النقاط.";
+BANK[Y6+"s1"].push(
+ L2("قسمة الكسور",["لقسمة كسر على كسر نضرب في مقلوب الثاني.","2/3 ÷ 4/5 = 2/3 × 5/4 = 10/12 = 5/6.","مقلوب العدد الصحيح 4 هو 1/4."],["1/2 ÷ 1/4 = 2","3/4 ÷ 3 = 1/4"],"نقسم بالضرب في المقلوب."),
+ L2("السرعة والمسافة والزمن",["السرعة = المسافة ÷ الزمن.","المسافة = السرعة × الزمن.","سيارة تقطع 120 كم في ساعتين: سرعتها 60 كم/س."],["60 كم/س لمدة 3 ساعات = 180 كم.","240 كم في 4 ساعات: 60 كم/س."],"السرعة = المسافة ÷ الزمن."),
+ L2("التمثيل البياني بالأعمدة",["نجمع المعطيات في جدول.","نرسم محورين ونختار سلماً مناسباً.","نرسم عموداً لكل فئة."],["مثّل: تفاح 5، موز 3، برتقال 4.","أي فئة أكبر؟ التفاح."],"الأعمدة تقارن القيم بصرياً."),
+ L2("مقياس الرسم",["المقياس يربط الطول على الخريطة بالطول الحقيقي.","1/1000 تعني 1 سم يمثل 1000 سم.","نحوّل الوحدات قبل الحساب."],["على خريطة 1/100: 5 سم تمثل 500 سم.","المسافة الحقيقية 20 م بمقياس 1/200: 10 سم."],"المقياس ينسب الرسم إلى الحقيقة."),
+ L2("مساحة متوازي الأضلاع",["مساحته = القاعدة × الارتفاع.","الارتفاع عمودي على القاعدة.","يشبه المستطيل بعد قص مثلث ولصقه."],["قاعدة 8 وارتفاع 5: 40 سم².","قاعدة 6 وارتفاع 3: 18."],"المساحة = القاعدة × الارتفاع."),
+ L2("تحويل وحدات الزمن",["الساعة 60 دقيقة والدقيقة 60 ثانية.","اليوم 24 ساعة والسنة 12 شهراً.","نضرب عند الانتقال إلى وحدة أصغر ونقسم إلى أكبر."],["2,5 ساعة = 150 دقيقة.","180 ثانية = 3 دقائق."],"نحوّل الزمن بالضرب والقسمة على 60 أو 24."),
+ L2("الأعداد الأولية وتحليل العدد",["العدد الأولي له قاسمان: 1 ونفسه.","نحلل العدد إلى جداء أعداد أولية: 12 = 2 × 2 × 3.","2 هو العدد الأولي الزوجي الوحيد."],["حلّل 18 = 2 × 3 × 3.","هل 7 أولي؟ نعم."],"كل عدد غير أولي يُحلَّل إلى أعداد أولية."),
+ L2("الخصم والزيادة بالنسبة المئوية",["الخصم 20% من 50 د = 10 د.","الثمن بعد الخصم = 50 − 10 = 40 د.","الزيادة نضيفها إلى الأصل."],["خصم 10% على 80 د: 72 د.","زيادة 5% على 200 د: 210 د."],"نحسب النسبة من الأصل ثم نطرح أو نضيف."),
+ L2("حجم متوازي المستطيلات: تطبيقات",["الحجم = الطول × العرض × الارتفاع.","1 ل = 1000 سم³ (1 دسم³).","نحوّل الوحدات قبل الضرب."],["خزان 20 × 10 × 5 سم: 1000 سم³ = 1 ل.","كم لتراً في 50 دسم³؟ 50 ل."],"الحجم يساوي ضرب الأبعاد الثلاثة."));
+BANK[Y6+"s0"].push(
+ L2("الفعل المبني للمجهول",["نحذف الفاعل ونبني الفعل: كُتب الدرس.","في الماضي نضم أوله ونكسر ما قبل آخره.","المفعول به يصبح نائب فاعل مرفوعاً."],["حوّل: كتب الولد الدرس → كُتب الدرس.","حوّل: فتح الباب → فُتح الباب."],"المبني للمجهول يحذف الفاعل ويرفع المفعول."),
+ L2("الاستثناء بإلا",["نستثني بعض الجملة: جاء الطلاب إلا علياً.","المستثنى منصوب بعد إلا في الكلام التام الموجب.","إلا أداة استثناء."],["أكمل: حضر الجميع إلا ___ (زيداً).","كوّن جملة فيها إلا."],"إلا تخرج ما بعدها من حكم ما قبلها."),
+ L2("التوكيد",["التوكيد يقوّي المعنى: جاء الأمير نفسه.","ألفاظه: نفس، عين، كل، جميع.","يتبع المؤكَّد في الإعراب."],["أكّد: حضر الطلاب كلهم.","أكّد بنفس: رأيت الرجل نفسه."],"التوكيد يمنع الشك ويقوي المعنى."),
+ L2("الاسم المنسوب",["ننسب الاسم بإضافة ياء مشددة: تونس → تونسي.","نحذف التاء المربوطة قبلها: مكة → مكي.","للمؤنث: تونسية."],["انسب: مصر → مصري.","انسب: بغداد → بغدادي."],"النسبة بياء مشددة في آخر الاسم."),
+ L2("أنواع الخبر",["قد يكون الخبر مفرداً: العلمُ نورٌ.","أو جملة: الولدُ يقرأ.","أو شبه جملة: الكتابُ على الطاولة."],["حدد نوع الخبر: الشمس تشرق.","الطالب في المكتبة."],"الخبر مفرد أو جملة أو شبه جملة."),
+ L2("علامات الإعراب",["الأصلية: الضمة والفتحة والكسرة والسكون.","الفرعية: الألف والواو والياء وثبوت النون.","نحدد العلامة بحسب نوع الكلمة."],["علامة رفع جمع المذكر السالم: الواو.","علامة نصب المثنى: الياء."],"لكل موضع علامات أصلية وفرعية."),
+ L2("كتابة قصة",["نختار الشخصيات والمكان والزمان.","نقدّم العقدة ثم الحل.","نختم بعبرة."],["اكتب قصة من 8 جمل عن الصدق.","ما العقدة في قصتك؟"],"القصة تبدأ بتقديم وتنتهي بحل."),
+ L2("كتابة تقرير قصير",["نحدد الموضوع والمصدر.","ننظم المعلومات في فقرات.","نكتب الاستنتاج."],["اكتب تقريراً عن زيارة مدرسية.","ما الاستنتاج؟"],"التقرير يعرض معلومات منظمة بوضوح."));
+BANK[Y6+"s2"].push(
+ L("Le passé simple (3e personne)",["Le passé simple s'emploie dans les récits écrits.","Il chanta, ils chantèrent.","Il dit, il fit, il vint."],["Mets au passé simple : Il (parler) → parla.","Ils (finir) → finirent."],"Le passé simple raconte des actions achevées.","passé simple 3e personne"),
+ L("Les connecteurs logiques",["Ils relient les idées : mais, donc, car, or, ou.","Mais marque l'opposition, donc la conséquence.","Ils structurent le texte."],["Relie : Il pleut, ___ je reste → donc.","Complète avec mais."],"Les connecteurs organisent le raisonnement.","connecteurs logiques cm2"),
+ L("La cause et la conséquence",["La cause répond à pourquoi ? : parce que, car.","La conséquence : donc, alors, si bien que.","Je suis fatigué parce que j'ai couru."],["Cause : Il est malade car ___.","Conséquence : Il pleut, donc ___."],"Cause = pourquoi, conséquence = résultat.","cause conséquence cm2"),
+ L("Le texte explicatif",["Il répond à une question : comment ? pourquoi ?","Il est clair et organisé.","On utilise des exemples."],["Explique comment se forme la pluie.","Écris deux phrases explicatives."],"Un texte explicatif informe et clarifie.","texte explicatif cm2"),
+ L("La voix passive",["Le sujet subit l'action : la souris est mangée par le chat.","On utilise être + participe passé.","L'agent est introduit par par."],["Mets au passif : Le chat mange la souris.","Reconnais : Le livre est lu par Paul."],"Au passif, le sujet subit l'action.","voix passive cm2"),
+ L("leur / leurs",["leur pronom : je leur parle.","leur / leurs déterminant : leur maison, leurs maisons.","leurs prend s devant un pluriel."],["Je ___ donne un livre → leur.","Ils lavent ___ mains → leurs."],"Leur pronom reste invariable.","leur leurs homophones"),
+ L("Les niveaux de langue",["Familier, courant et soutenu.","Bagnole = familier, voiture = courant, automobile = soutenu.","On s'adapte à la situation."],["Mets en courant : C'est super.","Donne un synonyme soutenu de manger."],"On choisit le niveau de langue selon la situation.","niveaux de langue cm2"));
+BANK[Y6+"s3"].push(
+ L2("التركيب الضوئي",["النبتة الخضراء تصنع غذاءها بالضوء.","تأخذ الماء من الجذر وغاز CO₂ من الهواء.","تطلق الأكسجين."],["ما الغاز الذي تطلقه النباتات؟ الأكسجين.","ما مصدر الطاقة؟ الضوء."],"النبات يصنع غذاءه بالتركيب الضوئي."),
+ L2("الطاقات المتجددة",["هي طاقات لا تنفد: الشمس والرياح والماء.","تقلل التلوث.","تونس مناسبة للطاقة الشمسية."],["اذكر طاقة متجددة: الرياح.","ما مصدر الطاقة الشمسية؟ الشمس."],"الطاقات المتجددة نظيفة ومتجددة."),
+ L2("التلوث",["التلوث تغيّر يضر البيئة.","أنواعه: هوائي ومائي وأرضي.","نقلل منه بإعادة التدوير."],["اذكر مصدر تلوث الهواء: دخان المصانع.","كيف نقلل؟ فرز النفايات."],"التلوث ضار والتقليل منه مسؤولية الجميع."),
+ L2("الفقاريات واللافقاريات",["الفقاريات لها عمود فقري.","اللافقاريات بلا عمود فقري: الحشرات والديدان.","نصنّف الحيوانات بحسب الهيكل."],["صنّف: سمكة (فقاريات)، نحلة (لافقاريات).","هل للقطة عمود فقري؟ نعم."],"الحيوانات فقاريات ولافقاريات."));
+BANK[Y6+"s4"].push(
+ L2("رحمة النبي",["كان النبي رحيماً بالصغار والكبار.","رفق بالحيوان وحثّ عليه.","نقتدي به في الرحمة."],["كيف نرحم الحيوان؟ بإطعامه.","كيف نرحم الصغير؟ باللطف."],"الرحمة خلق نبوي نقتدي به."),
+ L2("الإحسان",["الإحسان إتقان العمل وحسن المعاملة.","نحسن إلى الوالدين والجيران.","الإحسان يزرع المحبة."],["أتقن واجبك.","أحسن إلى جارك."],"الإحسان إتقان وإحسان للناس."));
+BANK[Y6+"s5"].push(L2("المشاركة في الحياة العامة",["المواطن يشارك في الانتخابات والعمل التطوعي.","يحترم القانون ويدافع عن حقوقه.","يتابع شؤون مدينته."],["اذكر طريقة للمشاركة: التطوع.","لماذا نحترم القانون؟ ليعيش الجميع بأمان."],"المشاركة واجب وحق للمواطن."));
+const Y7="tn|السابعة أساسي|";
+BANK[Y7+"s1"]=[
+ L2("الأعداد الصحيحة النسبية",["العدد الصحيح النسبي له إشارة: موجب أو سالب.","نمثله على مستقيم مدرّج: السالب يسار الصفر والموجب يمينه.","القيمة المطلقة هي المسافة إلى الصفر: |−4| = 4."],["قارن: −3 … 2 → <.","ما العدد المقابل لـ 5؟ −5."],"الأعداد النسبية موجبة وسالبة وتُمثَّل على مستقيم."),
+ L2("جمع وطرح الأعداد النسبية",["جمع عددين بالإشارة نفسها: نجمع القيمتين ونحتفظ بالإشارة.","جمع إشارتين مختلفتين: نطرح الأصغر من الأكبر ونأخذ إشارة الأكبر.","طرح عدد = جمع مقابله."],["(−3) + (−4) = −7","5 − 8 = −3"],"نعتمد القيمة المطلقة والإشارة عند الجمع."),
+ L2("ضرب وقسمة الأعداد النسبية",["إشارتان متماثلتان: الناتج موجب.","إشارتان مختلفتان: الناتج سالب.","نضرب أو نقسم القيمتين المطلقتين."],["(−2) × (−5) = 10","(−12) ÷ 3 = −4"],"قاعدة الإشارات: المتماثلتان +، المختلفتان −."),
+ L2("اختصار الكسور وترتيبها",["نقسم البسط والمقام على القاسم المشترك الأكبر.","نوحّد المقامات للمقارنة.","12/18 = 2/3."],["اختصر 15/20 = 3/4.","رتب: 1/2 ، 2/3 ، 3/4."],"نوحد المقامات لنقارن الكسور."),
+ L2("الأعداد العشرية",["نحول الكسر العشري إلى عدد عشري: 3/10 = 0,3.","نجمع ونطرح بمحاذاة الفاصلة.","نضرب كالصحيح ثم نعيد الفاصلة."],["2,4 + 1,35 = 3,75","1,2 × 0,5 = 0,6"],"نصف الفواصل ثم نحسب."),
+ L2("التناسبية",["كميتان متناسبتان إذا ثبت حاصل قسمتهما.","نستعمل جدولاً: 2 → 6 ، 4 → 12.","معامل التناسب = 6 ÷ 2 = 3."],["3 كغ بـ 9 د: 5 كغ بـ 15 د.","أكمل: 2 → 10 ، 7 → 35."],"التناسبية علاقة ثابتة بين كميتين."),
+ L2("الزوايا",["الزوايا المتتامة مجموعها 90°.","المتكاملة مجموعها 180°.","المتقابلتان بالرأس متقايستان."],["متممة 35° هي 55°.","متممة 100° إلى 180° هي 80°."],"المتتامة 90° والمتكاملة 180°."),
+ L2("المثلثات",["مجموع زوايا المثلث 180°.","أنواعه: متساوي الأضلاع، متساوي الساقين، قائم.","في المثلث القائم ضلعا الزاوية القائمة وقطر."],["مثلث زاويتاه 60° و70°: الثالثة 50°.","هل 90° و45° و45° مثلث؟ نعم."],"مجموع زوايا المثلث 180°."),
+ L2("المستقيمان المتوازيان والمتعامدان",["المتوازيان لا يلتقيان.","المتعامدان يلتقيان بزاوية قائمة.","منصف قطعة هو المستقيم العمودي عليها من منتصفها."],["ارسم عمودياً على قطعة.","ارسم موازياً لمستقيم."],"نرسم المتوازي والعمودي بالمسطرة والكوس.")];
+BANK[Y7+"s0"]=[
+ L2("الفعل اللازم والمتعدي",["اللازم لا يحتاج إلى مفعول: جلس الولد.","المتعدي يحتاج إلى مفعول: قرأ الولد كتاباً.","نختبر بإضافة هاء الضمير."],["صنف: نام، كتب.","كوّن جملة بفعل متعدٍّ."],"المتعدي له مفعول واللازم بلا مفعول."),
+ L2("التشبيه",["التشبيه ربط شيئين بصفة مشتركة.","أركانه: المشبه والمشبه به وأداة الشبه ووجه الشبه.","هو كالأسد شجاعة."],["حدد المشبه: العلم كالنور.","اجعل التشبيه: الصديق ___ كالمرآة."],"التشبيه يقارن شيئين بصفة مشتركة."),
+ L2("النص السردي",["السرد يحكي أحداثاً متتابعة.","فيه شخصيات وزمان ومكان وعقدة.","نستعمل الأفعال الماضية."],["لخص حدث القصة.","حدد الشخصيات."],"النص السردي يروي أحداثاً مرتبة."),
+ L2("النص الوصفي",["الوصف يصوّر الشيء بالتفصيل.","نستعمل النعوت والتشبيه.","نرتب المشهد من الكل إلى الجزء."],["صف غرفتك.","استخرج صفة من النص."],"الوصف يرسم الصورة بالألفاظ."),
+ L2("المفعول لأجله",["هو مصدر يبيّن سبب الفعل.","ينتصب: وقفت احتراماً للمعلم.","نسأل: لماذا؟"],["أكمل: ذهبت إلى المدرسة ___ (طلباً) للعلم.","حدد المفعول لأجله: ساعدته رحمة به."],"المفعول لأجله يذكر سبب الفعل.")];
+BANK[Y7+"s2"]=[
+ L("Sujet, COD et COI",["Le sujet fait l'action.","Le COD répond à quoi ? / qui ? : Je mange une pomme.","Le COI se construit avec à : Je parle à Paul."],["Trouve le COD : Elle lit un livre.","Trouve le COI : Il pense à toi."],"COD sans préposition, COI avec à ou de.","sujet COD COI collège"),
+ L("La phrase simple et complexe",["Phrase simple : un seul verbe conjugué.","Phrase complexe : plusieurs verbes.","On relie avec et, mais, parce que."],["Combien de verbes : Je sors quand il pleut ? deux.","Transforme en phrase complexe."],"La phrase complexe contient plusieurs propositions.","phrase simple complexe"),
+ L("Le récit et la description",["Le récit raconte des événements.","La description présente le décor.","On utilise le passé et l'imparfait."],["Décris un lieu.","Raconte un souvenir."],"Le récit avance, la description arrête le temps.","récit description 6e"),
+ L("Les temps du passé",["L'imparfait pour les habitudes.","Le passé composé pour les actions précises.","Le plus-que-parfait pour l'antériorité."],["Hier, il (pleuvoir) et je (rester).","Choisis le bon temps."],"Chaque temps du passé a son rôle.","imparfait passé composé collège"),
+ L("La ponctuation du dialogue",["On met des guillemets ou des tirets.","On change de ligne à chaque réplique.","On ajoute un verbe de parole."],["Ponctue : il dit je viens.","Écris un dialogue à deux voix."],"Le dialogue se ponctue avec des tirets.","ponctuation du dialogue")];
+BANK[Y7+"s3"]=[
+ L("Present simple",["We use present simple for habits: I play football every day.","He/she/it takes -s: She plays.","Negative: do not / does not."],["He (go) to school → goes.","They (not like) milk → do not like."],"Present simple is for habits and facts.","present simple for kids"),
+ L("Present continuous",["Use am/is/are + verb-ing.","I am reading now.","It describes actions happening now."],["She ___ (watch) TV → is watching.","We ___ (play) → are playing."],"Present continuous = actions now.","present continuous for kids"),
+ L("Past simple (regular verbs)",["Add -ed: played, watched.","Time words: yesterday, last week.","Negative: did not + base verb."],["I (visit) my aunt yesterday → visited.","She did not (play) → play."],"Regular verbs add -ed in the past.","past simple regular verbs"),
+ L("There is / There are",["There is + singular noun.","There are + plural noun.","Question: Is there…? Are there…?"],["There ___ a book → is.","There ___ two pens → are."],"There is/are describe what exists.","there is there are for kids")];
+BANK[Y7+"s4"]=[
+ L2("تنوّع الكائنات الحية",["الكائنات الحية متنوعة: نباتات وحيوانات وفطريات.","لكل كائن بيئة يعيش فيها.","نصنّف بحسب خصائص مشتركة."],["اذكر كائناً مائياً: السمك.","اذكر نباتاً صحراوياً: الصبار."],"التنوع الحيوي ثروة نحافظ عليها."),
+ L2("الخلية",["الخلية وحدة بناء الكائن.","تتكون من غشاء وسيتوبلازم ونواة.","الخلية النباتية لها جدار."],["ما الذي تتميز به الخلية النباتية؟ الجدار.","ما أداة رؤية الخلية؟ المجهر."],"الخلية أصغر وحدة حية."),
+ L2("تصنيف الحيوانات",["الفقاريات: ثدييات وطيور وزواحف وبرمائيات وأسماك.","اللافقاريات: حشرات وعنكبيات ورخويات.","نصنف بحسب الغطاء والتنفس والتكاثر."],["صنف الدلفين: ثدييات.","صنف النحلة: حشرات."],"التصنيف يرتب الحيوانات بحسب الخصائص.")];
+BANK[Y7+"s5"]=[
+ L2("المادة وحالاتها",["للمادة ثلاث حالات: صلبة وسائلة وغازية.","الانصهار والتجمد والتبخر والتكثف تحولات.","تختلف الحالات بحركة الجزيئات."],["انصهار الجليد تحول صلب إلى سائل.","تبخر الماء تحول سائل إلى غاز."],"المادة تتحول بين حالاتها بالحرارة."),
+ L2("الكتلة والحجم",["الكتلة بالكيلوغرام والميزان.","الحجم باللتر أو بالسنتيمتر المكعب.","نقيس حجم الجسم الصلب بالإزاحة."],["كتلة 2 كغ = 2000 غ.","حجم 1 ل = 1000 مل."],"الكتلة والحجم مقداران مختلفان."),
+ L2("الدارة الكهربائية",["الدارة: مولّد ومصباح وأسلاك وقاطع.","تضيء عندما تكون مغلقة.","نتجنب لمس المآخذ."],["ارسم دارة بمصباح.","متى يضيء المصباح؟ عند غلق الدارة."],"الدارة المغلقة يمر فيها التيار.")];
+BANK[Y7+"s6"]=[
+ L2("الإنسان ومصادر التاريخ",["التاريخ يدرس ماضي الإنسان.","مصادره: وثائق وآثار وروايات.","نرتب الأحداث على خط زمني."],["اذكر مصدراً أثرياً: العملة القديمة.","ما الفرق بين ما قبل التاريخ والتاريخ؟ الكتابة."],"التاريخ يعتمد على مصادر متنوعة."),
+ L2("قرطاج: النشأة",["أسس الفينيقيون قرطاج سنة 814 ق.م.","ارتبطت بالأميرة عليسة.","صارت قوة تجارية وبحرية."],["أين تقع قرطاج؟ قرب تونس العاصمة.","ماذا اشتهر القرطاجيون؟ بالتجارة البحرية."],"قرطاج مدينة فينيقية أصبحت إمبراطورية بحرية."),
+ L2("حضارة وادي النيل",["قامت على نهر النيل.","اخترع المصريون الكتابة الهيروغليفية.","بنوا الأهرامات."],["ما النهر؟ النيل.","ما الكتابة؟ الهيروغليفية."],"النيل صنع حضارة مصر القديمة.")];
+BANK[Y7+"s7"]=[
+ L2("الخريطة والاتجاهات",["الاتجاهات الأصلية: شمال وجنوب وشرق وغرب.","البوصلة تدلّ على الشمال.","المقياس ومفتاح الخريطة يفسران الرموز."],["أين الشمال في الخريطة؟ في الأعلى.","ما فائدة المفتاح؟ شرح الرموز."],"الخريطة تحتاج اتجاهات ومقياساً ومفتاحاً."),
+ L2("التضاريس",["الجبال والسهول والهضاب والأودية.","في تونس جبال الظهر الشرقي والسهول الساحلية.","نصف التضاريس بالارتفاع."],["اذكر سهلاً تونسياً: سهل مجردة.","ما أعلى قمة؟ جبل الشعانبي."],"التضاريس أشكال سطح الأرض."),
+ L2("المناخ",["المناخ حالة الجو الطويلة.","عناصره: حرارة وأمطار ورياح.","في تونس مناخ متوسطي في الشمال وصحراوي في الجنوب."],["أين المطر أغزر؟ في الشمال.","كيف الصيف؟ حار."],"المناخ يتأثر بالموقع والارتفاع.")];
+BANK[Y7+"s8"]=[
+ L2("مكونات الحاسوب",["الأجهزة المادية: وحدة مركزية وشاشة ولوحة مفاتيح وفأرة.","المعالج هو دماغ الحاسوب.","الذاكرة تخزن البيانات."],["ما جهاز الإدخال؟ لوحة المفاتيح.","ما جهاز الإخراج؟ الشاشة."],"الحاسوب أجهزة إدخال ومعالجة وإخراج."),
+ L2("نظام التشغيل والملفات",["نظام التشغيل يدير الحاسوب.","الملف وثيقة والمجلد يحوي ملفات.","ننظم الملفات بأسماء واضحة."],["أنشئ مجلداً باسمك.","ما الفرق بين الملف والمجلد؟ المجلد يحوي الملفات."],"نظام التشغيل ينظم عمل الحاسوب.")];
+BANK[Y7+"s1"].push(
+ L2("التماثل المحوري",["محور التماثل خط يجعل الشكل نصفين متطابقين.","مناظر نقطة هو نقطة على الجهة الأخرى بالمسافة نفسها.","للمربع أربعة محاور وللمستطيل اثنان."],["ارسم مناظر المثلث بالنسبة إلى مستقيم.","كم محوراً للمثلث متساوي الأضلاع؟ ثلاثة."],"التماثل المحوري يحافظ على الأطوال والزوايا."),
+ L2("الحساب الحرفي: مدخل",["نرمز لعدد مجهول بحرف: س.","3س + 2 عبارة حرفية.","نعوّض س بقيمة لنحسب العبارة."],["إذا س = 4 فإن 3س + 2 = 14.","اكتب: عدد مضاف إليه 5 → س + 5."],"الحرف يمثل عدداً مجهولاً أو متغيراً."),
+ L2("الإحصاء: الجداول والمخططات",["نجمع المعطيات في جدول تكراري.","نرسم مخططاً بالأعمدة أو دائرياً.","نقرأ المعطيات من المخطط."],["رتب: 3، 5، 3، 4 في جدول.","أي قيمة أكثر تكراراً؟ 3."],"المخططات تلخص المعطيات."),
+ L2("محيط الأشكال ومساحتها",["محيط المستطيل = 2 × (الطول + العرض).","مساحته = الطول × العرض.","مساحة المثلث = (القاعدة × الارتفاع) ÷ 2."],["مستطيل 5 × 3: المحيط 16 والمساحة 15.","مثلث قاعدته 6 وارتفاعه 4: 12."],"نختار الصيغة بحسب الشكل."));
+BANK[Y7+"s0"].push(
+ L2("إعراب الجملة البسيطة",["نبدأ بتحديد الفعل أو المبتدأ.","نعرب الفاعل والمفعول به.","ننتبه إلى علامات الرفع والنصب والجر."],["أعرب: كتب الولدُ الدرسَ.","أعرب: الطالبُ مجتهدٌ."],"الإعراب يحدد وظيفة الكلمة وعلامتها."),
+ L2("تلخيص نص",["نقرأ النص مرتين.","نستخرج الفكرة الرئيسية.","نعيد صياغتها بإيجاز."],["لخص فقرة في جملتين.","أين الفكرة الرئيسية؟ في الأول عادة."],"التلخيص يحافظ على المعنى بأقل ألفاظ."));
+BANK[Y7+"s2"].push(
+ L("Le complément du nom",["Il complète un nom : une tasse de thé.","Il est introduit par de, à, en.","Il précise le nom."],["Souligne : un livre d'histoire.","Complète : une boîte ___ bois."],"Le complément du nom précise le nom.","complément du nom collège"),
+ L("La lettre formelle",["On écrit le lieu et la date.","On commence par Madame/Monsieur.","On termine par une formule de politesse."],["Écris une lettre de remerciement.","Trouve la formule de politesse."],"La lettre formelle suit une structure précise.","lettre formelle collège"));
+BANK[Y7+"s3"].push(
+ L("Can / can't",["Can shows ability: I can swim.","Can't means cannot: She can't drive.","Question: Can you…?"],["I ___ (can) run fast.","___ you swim? Yes, I can."],"Can expresses ability.","can cant for kids"),
+ L("Possessive adjectives",["my, your, his, her, its, our, their.","This is my book.","They go before a noun."],["___ (I) pen → my.","___ (we) house → our."],"Possessive adjectives show ownership.","possessive adjectives for kids"));
+BANK[Y7+"s4"].push(L2("الغذاء والهضم",["الأغذية: بروتينات ونشويات ودهون وفيتامينات.","الهضم يحوّل الغذاء إلى جزيئات صغيرة.","تمتص الأمعاء المواد الغذائية."],["أين يمتص الغذاء؟ في الأمعاء.","ما دور الأسنان؟ تقطيع الطعام."],"الهضم يفكك الغذاء ليمتصه الجسم."));
+BANK[Y7+"s5"].push(L2("الضوء وانتشاره",["الضوء ينتشر في خط مستقيم.","الأجسام المضيئة تصدر ضوءاً.","نرى الأجسام لأنها تعكس الضوء."],["اذكر جسماً مضيئاً: الشمس.","ما الظل؟ منطقة لا يصلها الضوء."],"الضوء ينتشر مستقيماً ويصنع الظل."));
+BANK[Y7+"s9"]=[L2("أركان الإيمان",["أركان الإيمان ستة: الله والملائكة والكتب والرسل واليوم الآخر والقدر.","الإيمان قول وعمل.","نربي إيماننا بالعلم والعمل."],["كم ركناً للإيمان؟ ستة.","اذكر ركناً: الإيمان بالرسل."],"الإيمان ستة أركان يعتقدها المسلم.")];
+const Y8="tn|الثامنة أساسي|";
+BANK[Y8+"s1"]=[
+ L2("الجذر التربيعي",["الجذر التربيعي لـ 9 هو 3 لأن 3² = 9.","نكتب √9 = 3.","الجذر يُعرَّف للأعداد الموجبة."],["√16 = 4","√25 = 5"],"الجذر التربيعي عكس التربيع."),
+ L2("نظرية فيثاغورس",["في المثلث القائم: مربع الوتر = مجموع مربعي الضلعين الآخرين.","أ² + ب² = ج².","نستعملها لحساب ضلع مجهول."],["ضلعان 3 و4: الوتر 5.","وتر 13 وضلع 5: الضلع الآخر 12."],"نظرية فيثاغورس تربط أضلاع المثلث القائم."),
+ L2("المعادلات من الدرجة الأولى",["نعزل المجهول بعمليات متكافئة.","ما نفعله في طرف نفعله في الآخر.","2س + 3 = 11 → 2س = 8 → س = 4."],["حل: س + 5 = 9.","حل: 3س = 12."],"نحل المعادلة بعزل المجهول."),
+ L2("الدالة الخطية",["الدالة الخطية ر(س) = أ × س.","تمثيلها مستقيم يمر من الأصل.","أ هو معامل التناسب."],["ر(س) = 2س: ر(3) = 6.","هل المستقيم يمر بالأصل؟ نعم."],"الدالة الخطية تناسبية وتمثيلها مستقيم."),
+ L2("الإحصاء: المتوسط والوسيط",["المتوسط = المجموع ÷ عدد القيم.","الوسيط هو القيمة التي تتوسط القيم المرتبة.","يعطيان فكرة عن مركز المعطيات."],["المتوسط 2 و4 و6 = 4.","وسيط 3 و5 و9 = 5."],"المتوسط والوسيط مؤشران مركزيان."),
+ L2("النشر والتفكيك",["النشر: ك(أ + ب) = كأ + كب.","التفكيك هو العملية العكسية.","3(س + 2) = 3س + 6."],["انشر: 2(س + 5) = 2س + 10.","فكّك: 4س + 8 = 4(س + 2)."],"النشر والتفكيك عمليتان متعاكستان."),
+ L2("القوى",["أ^ن حاصل ضرب أ في نفسه ن مرة.","2³ = 8.","أ^م × أ^ن = أ^(م+ن)."],["3² × 3³ = 3⁵ = 243.","10³ = 1000."],"القوة اختصار للضرب المتكرر.")];
+BANK[Y8+"s0"]=[
+ L2("الاستعارة",["الاستعارة تشبيه حُذف أحد طرفيه.","رأيت أسداً يخطب: أي رجلاً شجاعاً.","تجعل الأسلوب أقوى."],["حدد الاستعارة: ابتسمت الشمس.","أعد التشبيه: هو كالأسد."],"الاستعارة تشبيه بليغ حُذف أحد طرفيه."),
+ L2("النص الحجاجي",["يقنع القارئ بفكرة.","فيه دعوى وحجج وأمثلة وخاتمة.","نستعمل الروابط: لأن، إذن، لكن."],["اكتب دعوى وحجتين.","ما الرابط في: تعلّم لأن العلم نور؟ لأن."],"الحجاج يقنع بحجج مرتبة."),
+ L2("إعراب المضارع",["المضارع مرفوع في الأصل: يكتبُ.","ينصب بعد أن ولن: لن يكتبَ.","يجزم بعد لم ولا الناهية: لم يكتبْ."],["أعرب: لم يحضرْ.","أعرب: لن أذهبَ."],"المضارع يُرفع وينصب ويجزم."),
+ L2("التمييز",["التمييز اسم نكرة يزيل غموضاً: اشتريت كيلاً قمحاً.","يكون منصوباً.","نسأل: ماذا؟"],["حدد التمييز: عندي عشرون كتاباً.","أكمل: ملأت الكأس ___ (ماءً)."],"التمييز يوضح المبهم وهو منصوب.")];
+BANK[Y8+"s2"]=[
+ L("Le discours indirect",["On rapporte les paroles sans guillemets.","Il a dit qu'il viendrait.","Les pronoms et temps changent."],["Transforme : Il dit : « Je pars. » → Il dit qu'il part.","Rapporte une question."],"Le discours indirect transforme les paroles citées.","discours indirect collège"),
+ L("La proposition relative",["Elle complète un nom avec qui, que, où, dont.","L'élève qui travaille réussit.","Elle suit son antécédent."],["Complète : Le livre ___ je lis → que.","Souligne la relative."],"La relative complète l'antécédent.","proposition relative collège"),
+ L("Le texte argumentatif",["Il défend une idée avec des arguments.","On donne des exemples.","On conclut."],["Écris trois arguments pour le sport.","Quelle est la thèse ?"],"On argumente avec thèse, arguments et exemples.","texte argumentatif collège")];
+BANK[Y8+"s3"]=[
+ L("Past continuous",["Use was/were + verb-ing.","I was reading when he called.","It describes actions in progress in the past."],["She ___ (sleep) → was sleeping.","They ___ (play) → were playing."],"Past continuous = action in progress.","past continuous"),
+ L("Comparatives and superlatives",["Add -er: taller; more + long adjectives: more interesting.","Superlative: the tallest, the most interesting.","Than compares two things."],["small → smaller.","good → better."],"Comparative compares two, superlative compares many.","comparative superlative"),
+ L("Future with will",["Will + base verb: I will help.","Negative: will not (won't).","We use it for predictions and promises."],["Tomorrow it ___ rain → will.","I ___ (not) forget → won't."],"Will expresses predictions and promises.","will future english")];
+BANK[Y8+"s4"]=[
+ L2("الدورة الدموية",["القلب يضخ الدم.","الشرايين تنقله من القلب والأوردة إليه.","الدم يحمل الأكسجين والغذاء."],["ما دور القلب؟ ضخ الدم.","أين يتبادل الدم الغازات؟ في الرئتين."],"الدم يدور بين القلب والأعضاء."),
+ L2("التنفس عند الإنسان",["يدخل الهواء من الأنف إلى الرئتين.","يتبادل الدم الأكسجين وثاني أكسيد الكربون في الأسناخ.","نزفر ثاني أكسيد الكربون."],["أين يحصل تبادل الغازات؟ في الأسناخ.","ما الغاز الذي نستنشقه؟ الأكسجين."],"التنفس يمدّنا بالأكسجين.")];
+BANK[Y8+"s5"]=[
+ L2("القوة والحركة",["القوة تغيّر حركة الجسم أو شكله.","تقاس بالنيوتن.","القوة لها نقطة تأثير واتجاه وشدة."],["ما وحدة القوة؟ النيوتن.","ما الذي يغيّر الحركة؟ القوة."],"القوة تحرّك الأجسام أو تشوّهها."),
+ L2("الضغط",["الضغط = القوة ÷ المساحة.","وحدته الباسكال.","نقصّ المساحة فيزيد الضغط."],["لماذا السكين الحاد يقطع؟ مساحة صغيرة.","ضغط 100 نيوتن على 2 م²: 50 باسكال."],"الضغط يزيد بقلة المساحة.")];
+BANK[Y8+"s6"]=[L2("الفتح الإسلامي لإفريقية",["بدأ الفتح في القرن الأول الهجري.","أسس عقبة بن نافع مدينة القيروان.","أصبحت القيروان عاصمة العلم."],["من أسس القيروان؟ عقبة بن نافع.","ماذا كانت القيروان؟ عاصمة وعلم."],"القيروان أول عاصمة إسلامية في تونس.")];
+BANK[Y8+"s7"]=[L2("السكان في تونس",["تونس بلد متوسطي فيه نحو عدة ملايين من السكان.","يتركز السكان في الشريط الساحلي.","تتأثر الكثافة بالموارد والعمل."],["أين الكثافة الأعلى؟ في الساحل.","ما سبب التركز؟ الموارد والعمل."],"التوزيع السكاني غير متساو.")];
+BANK[Y8+"s8"]=[L2("معالجة النصوص",["نكتب النص ونصححه.","نغيّر الخط واللون والحجم.","نحفظ الوثيقة باسم واضح."],["غيّر حجم عنوان.","احفظ الملف في مجلد."],"معالجة النصوص تنسق الوثيقة وتحفظها.")];
+BANK[Y8+"s9"]=[L2("أركان الصلاة",["من أركانها: النية وتكبيرة الإحرام والقيام وقراءة الفاتحة.","والركوع والسجود والجلوس الأخير والسلام.","لا تصح الصلاة بتركها."],["ما أول ركن؟ النية.","بماذا تنتهي؟ بالسلام."],"أركان الصلاة لا تسقط.")];
+BANK[Y8+"s1"].push(
+ L2("المتراجحات من الدرجة الأولى",["المتراجحة تقارن بعبارتين بـ > أو <.","نحلها كالمعادلة.","عند الضرب في عدد سالب تنعكس الإشارة."],["س + 3 > 7 ⟹ س > 4.","2س ≤ 8 ⟹ س ≤ 4."],"نحل المتراجحة بعزل المجهول مع مراعاة الإشارة."),
+ L2("العمليات على الجذور",["√a × √b = √(ab).","√a ÷ √b = √(a÷b).","√(a²) = a لـ a موجب."],["√2 × √8 = 4.","√36 ÷ √4 = 3."],"نطبق قواعد الجذور على الضرب والقسمة."),
+ L2("الزاوية المركزية والمحيطية",["الزاوية المركزية رأسها مركز الدائرة.","المحيطية رأسها على الدائرة.","المركزية ضعف المحيطية التي تحصر نفس القوس."],["محيطية 40° تقابلها مركزية 80°.","مركزية 100° ⟹ محيطية 50°."],"المركزية ضعف المحيطية."),
+ L2("المنشور القائم",["للمنشور قاعدتان متوازيتان متقايستان.","الحجم = مساحة القاعدة × الارتفاع.","المساحة الجانبية = محيط القاعدة × الارتفاع."],["قاعدة مساحتها 12 وارتفاع 5: الحجم 60.","قاعدة مربعة ضلعها 3 وارتفاع 4: 36."],"حجم المنشور = القاعدة × الارتفاع."),
+ L2("التمثيل البياني للمعطيات",["نختار نوع المخطط المناسب.","نحدد السلم ونرسم.","نقرأ القيمة من المحور."],["مثّل ثلاث قيم بأعمدة.","أي فئة الأعلى؟"],"الرسم البياني يعرض المعطيات بوضوح."),
+ L2("النسب المئوية والفائدة",["النسبة = (الجزء ÷ الكل) × 100.","الفائدة = المبلغ × النسبة × المدة.","نحسب الزيادة والنقصان."],["20% من 150 = 30.","فائدة 5% على 200 د: 10 د."],"النسبة المئوية تقارن الجزء بالكل.") );
+BANK[Y8+"s0"].push(
+ L2("كان وأخواتها",["كان ترفع المبتدأ وتنصب الخبر.","أخواتها: أصبح، أمسى، ظل، بات، ليس.","كان الجو جميلاً."],["أدخل كان: السماء صافية.","أعرب: ليس الجو بارداً."],"كان وأخواتها نواسخ ترفع الاسم وتنصب الخبر."),
+ L2("إنّ وأخواتها",["إنّ تنصب المبتدأ وترفع الخبر.","أخواتها: أنّ، كأنّ، لكنّ، ليت، لعلّ.","إنّ العلمَ نورٌ."],["أدخل ليت: الصيف قريب.","أعرب: لعل الله رحيمٌ."],"إنّ وأخواتها نواسخ."),
+ L2("كتابة مقال",["مقدمة تعرض الموضوع.","عرض فيه أفكار وحجج.","خاتمة تلخص."],["اكتب مقدمة عن القراءة.","اكتب خاتمة."],"المقال مقدمة وعرض وخاتمة."));
+BANK[Y8+"s2"].push(
+ L("Le subjonctif présent : introduction",["Il exprime un souhait ou un doute : il faut que tu viennes.","Il suit que après des verbes comme vouloir, falloir.","Il se forme sur le radical de ils."],["Il faut que je (partir) → parte.","Je veux qu'il (venir) → vienne."],"Le subjonctif exprime souhait, doute ou obligation.","subjonctif présent collège"),
+ L("La métaphore",["La métaphore compare sans mot de comparaison.","Cet homme est un lion.","Elle crée une image."],["Trouve la métaphore : le temps est de l'or.","Transforme en comparaison : …comme un lion."],"La métaphore compare sans outil de comparaison.","métaphore collège"),
+ L("Le vers et la rime",["Un poème est fait de vers et de strophes.","Les rimes sont les sons identiques en fin de vers.","On compte les syllabes pour la mesure."],["Trouve une rime avec jour : amour.","Compte les syllabes : Le ciel est bleu."],"La poésie joue sur le rythme et la rime.","vers rime poésie collège"));
+BANK[Y8+"s3"].push(
+ L("Present perfect",["Use have/has + past participle.","I have finished my homework.","It links the past to now."],["She ___ (see) the film → has seen.","They ___ (finish) → have finished."],"Present perfect links the past to the present.","present perfect"),
+ L("First conditional",["If + present simple, will + base verb.","If it rains, I will stay home.","It expresses real possibility."],["If you study, you ___ pass → will.","If I see him, I ___ tell → will."],"First conditional = real possibility.","first conditional"),
+ L("Modal verbs: should and must",["Should gives advice: You should rest.","Must expresses obligation: You must wear a seatbelt.","Mustn't means it is forbidden."],["You ___ eat vegetables → should.","You ___ cross the red light → mustn't."],"Should = advice, must = obligation.","should must modal verbs"));
+BANK[Y8+"s4"].push(
+ L2("التكاثر عند النباتات الزهرية",["الزهرة عضو التكاثر.","التلقيح ينقل الغبار إلى المتاع.","تتكوّن البذور داخل الثمرة."],["ما دور الحشرات؟ تنقل الغبار.","ماذا تحتوي الثمرة؟ بذوراً."],"الزهرة تتكاثر بالتلقيح والإخصاب."),
+ L2("الدفاع عن الجسم",["الجلد حاجز أول.","الكريات البيضاء تهاجم الجراثيم.","اللقاح يدرّب الجسم."],["ما دور اللقاح؟ يحمي من الأمراض.","ما الحاجز الأول؟ الجلد."],"الجسم يدافع عن نفسه بالمناعة."));
+BANK[Y8+"s5"].push(
+ L2("قانون أوم",["التوتر = المقاومة × الشدة.","ت = م × ش.","وحدة المقاومة الأوم."],["ش = 2 أ و م = 5: ت = 10 فولت.","ت = 12 ، م = 4: ش = 3 أ."],"قانون أوم يربط التوتر والشدة والمقاومة."),
+ L2("السرعة",["السرعة = المسافة ÷ الزمن.","وحدتها م/ث أو كم/س.","نحول الوحدات."],["100 م في 10 ث: 10 م/ث.","90 كم/س = 25 م/ث."],"السرعة تقيس المسافة في وحدة الزمن."));
+BANK[Y8+"s6"].push(
+ L2("الدولة الأغلبية",["أسسها إبراهيم بن الأغلب في القيروان.","ازدهرت العمارة والعلم.","من معالمها جامع القيروان."],["أين عاصمتها؟ القيروان.","ما أثرها المعماري؟ جامع القيروان."],"الأغالبة بنوا حضارة في إفريقية."),
+ L2("الحضارة الرومانية في إفريقية",["حكم الرومان تونس بعد سقوط قرطاج.","بنوا مدناً وأقنية ومسارح.","من آثارها الجم ودقة."],["ما الأثر الشهير؟ مسرح الجم.","ماذا بنوا؟ مدناً وطرقاً."],"الآثار الرومانية في تونس غنية.") );
+BANK[Y8+"s7"].push(
+ L2("الموارد المائية",["الماء محدود في تونس.","نستعمل السدود والأبار.","نرشد استعمال الماء."],["اذكر مصدراً للمياه: السدود.","كيف نوفر الماء؟ بعدم التبذير."],"المياه مورد ثمين يجب ترشيده."),
+ L2("الفلاحة في تونس",["أهم الزراعات: الحبوب والزيتون والتمور.","تعتمد على المناخ والأمطار.","الزيتون أبرز صادراتنا."],["ما الشجرة الرمز؟ الزيتون.","أين التمور؟ في الجنوب."],"الفلاحة تتنوع بحسب المناخ."));
+BANK[Y8+"s8"].push(L2("الجداول في الحاسوب",["الجدول صفوف وأعمدة.","الخلية تقاطع صف وعمود.","نستعمل الصيغ للحساب."],["اكتب 2 و3 واجمعهما.","حدد عنوان الخلية."],"الجداول تنظم البيانات وتحسب."));
+BANK[Y8+"s9"].push(L2("الزكاة",["الزكاة ركن من أركان الإسلام.","تُعطى للفقراء والمحتاجين.","تطهّر المال."],["من يستحق الزكاة؟ الفقراء.","ماذا تطهّر؟ المال."],"الزكاة حق للفقراء."));
+const Y9="tn|التاسعة أساسي|";
+BANK[Y9+"s1"]=[
+ L2("نظرية طالس",["إذا قطع مستقيمان متوازيان ضلعين في مثلث فإن الأطوال متناسبة.","أب/أج = أد/أه.","نستعملها لحساب طول مجهول."],["أب = 4 ، أج = 8 ، أد = 3 ⟹ أه = 6.","هل نستعمل طالس مع مستقيمين غير متوازيين؟ لا."],"طالس تربط التوازي بتناسب الأطوال."),
+ L2("المتطابقات الهامة",["(أ + ب)² = أ² + 2أب + ب².","(أ − ب)² = أ² − 2أب + ب².","(أ + ب)(أ − ب) = أ² − ب²."],["(س + 3)² = س² + 6س + 9.","(س + 2)(س − 2) = س² − 4."],"المتطابقات تختصر النشر والتفكيك."),
+ L2("جملة معادلتين من الدرجة الأولى",["نحل بالتعويض أو بالجمع.","س + ع = 5 و س − ع = 1 ⟹ س = 3 ، ع = 2.","نتحقق بالتعويض في المعادلتين."],["س + ع = 7 و س − ع = 3: س = 5 ، ع = 2.","تحقق من النتيجة."],"الجملة حلها زوج (س ، ع)."),
+ L2("الدالة التآلفية",["ر(س) = أ س + ب.","تمثيلها مستقيم لا يمر من الأصل إن كان ب ≠ 0.","أ هو الميل و ب الأصل."],["ر(س) = 2س + 1: ر(3) = 7.","نقطتان تكفيان لرسم المستقيم."],"الدالة التآلفية تمثَّل بمستقيم."),
+ L2("المثلثات القائمة: جيب التمام",["جتا(الزاوية) = المجاور ÷ الوتر.","جا(الزاوية) = المقابل ÷ الوتر.","ظا(الزاوية) = المقابل ÷ المجاور."],["وتر 10 ومجاور 6: جتا = 0,6.","مقابل 3 ومجاور 4: ظا = 0,75."],"النسب المثلثية تربط الزوايا بالأضلاع."),
+ L2("الهرم",["للهرم قاعدة ورأس.","الحجم = (مساحة القاعدة × الارتفاع) ÷ 3.","نحسب المساحة الجانبية بمثلثات."],["قاعدة 9 وارتفاع 6: الحجم 18.","قاعدة مربعة ضلعها 3 وارتفاع 5: 15."],"حجم الهرم ثلث حجم المنشور."),
+ L2("الأسطوانة",["الحجم = π × نق² × ع.","المساحة الجانبية = 2π × نق × ع.","القاعدتان قرصان."],["نق 2 وع 5: الحجم ≈ 62,8.","نق 1 وع 3: الحجم ≈ 9,42."],"الأسطوانة حجمها مساحة القرص × الارتفاع."),
+ L2("تمثيل المتراجحات",["نمثل حل المتراجحة على مستقيم الأعداد.","س > 2 دائرة مفتوحة عند 2.","س ≥ 2 دائرة مغلقة."],["مثّل س ≤ 3.","حل: س − 1 > 4."],"التمثيل يبيّن مجموعة الحلول."),
+ L2("الاحتمالات الأولية",["الاحتمال = الحالات الملائمة ÷ الحالات الممكنة.","يقع بين 0 و1.","نرمي زهرة نرد: احتمال 6 هو 1/6."],["احتمال عدد زوجي في النرد = 1/2.","احتمال حدث مستحيل = 0."],"الاحتمال نسبة الحالات الملائمة."),
+ L2("الإحصاء: التكرار المتراكم",["التكرار المتراكم يجمع التكرارات تدريجياً.","نستعمله لإيجاد الوسيط.","نمثله بمنحنى."],["أنشئ جدول تكرار متراكم.","ما التكرار الكلي؟ آخر قيمة."],"التكرار المتراكم يلخص التوزيع.")];
+BANK[Y9+"s0"]=[
+ L2("الطباق والجناس",["الطباق جمع كلمتين متضادتين: ليل ونهار.","الجناس تشابه لفظين مع اختلاف المعنى.","يزينان الأسلوب."],["استخرج الطباق: يحيي ويميت.","ما الجناس في: سار سائر؟"],"المحسنات البديعية تزين الكلام."),
+ L2("اسم التفضيل",["يدل على زيادة في صفة: أكبر.","على وزن أفعل.","نقارن بين شيئين."],["صغ من كرم: أكرم.","قارن بين الجبل والتل."],"اسم التفضيل يقارن بالزيادة."),
+ L2("الحال: تطبيقات",["الحال يبيّن الهيئة.","يكون منصوباً مشتقاً غالباً.","صاحب الحال معرفة."],["حدد الحال: عاد الجنديُّ منتصراً.","أعرب: جاء الطلابُ فرحين."],"الحال يصف هيئة صاحبه."),
+ L2("الوزن والقافية في الشعر",["الوزن إيقاع البيت.","القافية آخر الحروف المتكررة.","تقسم الأبيات إلى شطرين."],["حدد القافية في بيت.","كم شطراً للبيت؟ اثنان."],"الشعر وزن وقافية."),
+ L2("تحرير مقال أدبي",["نقدم الفكرة.","نعرض الحجج والأمثلة.","نختم بموقف."],["اكتب مقدمة عن الصداقة.","استشهد بمثل."],"المقال الأدبي يبني الفكرة بحجج.")];
+BANK[Y9+"s2"]=[
+ L("Le passé simple",["On l'emploie dans les récits écrits.","Il parla, ils parlèrent.","Verbes du 3e groupe : il vint, il fit."],["Mets au passé simple : Il (prendre) → prit.","Ils (finir) → finirent."],"Le passé simple raconte au passé littéraire.","passé simple collège"),
+ L("L'expression de la concession",["La concession admet un fait mais pose un obstacle : bien que, même si.","Bien qu'il pleuve, je sors.","Elle introduit une opposition atténuée."],["Complète : ___ il est malade, il travaille.","Écris une phrase avec même si."],"La concession exprime une opposition inefficace.","concession bien que"),
+ L("Le texte théâtral",["Il contient des répliques et des didascalies.","Les didascalies indiquent le jeu.","On lit à voix haute."],["Repère une didascalie.","Écris deux répliques."],"Le théâtre se lit et se joue.","texte théâtral collège"),
+ L("La nouvelle",["La nouvelle est un récit court.","Elle a une chute.","Peu de personnages."],["Imagine une chute.","Identifie la situation initiale."],"La nouvelle est brève et surprend.","nouvelle littéraire collège")];
+BANK[Y9+"s3"]=[
+ L("Passive voice",["Use be + past participle.","The book was written by him.","The object becomes the subject."],["They built the house → The house was built.","She wrote the letter → The letter was written."],"The passive focuses on the action.","passive voice"),
+ L("Second conditional",["If + past simple, would + base verb.","If I had money, I would travel.","It expresses imaginary situations."],["If I ___ rich, I would buy a boat → were.","If she knew, she ___ tell → would."],"Second conditional = imaginary situations.","second conditional"),
+ L("Relative pronouns",["who for people, which for things, where for places.","The man who called is my uncle.","That can replace who or which."],["The book ___ I read → which.","The girl ___ sings → who."],"Relative pronouns join clauses.","relative pronouns who which"),
+ L("Reported speech",["We shift tenses back.","He said: I am tired → He said he was tired.","Say → tell with an object."],["She said: I like tea → She said she liked tea.","Report: I will come."],"Reported speech moves the verb back.","reported speech")];
+BANK[Y9+"s4"]=[
+ L2("الجهاز العصبي",["الدماغ والنخاع مركز التحكم.","الأعصاب تنقل الرسائل.","الفعل المنعكس استجابة سريعة."],["ما مركز التحكم؟ الدماغ.","اذكر فعلاً منعكساً: سحب اليد من النار."],"الجهاز العصبي ينسق عمل الجسم."),
+ L2("الوراثة: الصفات الوراثية",["الصفات تنتقل بالجينات.","نرث نصف الجينات من كل والد.","الصفة قد تظهر أو تختفي."],["من أين نرث؟ من الأبوين.","ما الجين؟ وحدة الوراثة."],"الوراثة تنقل الصفات بين الأجيال."),
+ L2("التنوع البيولوجي وحمايته",["التنوع يشمل الأنواع والبيئات.","التلوث والصيد الجائر يهددانه.","المحميات تحمي الأنواع."],["اذكر محمية تونسية: جبل بوقرنين.","كيف نحمي؟ بعدم الصيد الجائر."],"حماية التنوع مسؤولية الجميع.")];
+BANK[Y9+"s5"]=[
+ L2("توازن جسم تحت تأثير قوتين",["يتوازن الجسم إذا تساوت القوتان واتجاههما متعاكس.","للقوتين نفس الحامل.","محصلتهما معدومة."],["جسم ساكن على طاولة: الوزن والرد.","هل القوتان 5 و5 متعاكستان متوازنتان؟ نعم."],"التوازن عند تساوي قوتين متعاكستين."),
+ L2("الوزن والكتلة",["الوزن = الكتلة × تسارع الجاذبية.","ثقالة الأرض ≈ 10 نيوتن/كغ.","كتلة 3 كغ وزنها 30 ن."],["كتلة 5 كغ: الوزن 50 ن.","هل الكتلة تتغير؟ لا."],"الوزن قوة والكتلة مقدار."),
+ L2("الطاقة الحركية",["الجسم المتحرك يملك طاقة حركية.","تزيد بالسرعة والكتلة.","ط = ½ ك سرعة²."],["أي طاقة أكبر لسيارة سريعة؟ أكبر.","وحدة الطاقة: الجول."],"الطاقة الحركية تتعلق بالحركة."),
+ L2("الأيونات والمحاليل",["الأيون ذرة مشحونة.","المحلول الأيوني يوصل الكهرباء.","نكشف الأيونات بكواشف."],["هل ماء الملح موصل؟ نعم.","هل الماء المقطر موصل؟ ضعيف."],"الأيونات تحمل شحنة وتوصل الكهرباء.")];
+BANK[Y9+"s6"]=[
+ L2("الدولة الحفصية",["أسسها أبو زكريا الحفصي سنة 1229.","جعلت تونس عاصمة.","ازدهرت التجارة والعمارة."],["ما العاصمة؟ تونس.","من المؤسس؟ أبو زكريا."],"الحفصيون صنعوا دولة قوية في تونس."),
+ L2("الحماية الفرنسية",["فرضت فرنسا الحماية سنة 1881 بمعاهدة باردو.","قاوم التونسيون وطنياً.","انتهى ذلك بالاستقلال سنة 1956."],["متى الاستقلال؟ 1956.","ماذا كانت المعاهدة؟ باردو."],"تونس استقلت بعد نضال وطني.")];
+BANK[Y9+"s7"]=[
+ L2("الصناعة في تونس",["أهم الصناعات: النسيج والآلات والكيمياء.","تتركز في الساحل والعاصمة.","ترتبط بالتصدير."],["اذكر صناعة: النسيج.","أين تتركز؟ في الشريط الساحلي."],"الصناعة تدعم الاقتصاد."),
+ L2("السياحة في تونس",["تتنوع: ساحلية وثقافية وصحراوية.","تتأثر بالفصول والأمن.","توفر العملة الصعبة."],["اذكر موقعاً سياحياً: قرطاج.","ما فائدة السياحة؟ عملة وشغل."],"السياحة قطاع حيوي.")];
+BANK[Y9+"s8"]=[
+ L2("الإنترنت وأمانه",["الشبكة العالمية تربط الحواسيب.","نحمي بياناتنا بكلمات مرور قوية.","لا نشارك معلوماتنا مع الغرباء."],["كيف تحمي حسابك؟ بكلمة مرور قوية.","هل نفتح الروابط المجهولة؟ لا."],"الأمان على الإنترنت مسؤولية."),
+ L2("العروض التقديمية",["نصمم شرائح قصيرة.","نستعمل صوراً قليلة وعناوين واضحة.","نتدرب على العرض."],["أنشئ شريحة بعنوان.","ما أفضل عدد نقاط في الشريحة؟ قليلة."],"العرض الجيد بسيط وواضح.")];
+BANK[Y9+"s9"]=[
+ L2("الصوم وأحكامه",["الصوم من الفجر إلى المغرب.","مفسداته: الأكل والشرب عمداً.","رخصة الإفطار للمريض والمسافر."],["من يرخص له بالإفطار؟ المريض.","متى يبدأ الصوم؟ عند الفجر."],"الصوم عبادة تهذب النفس."),
+ L2("الحج",["الحج ركن لمن استطاع.","أركانه: الإحرام والوقوف بعرفة والطواف والسعي.","يجمع المسلمين."],["أين الوقوف؟ بعرفة.","من يجب عليه؟ المستطيع."],"الحج عبادة تجمع المسلمين.")];
+BANK[Y9+"s1"].push(
+ L2("المعادلة س² = أ",["إذا كان أ > 0 فللمعادلة حلان: س = √أ و س = −√أ.","إذا كان أ = 0 فالحل 0.","إذا كان أ < 0 فلا حل حقيقي."],["س² = 9 ⟹ س = 3 أو −3.","س² = −4: لا حل."],"عدد حلول س² = أ يتعلق بإشارة أ."),
+ L2("التفكيك بالمتطابقات",["نتعرف على (أ + ب)² و أ² − ب².","س² − 25 = (س − 5)(س + 5).","س² + 6س + 9 = (س + 3)²."],["فكّك: س² − 16.","فكّك: ع² + 4ع + 4."],"التفكيك يسهل حل المعادلات."),
+ L2("حل مسائل بالمعادلات",["نفهم المسألة ونختار مجهولاً.","نكتب معادلة تعبّر عن الشروط.","نحل ونتحقق."],["عدد مضاعفه زائد 3 يساوي 13: س = 5.","مجموع عددين متتاليين 21: 10 و11."],"تحويل المسألة إلى معادلة يسهّل حلها."));
+BANK[Y9+"s0"].push(
+ L2("الكناية",["الكناية لفظ يدل على معنى ويراد لازمه.","فلان كثير الرماد: أي كريم.","تختلف عن الاستعارة بأنه يجوز المعنى الحقيقي."],["حدد الكناية: طويل النجاد.","ما المعنى؟ طويل القامة."],"الكناية تعبّر عن اللازم بدل الصريح."),
+ L2("النص الإخباري",["يخبر بمعلومات ووقائع.","يجيب عن: من؟ ماذا؟ أين؟ متى؟","لغته موضوعية."],["اكتب خبراً عن حدث مدرسي.","استخرج الإجابات للأسئلة الأربعة."],"الخبر يعرض الوقائع بموضوعية."));
+BANK[Y9+"s2"].push(
+ L("Le portrait",["On décrit l'aspect physique et moral.","On utilise adjectifs et comparaisons.","On organise du général au détail."],["Fais le portrait d'un ami.","Souligne les adjectifs."],"Un portrait décrit le physique et le caractère.","portrait littéraire collège"),
+ L("Le dialogue argumentatif",["Deux personnages défendent des idées.","On utilise des connecteurs : car, mais.","On réfute l'argument adverse."],["Écris un échange sur le sport.","Repère un argument."],"Le dialogue argumentatif oppose des thèses.","dialogue argumentatif"));
+BANK[Y9+"s3"].push(L("Phrasal verbs",["A verb plus a particle changes meaning.","Give up = stop; look after = take care of.","Learn them in context."],["Don't ___ up! → give.","She looks ___ her brother → after."],"Phrasal verbs have special meanings.","phrasal verbs"));
+BANK[Y9+"s4"].push(L2("التلوث وصحة الإنسان",["التلوث الهوائي يسبب أمراض التنفس.","تلوث الماء ينقل الجراثيم.","نقلل بالتشجير وإعادة التدوير."],["ما مرض تلوث الهواء؟ الربو.","كيف نقلل التلوث؟ التشجير."],"التلوث يضر بصحتنا."));
+BANK[Y9+"s5"].push(L2("المقاومة والنواقل",["الناقل يمرر الكهرباء: النحاس.","العازل لا يمررها: البلاستيك.","المقاومة تعيق التيار."],["اذكر عازلاً: المطاط.","ما وحدة المقاومة؟ الأوم."],"النواقل تمرر التيار والعوازل تمنعه."));
+BANK[Y9+"s8"].push(L2("الخوارزمية",["الخوارزمية تتابع خطوات لحل مشكلة.","تتكون من مدخلات ومعالجة ومخرجات.","نكتبها قبل البرمجة."],["اكتب خوارزمية لعمل شاي.","ما مدخلات خوارزمية جمع عددين؟ العددان."],"الخوارزمية وصف مرتب للحل."));
+BANK[Y9+"s9"].push(L2("الأخوة في الإسلام",["المسلمون إخوة.","نتعاون ونتناصح.","نتجنب الغيبة والنميمة."],["كيف نظهر الأخوة؟ بالتعاون.","ما محرم؟ الغيبة."],"الأخوة تقوي المجتمع."));
+const Y10="tn|الأولى ثانوي (جذع مشترك)|";
+BANK[Y10+"s1"]=[
+ L2("مجموعات الأعداد",["ط الطبيعية ثم ص الصحيحة ثم ن الناطقة ثم ع الحقيقية.","ط ⊂ ص ⊂ ن ⊂ ع.","√2 عدد حقيقي غير ناطق."],["هل −3 طبيعي؟ لا، صحيح.","هل 1/2 صحيح؟ لا، ناطق."],"الأعداد مجموعات متداخلة."),
+ L2("المعادلة من الدرجة الثانية",["أس² + ب س + ج = 0.","المميز Δ = ب² − 4أج.","إذا Δ > 0 حلان وإذا Δ = 0 حل مضاعف وإذا Δ < 0 فلا حل."],["س² − 5س + 6 = 0 ⟹ 2 و3.","س² + 1 = 0 لا حل."],"المميز يحدد عدد الحلول."),
+ L2("مجال تعريف دالة",["مجال التعريف مجموعة القيم المسموح بها.","مقام الكسر لا يساوي 0.","ما تحت الجذر موجب أو معدوم."],["ر(س) = 1/(س − 2): المجال ع \ {2}.","ر(س) = √س: المجال [0، +∞["],"نستبعد القيم التي تعطل الحساب."),
+ L2("التمثيل البياني لدالة",["نكوّن جدول قيم.","نرسم النقاط ونصلها.","نقرأ الصور والسوابق."],["ارسم ر(س) = س².","ما صورة 3 بـ س²؟ 9."],"البيان يبيّن سلوك الدالة."),
+ L2("المتجهات",["المتجه له اتجاه واتجاه ومنحى وطول.","جمع المتجهات بقاعدة متوازي الأضلاع.","ضرب متجه في عدد يغير الطول."],["أب + ب ج = أ ج.","متجهان متساويان لهما نفس الاتجاه والطول."],"المتجه كمية موجهة."),
+ L2("المسافة بين نقطتين",["في معلم متعامد: أب = √((س₂−س₁)² + (ع₂−ع₁)²).","نجد الفروق ثم نربع.","نأخذ الجذر."],["أ(0,0) و ب(3,4): المسافة 5.","أ(1,1) و ب(4,5): 5."],"المسافة تأتي من فيثاغورس."),
+ L2("الاحتمالات",["الفضاء الاحتمالي هو كل النواتج.","احتمال حدث = ملائم ÷ ممكن.","احتمال المتمم = 1 − الاحتمال."],["رمي قطعتين: 4 نواتج.","احتمال الوجه مرتين = 1/4."],"الاحتمال يقيس إمكانية الحدث."),
+ L2("الإحصاء: التباين",["المتوسط م.","التباين = متوسط مربعات الفروق عن م.","الانحراف المعياري = √التباين."],["قيم 2 و4 و6: م = 4 ، التباين 8/3.","الانحراف أكبر ⟹ تشتت أكبر."],"التباين يقيس التشتت.")];
+BANK[Y10+"s0"]=[
+ L2("الشعر الجاهلي",["ازدهر قبل الإسلام.","تميّز بالمعلقات.","من شعرائه: امرؤ القيس وعنترة وزهير."],["ما المعلقة؟ قصيدة مشهورة.","اذكر شاعراً جاهلياً: عنترة."],"الشعر الجاهلي ديوان العرب."),
+ L2("الأغراض الشعرية",["المدح والفخر والرثاء والغزل والهجاء.","لكل غرض أسلوب.","نحدد الغرض من النص."],["ما غرض: كريم الكف؟ مدح.","ما غرض رثاء الميت؟ الرثاء."],"الأغراض الشعرية تتنوع."),
+ L2("تحليل نص أدبي",["نقرأ ونحدد الموضوع.","نحلل الأفكار والأسلوب.","نكتب رأياً معللاً."],["حدد فكرة نص قصير.","ما الأسلوب؟ وصفي."],"التحليل يربط الأفكار بالأسلوب.")];
+BANK[Y10+"s2"]=[
+ L("Le portrait littéraire",["On décrit un personnage dans un roman.","On relève les indices du caractère.","On commente le point de vue."],["Relève des adjectifs.","Qui parle ?"],"Le portrait révèle le caractère.","portrait littéraire lycée"),
+ L("Le récit d'aventure",["Un héros, un but, des obstacles.","Un schéma narratif.","Des péripéties."],["Identifie l'élément déclencheur.","Quelle est la situation finale ?"],"Le récit d'aventure suit un schéma.","récit d'aventure"),
+ L("Les figures de style",["Comparaison, métaphore, personnification.","Elles embellissent.","On les identifie dans le texte."],["Repère : le vent chante.","Quelle figure ? personnification."],"Les figures de style créent des images.","figures de style lycée")];
+BANK[Y10+"s3"]=[
+ L("Present perfect continuous",["Have/has been + verb-ing.","I have been studying for two hours.","It shows duration."],["She ___ (wait) since 5 → has been waiting.","We ___ (work) → have been working."],"Present perfect continuous shows duration.","present perfect continuous"),
+ L("Gerunds and infinitives",["Enjoy + gerund: I enjoy reading.","Want + infinitive: I want to read.","Some verbs take both."],["She likes ___ (swim) → swimming.","He wants ___ (go) → to go."],"Verbs take gerunds or infinitives.","gerunds infinitives")];
+BANK[Y10+"s4"]=[
+ L2("الحركة المستقيمة المنتظمة",["السرعة ثابتة على مستقيم.","المسافة = السرعة × الزمن.","البيان خط مستقيم."],["سرعة 10 م/ث لمدة 5 ث: 50 م.","هل التسارع معدوم؟ نعم."],"الحركة المنتظمة بسرعة ثابتة."),
+ L2("مبدأ التفاعل بين جسمين",["القوتان متساويتان ومتعاكستان.","الفعل ورد الفعل.","كل جسم يؤثر في الآخر."],["الصاروخ يدفع الغاز والغاز يدفعه.","هل القوتان على نفس الجسم؟ لا."],"التأثيران المتبادلان متساويان."),
+ L2("الذرة والعناصر",["الذرة نواة وإلكترونات.","العدد الذري هو عدد البروتونات.","الذرة معتدلة كهربائياً."],["ذرة 6 بروتونات: كربون.","كم إلكتروناً؟ 6."],"الذرة تتكون من نواة وإلكترونات."),
+ L2("الجدول الدوري",["يرتب العناصر بالعدد الذري.","العناصر في العمود الواحد متشابهة.","فيه فلزات ولافلزات."],["أول عنصر: الهيدروجين.","اذكر لافلزاً: الأكسجين."],"الجدول الدوري ينظم العناصر.")];
+BANK[Y10+"s5"]=[
+ L2("بنية الخلية",["غشاء وسيتوبلازم ونواة.","الميتوكوندري تنتج الطاقة.","في النباتات جدار وبلاستيدات."],["أين الطاقة؟ الميتوكوندري.","ما خاص بالنبات؟ البلاستيدات."],"الخلية أعضيات متخصصة."),
+ L2("الانقسام غير المباشر",["الخلية تنقسم إلى خليتين.","الصبغيات تتضاعف ثم تتوزع.","يحافظ على عدد الصبغيات."],["كم خلية ناتجة؟ اثنتان.","هل يتغير العدد؟ لا."],"الانقسام يعطي خليتين متطابقتين."),
+ L2("الصبغيات",["الصبغيات تحمل المورثات.","للإنسان 46 صبغياً.","كل نوع له عدد ثابت."],["كم صبغياً للإنسان؟ 46.","ما دورها؟ حمل المورثات."],"الصبغيات حاملة الوراثة.")];
+BANK[Y10+"s6"]=[
+ L2("النهضة الأوروبية",["بدأت في إيطاليا في القرن 14.","ازدهر الفن والعلم والطباعة.","أثرت في العالم."],["اذكر فناناً: ليوناردو.","ما اختراع الطباعة؟ غوتنبرغ."],"النهضة غيّرت أوروبا."),
+ L2("عالم المدن",["نمت المدن بالصناعة.","تواجه ازدحاماً وتلوثاً.","تخطيط المدن ضروري."],["اذكر مشكلة المدن: الازدحام.","ما الحل؟ التخطيط."],"المدن تحتاج تخطيطاً.")];
+BANK[Y10+"s8"]=[L2("الخوارزمية والتنظيم",["نكتب الخطوات بترتيب.","نختبر على أمثلة.","نصحح الأخطاء."],["اكتب خطوات حساب المتوسط.","اختبر على 2 و4."],"الخوارزمية تُختبر وتُصحَّح.")];
+BANK[Y10+"s1"].push(
+ L2("معادلة مستقيم",["المعادلة المختصرة ع = م س + ب.","م الميل و ب العدد المقطوع من محور التراتيب.","نحسب الميل من نقطتين: (ع₂−ع₁)/(س₂−س₁)."],["مستقيم يمر بـ (0,1) و(2,5): الميل 2.","ع = 3س − 2: يقطع المحور في −2."],"معادلة المستقيم تتحدد بالميل والقطع."),
+ L2("الدوال المرجعية",["الدالة س ↦ س² : قطع مكافئ.","س ↦ 1/س : قطع زائد.","س ↦ √س : نصف قطع مكافئ."],["صورة 3 بـ س²: 9.","مجال √س: [0,+∞["],"لكل دالة مرجعية شكل بياني معروف."),
+ L2("اتجاه تغير دالة",["رتيبة تزايدية إذا كبر س كبرت ر(س).","تناقصية إذا صغرت.","نقرأ ذلك من الجدول."],["ر(س) = 2س تزايدية.","ر(س) = −س تناقصية."],"اتجاه التغير يصف سلوك الدالة."),
+ L2("المتراجحات من الدرجة الثانية",["نحدد جذور الحدودية.","نبني جدول الإشارة.","نأخذ المجال المناسب."],["س² − 4 > 0 ⟹ ]−∞,−2[ ∪ ]2,+∞[","س² ≤ 9 ⟹ [−3,3]"],"جدول الإشارة يحل المتراجحة."),
+ L2("منتصف قطعة",["إحداثيا المنتصف م: ((س₁+س₂)/2 ، (ع₁+ع₂)/2).","نستعمله لإثبات التوازي.","م منتصف [أب]."],["أ(0,0) و ب(4,6): م(2,3).","أ(1,1) و ب(3,5): م(2,3)."],"المنتصف متوسط الإحداثيات."),
+ L2("القوى والجذور",["أ^م × أ^ن = أ^(م+ن).","√(أب) = √أ × √ب.","أ^(1/2) = √أ."],["2⁴ = 16.","√50 = 5√2."],"قواعد القوى تسهل الحساب."));
+BANK[Y10+"s0"].push(
+ L2("الشعر في صدر الإسلام",["ارتبط بالدعوة والجهاد.","حسان بن ثابت شاعر الرسول.","تميّز بالمعاني الدينية."],["من شاعر الرسول؟ حسان.","اذكر موضوعاً: الجهاد."],"شعر صدر الإسلام خدم الدعوة."),
+ L2("الغزل في العصر الأموي",["نشأ الغزل العذري والغزل الحضري.","جميل بثينة وقيس ليلى.","العذري عفيف."],["ما الغزل العذري؟ عفيف.","اذكر شاعراً: جميل."],"الغزل الأموي عذري وحضري."),
+ L2("القصة القصيرة",["حدث واحد وشخصيات قليلة.","فيها بداية وعقدة ونهاية.","لغتها مكثفة."],["حدد العقدة في قصة قرأتها.","ما الشخصية الرئيسية؟"],"القصة القصيرة مكثفة."),
+ L2("الإنشاء الطلبي",["الأمر والنهي والاستفهام والتمني والنداء.","يطلب شيئاً غير حاصل.","نحدد الغرض البلاغي."],["صنف: هل ذاكرت؟ استفهام.","النهي: لا تكذب."],"الإنشاء الطلبي يطلب ما لم يحصل."));
+BANK[Y10+"s2"].push(
+ L("Le texte argumentatif",["La thèse est l'idée défendue.","Les arguments la soutiennent.","Les exemples l'illustrent."],["Repère la thèse.","Trouve deux arguments."],"Une argumentation suit thèse, arguments, exemples.","texte argumentatif lycée"),
+ L("La nouvelle réaliste",["Elle montre la vie quotidienne.","Un narrateur observe.","Un détail suggère une critique."],["Repère un détail réaliste.","Quelle chute ?"],"La nouvelle réaliste observe la société.","nouvelle réaliste lycée"),
+ L("La poésie lyrique",["Le poète exprime ses sentiments.","Il utilise rythme et images.","Le je est présent."],["Repère une émotion.","Quel rythme ?"],"La poésie lyrique exprime l'intime.","poésie lyrique lycée"));
+BANK[Y10+"s3"].push(
+ L("Past perfect",["Had + past participle.","She had left before I arrived.","It shows an earlier past action."],["When I came, they ___ (eat) → had eaten.","He said he ___ (see) it → had seen."],"Past perfect shows what happened first.","past perfect"),
+ L("Modals of deduction",["Must = sure it is true.","Might/could = possible.","Can't = sure it is not true."],["He is not here: he ___ be ill → might.","It ___ be true → can't."],"Modals express certainty or possibility.","modals of deduction"),
+ L("Linking words",["Because, so, although, however.","They connect ideas.","Use them to write paragraphs."],["I was tired, ___ I went to bed → so.","___ it rained, we went out → Although."],"Linking words connect ideas.","linking words english"));
+BANK[Y10+"s4"].push(
+ L2("الضغط في السوائل",["الضغط يزيد بالعمق.","ض = ث × ك × ع.","الضغط ينتقل في كل الاتجاهات."],["كلما غصنا زاد الضغط.","وحدة الضغط: الباسكال."],"ضغط السائل يزيد بالعمق."),
+ L2("الطاقة الحرارية",["الحرارة انتقال طاقة.","تنتقل بالتوصيل والحمل والإشعاع.","نقيسها بالجول."],["اذكر مثالاً للإشعاع: الشمس.","ما وحدة الطاقة؟ الجول."],"الحرارة طاقة تنتقل."),
+ L2("حفظ الكتلة في التفاعلات",["كتلة المتفاعلات = كتلة النواتج.","نوازن المعادلة.","الذرات لا تفنى."],["2H₂ + O₂ → 2H₂O متوازنة.","كتلة قبل = كتلة بعد."],"الكتلة تُحفظ في التفاعل."));
+BANK[Y10+"s5"].push(
+ L2("التغذية والهضم",["الهضم ميكانيكي وكيميائي.","الأنزيمات تفكك الغذاء.","الأمعاء تمتص."],["ما دور الأنزيم؟ تفكيك الغذاء.","أين الامتصاص؟ في الأمعاء."],"الأنزيمات تهضم الغذاء."),
+ L2("التنفس الخلوي",["الخلية تستعمل الأكسجين لحرق الغلوكوز.","تنتج طاقة وماء وثاني أكسيد الكربون.","يحدث في الميتوكوندري."],["أين التنفس الخلوي؟ الميتوكوندري.","ما الناتج؟ طاقة وCO₂."],"التنفس الخلوي ينتج الطاقة."));
+BANK[Y10+"s6"].push(
+ L2("الثورة الصناعية",["بدأت في بريطانيا.","ظهرت الآلة البخارية والمصانع.","غيّرت المجتمع."],["اذكر اختراعاً: الآلة البخارية.","أين بدأت؟ بريطانيا."],"الثورة الصناعية غيّرت الإنتاج."),
+ L2("التوسع الاستعماري",["بحثت أوروبا عن موارد وأسواق.","احتلت إفريقيا وآسيا.","قاوم الشعوب."],["ما سبب الاستعمار؟ الموارد.","هل قاومت الشعوب؟ نعم."],"الاستعمار أثّر في الشعوب."));
+BANK[Y10+"s8"].push(L2("جداول البيانات والصيغ",["نكتب الأرقام في خلايا.","نستعمل الصيغ: =A1+B1.","نرسم مخططات."],["اجمع خليتين.","أنشئ مخططاً."],"الصيغ تحسب تلقائياً."));
+const Y11="tn|الثانية ثانوي|";
+BANK[Y11+"s1"]=[
+ L2("المتتالية الحسابية",["كل حد = الحد السابق + أساس ثابت.","حن = ح₁ + (ن−1) ر.","مجموع أول ن حداً = ن(ح₁+حن)/2."],["ح₁ = 3 ، ر = 2: ح₅ = 11.","مجموع 1 إلى 10 = 55."],"المتتالية الحسابية يزداد حدها بأساس ثابت."),
+ L2("المتتالية الهندسية",["كل حد = السابق × أساس.","حن = ح₁ × ق^(ن−1).","نستعمل المجموع للجمع."],["ح₁ = 2 ، ق = 3: ح₃ = 18.","2 ، 4 ، 8: الأساس 2."],"المتتالية الهندسية تضرب بأساس ثابت."),
+ L2("العدد المشتق",["العدد المشتق هو ميل المماس.","ر'(أ) = lim (ر(س) − ر(أ))/(س − أ).","نستعمله للتقريب."],["ر(س) = س²: ر'(1) = 2.","ر(س) = 3س: ر' = 3."],"المشتق يقيس معدل التغير."),
+ L2("الجداء السلمي",["أ.ب = |أ| |ب| جتا θ.","يساوي 0 إذا تعامدا.","نحسبه بالإحداثيات: س₁س₂ + ع₁ع₂."],["(1,2).(3,4) = 11.","(1,0).(0,1) = 0."],"الجداء السلمي يكشف التعامد."),
+ L2("الدوال المثلثية",["الدائرة المثلثية نصف قطرها 1.","جتا θ الفاصلة و جا θ الترتيب.","جتا² + جا² = 1."],["جتا 0 = 1.","جا 90° = 1."],"الدائرة المثلثية تعرف الدوال المثلثية.")];
+BANK[Y11+"s4"]=[
+ L2("قوانين نيوتن",["القانون الأول: القصور الذاتي.","القانون الثاني: مجموع القوى = ك × ت.","القانون الثالث: الفعل ورد الفعل."],["ك = 2 ، ت = 3: القوة 6 ن.","جسم ساكن: محصلة القوى 0."],"قوانين نيوتن تفسر الحركة."),
+ L2("الشغل والطاقة",["الشغل = القوة × الإزاحة × جتا α.","وحدته الجول.","الشغل يغير الطاقة."],["قوة 10 ن وإزاحة 3 م: 30 ج.","هل القوة العمودية تشتغل؟ لا."],"الشغل يحوّل الطاقة."),
+ L2("الأحماض والأسس: pH",["pH يقيس الحموضة.","pH < 7 حمضي و> 7 قاعدي.","الماء المتعادل 7."],["الليمون حمضي.","الصابون قاعدي."],"pH مقياس الحموضة.")];
+BANK[Y11+"s0"]=[
+ L2("الشعر العباسي",["ازدهر في بغداد.","من شعرائه: أبو نواس وأبو تمام والمتنبي.","تنوعت الأغراض."],["اذكر شاعراً: المتنبي.","أين ازدهر؟ بغداد."],"الشعر العباسي بلغ ذروة الإبداع."),
+ L2("المقامة",["فن نثري قصير فيه حيلة.","رائده بديع الزمان الهمذاني.","فيها راوٍ وبطل."],["من رائد المقامة؟ الهمذاني.","ما عناصرها؟ راوٍ وبطل."],"المقامة نثر فني فيه حكاية.")];
+BANK[Y11+"s2"]=[
+ L("Le roman réaliste",["Il décrit la société.","Des personnages types.","Un narrateur omniscient."],["Repère une description.","Quel point de vue ?"],"Le roman réaliste peint la société.","roman réaliste lycée"),
+ L("Le théâtre : la comédie",["La comédie fait rire.","Elle critique les défauts.","Molière en est un maître."],["Quel défaut critiqué ?","Repère un comique."],"La comédie corrige par le rire.","comédie Molière lycée")];
+BANK[Y11+"s3"]=[
+ L("Present perfect vs past simple",["Past simple: action finished at a time.","Present perfect: link to now.","I lived there vs I have lived there."],["I ___ him yesterday → saw.","I ___ never seen it → have."],"Choose by time reference.","present perfect vs past simple"),
+ L("Mixed conditionals",["If I had studied, I would be a doctor now.","Past condition, present result.","Mix tenses carefully."],["If I had left earlier, I ___ be here → would.","If she were rich, she ___ bought it → would have."],"Mixed conditionals blend past and present.","mixed conditionals")];
+BANK[Y11+"s1"].push(
+ L2("قواعد الاشتقاق",["(س^ن)\u2032 = ن س^(ن−1).","(أ ر)\u2032 = أ ر\u2032 و(ر + ك)\u2032 = ر\u2032 + ك\u2032.","(ر ك)\u2032 = ر\u2032 ك + ر ك\u2032."],["(س³)\u2032 = 3س².","(5س)\u2032 = 5."],"قواعد الاشتقاق تُحسب بسرعة."),
+ L2("مماس منحنى",["معادلة المماس عند أ: ع = ر\u2032(أ)(س − أ) + ر(أ).","الميل هو العدد المشتق.","نرسم المماس بنقطة وميل."],["ر = س² عند 1: ع = 2س − 1.","ر = س عند 0: ع = س."],"المماس يقرّب المنحنى محلياً."),
+ L2("اشتقاق وتغيرات دالة",["إذا ر\u2032 > 0 فالدالة تزايدية.","إذا ر\u2032 < 0 فتناقصية.","ر\u2032 = 0 عند نقاط قصوى محتملة."],["ر = س² − 4س: ر\u2032 = 2س − 4 ، صفر عند 2.","جدول التغيرات."],"إشارة المشتق تحدد اتجاه التغير."),
+ L2("اتجاه تغير متتالية",["حن+1 − حن > 0 ⟹ تزايدية.","أو نقارن حن+1/حن مع 1 للحدود الموجبة.","نستنتج من الصيغة."],["حن = 2ن: تزايدية.","حن = 1/ن: تناقصية."],"نقارن حداً بالذي بعده."),
+ L2("الاستدلال بالتراجع",["نحقق الخاصية عند ن = 1.","نفرض صحتها عند ن ونثبتها عند ن+1.","نستنتج الصحة لكل ن."],["1 + 2 + ... + ن = ن(ن+1)/2.","نبرهن على ن = 1."],"التراجع يثبت خاصية لكل عدد طبيعي."),
+ L2("الدوران",["الدوران مركزه وزاويته.","يحفظ الأطوال والزوايا.","نرسم الصورة بالكوس والمدور."],["دوران 90° مركزه م.","صورة المركز: نفسه."],"الدوران يحافظ على الأطوال."),
+ L2("معادلة دائرة",["الدائرة مركز (أ، ب) ونصف قطر ر.","(س − أ)² + (ع − ب)² = ر².","نستخرج المركز من المعادلة."],["(س−1)²+(ع−2)²=9: مركز (1,2) ونصف قطر 3.","س²+ع² = 4: مركز الأصل."],"معادلة الدائرة تأتي من المسافة."),
+ L2("الاحتمال الشرطي",["احتمال ب علماً أ = احتمال(أ∩ب) ÷ احتمال(أ).","نستعمل شجرة الاحتمالات.","نستقل الأحداث إذا لم يتأثر الاحتمال."],["احتمال(أ)=0,5 واحتمال(أ∩ب)=0,2: ح(ب|أ)=0,4.","سحب كرتين دون إرجاع."],"الاحتمال الشرطي يحسب بعد علم حدث."),
+ L2("الإحصاء: المتوسط والتباين",["المتوسط م = مجموع القيم ÷ عددها.","التباين متوسط مربعات الانحرافات.","الانحراف المعياري جذر التباين."],["قيم 1 و3 و5: م = 3 والتباين 8/3.","الانحراف 1,63."],"التباين يقيس تشتت القيم."),
+ L2("النهاية: مدخل",["نهاية دالة عند عدد هي القيمة التي تقترب منها.","نتعامل مع الجمع والضرب.","الحالات غير المعينة تحتاج معالجة."],["نهاية س+1 عند 2 = 3.","نهاية 1/س عند +∞ = 0."],"النهاية قيمة تقترب منها الدالة."));
+BANK[Y11+"s4"].push(
+ L2("حركة المقذوفات",["المقذوف يخضع للجاذبية فقط.","حركته أفقية منتظمة وعمودية متغيرة.","نحلل السرعة إلى مركبتين."],["رمية أفقية: السرعة الأفقية ثابتة.","أقصى ارتفاع عند انعدام السرعة العمودية."],"المقذوف حركتان متراكبتان."),
+ L2("قانون الجذب العام",["ق = ج × (ك₁ ك₂) ÷ ف².","القوة تتناقص بمربع المسافة.","وزن الجسم قوة جذب الأرض."],["تضاعف المسافة: القوة تقل 4 مرات.","ج ثابت الجذب."],"الجاذبية تربط الكتل."),
+ L2("الكمية المادية والمول",["المول يحوي 6,02×10²³ جسيماً.","ن = ك ÷ ك. المولية.","نستعمله لعدّ الذرات."],["12 غ كربون = 1 مول.","18 غ ماء = 1 مول."],"المول وحدة الكمية المادية."),
+ L2("التركيز المولي",["ت = ن ÷ حجم.","وحدته مول/ل.","نخفف المحلول بإضافة ماء."],["0,5 مول في 1 ل: 0,5 مول/ل.","1 مول في 2 ل: 0,5."],"التركيز المولي كمية المذاب في اللتر."),
+ L2("الأكسدة والإرجاع",["الأكسدة فقدان إلكترونات.","الإرجاع اكتساب إلكترونات.","يحدثان معاً."],["Fe → Fe²⁺ + 2e⁻ أكسدة.","Cu²⁺ + 2e⁻ → Cu إرجاع."],"تفاعل الأكسدة والإرجاع تبادل إلكترونات."));
+BANK[Y11+"s0"].push(
+ L2("الشعر الأندلسي",["ازدهر في الأندلس.","الموشحات والأزجال.","من الشعراء ابن زيدون."],["ما الموشح؟ شعر مقطعات.","اذكر شاعراً: ابن زيدون."],"الشعر الأندلسي تميز بالموشح."),
+ L2("الرسالة الأدبية",["تتبع بناء: تحية وموضوع وخاتمة.","أسلوبها أدبي.","من الكتّاب: الجاحظ."],["اكتب رسالة شكر أدبية.","حدد بداية الرسالة."],"الرسالة الأدبية نثر فني."),
+ L2("الشعر الحديث",["الشعر الحر ويعتمد التفعيلة.","التجديد في الصورة والموضوع.","من الأعلام: السياب والشابي."],["اذكر شاعراً تونسياً: الشابي.","ما التفعيلة؟ وحدة الوزن."],"الشعر الحديث جدّد الشكل."),
+ L2("المسرحية",["نص حواري للتمثيل.","فيها فصول ومشاهد.","من الكتّاب: توفيق الحكيم."],["ما الفصل؟ جزء كبير.","اكتب حواراً قصيراً."],"المسرحية حوار وحدث."),
+ L2("الأسلوب الحجاجي",["دعوى وحجج وأمثلة.","روابط منطقية.","هدفه الإقناع."],["اكتب حجتين.","ما الرابط في: لأن؟ سببي."],"الحجاج يقنع بحجج."));
+BANK[Y11+"s2"].push(
+ L("Le texte poétique moderne",["Le vers libre n'a pas de rime.","Les images sont fortes.","Le rythme suggère."],["Repère une image.","Y a-t-il une rime ?"],"La poésie moderne libère la forme.","poésie moderne lycée"),
+ L("La lettre",["Structure : lieu, date, formule d'appel.","Corps et conclusion.","Formule de politesse."],["Écris une lettre à un ami.","Repère la formule."],"La lettre suit une structure.","la lettre lycée"),
+ L("L'autobiographie",["Le narrateur raconte sa vie.","On utilise je.","Un pacte autobiographique."],["Raconte un souvenir.","Repère le pacte."],"L'autobiographie dit je.","autobiographie lycée"));
+BANK[Y11+"s3"].push(
+ L("Reported questions",["No question mark.","Normal word order: He asked where I lived.","Tenses shift back."],["She asked, 'Where are you?' → She asked where I was.","He asked if I was ready."],"Reported questions use statement order.","reported questions"),
+ L("Passive in different tenses",["Present: is made.","Past: was made.","Present perfect: has been made."],["The car ___ (build) → was built.","The work ___ (do) → has been done."],"The passive changes with tense.","passive tenses"),
+ L("Essay writing",["Introduction, body, conclusion.","One idea per paragraph.","Use linkers."],["Write an introduction.","Add a linker."],"An essay has three parts.","essay writing english"));
+BANK[Y11+"s5"]=[
+ L2("قوانين مندل",["ورث مندل الصفات من الأبوين.","الصفة السائدة والمتنحية.","نسبة 3 إلى 1 في الجيل الثاني."],["صفة سائدة: الطول.","هل المتنحية تظهر في الجيل الأول؟ لا."],"قوانين مندل أساس علم الوراثة."),
+ L2("المناعة",["الجسم يتعرف على المستضدات.","الأجسام المضادة تحييدها.","الذاكرة المناعية تحمي لاحقاً."],["ما اللقاح؟ يدرب المناعة.","ما المستضد؟ جسم غريب."],"المناعة تدافع بالأجسام المضادة."),
+ L2("الهرمونات والتنظيم",["الهرمون رسول كيميائي.","يفرز من غدد صماء.","الأنسولين ينظم السكر."],["أين ينتج الأنسولين؟ البنكرياس.","ما دوره؟ خفض السكر."],"الهرمونات تنظم الجسم."),
+ L2("التركيب الضوئي",["الضوء + ماء + CO₂ ⟹ غلوكوز + O₂.","في البلاستيدات الخضراء.","أساس السلسلة الغذائية."],["أين يحدث؟ البلاستيدات.","ما الناتج؟ غلوكوز وأكسجين."],"التركيب الضوئي يصنع الغذاء."),
+ L2("الأنزيمات",["الأنزيم بروتين يسرّع التفاعل.","نوعي للمادة.","يتأثر بالحرارة وpH."],["ما دور الأنزيم؟ تسريع.","هل يستهلك؟ لا."],"الأنزيمات محفزات حيوية.")];
+BANK[Y11+"s6"]=[
+ L2("الحرب العالمية الأولى",["بدأت سنة 1914.","التحالفات والصراع الاستعماري.","انتهت سنة 1918."],["متى بدأت؟ 1914.","ما سببها؟ تحالفات وتنافس."],"الحرب العالمية الأولى غيرت أوروبا."),
+ L2("الثورة الروسية",["قامت سنة 1917.","أسقطت القيصر.","تأسس الاتحاد السوفياتي."],["متى؟ 1917.","من القيصر؟ حاكم روسيا."],"الثورة الروسية غيّرت النظام."),
+ L2("الحرب العالمية الثانية",["بدأت سنة 1939.","انتهت 1945.","أنشئت الأمم المتحدة."],["متى انتهت؟ 1945.","ما المنظمة الجديدة؟ الأمم المتحدة."],"الحرب العالمية الثانية أعادت تشكيل العالم."),
+ L2("الحركة الوطنية التونسية",["قاومت الاحتلال الفرنسي.","قادها الحزب الدستوري وبورقيبة.","استقلت تونس سنة 1956."],["متى الاستقلال؟ 1956.","من قاد النضال؟ بورقيبة."],"النضال الوطني حقق الاستقلال.")];
+BANK[Y11+"s8"]=[L2("المتغيرات والبرمجة",["المتغير مكان لتخزين قيمة.","نعيّن له اسماً ونوعاً.","نستعمل الشروط."],["أنشئ متغيراً س = 5.","ماذا لو س > 3؟"],"المتغير يخزن بيانات.")];
+const Y12="tn|الثالثة ثانوي|";
+BANK[Y12+"s1"]=[
+ L2("النهاية والاستمرارية",["دالة مستمرة عند أ إذا نهايتها عند أ = ر(أ).","الدوال الحدودية مستمرة على ع.","نهاية مجموع = مجموع النهايتين."],["نهاية س² عند 2 = 4.","هل 1/س مستمرة عند 0؟ لا."],"الاستمرارية تعني عدم الانقطاع."),
+ L2("الدالة اللوغاريتمية النيبيرية",["لو س معرّفة لـ س > 0.","لو(أ ب) = لو أ + لو ب.","مشتقها 1/س."],["لو 1 = 0.","لو e = 1."],"اللوغاريتم عكس الأسية."),
+ L2("الدالة الأسية",["أس س معرّفة على ع.","(أس س)\u2032 = أس س.","أس (أ+ب) = أس أ × أس ب."],["أس 0 = 1.","مشتق أس 2س = 2 أس 2س."],"الأسية تساوي مشتقها."),
+ L2("الأعداد المركبة: الشكل الجبري",["ز = أ + ب ت حيث ت² = −1.","أ الجزء الحقيقي و ب التخيلي.","نجمع ونضرب كالحدوديات."],["(2+ت)+(1−ت) = 3.","(1+ت)(1−ت) = 2."],"الأعداد المركبة توسّع الحقيقية."),
+ L2("المرافق والطويلة",["مرافق أ + ب ت هو أ − ب ت.","الطويلة |ز| = √(أ² + ب²).","ز × مرافقه = |ز|²."],["|3 + 4ت| = 5.","مرافق 2 − ت: 2 + ت."],"الطويلة هي المسافة إلى الأصل."),
+ L2("الشكل المثلثي",["ز = ر(جتا θ + ت جا θ).","ر الطويلة و θ العمدة.","الضرب يجمع العمدتين."],["ز = 1+ت: ر = √2 ، θ = 45°.","ت: ر = 1 ، θ = 90°."],"الشكل المثلثي يسهل الضرب."),
+ L2("التكامل: مدخل",["التكامل يحسب مساحة تحت منحنى.","∫س دس = س²/2 + ثابت.","نطبق القاعدة بين حدين."],["∫₀¹ س دس = 1/2.","∫ 3 دس = 3س."],"التكامل عكس الاشتقاق."),
+ L2("نهاية متتالية",["إذا حن → ل فالمتتالية متقاربة.","المتتالية الهندسية تتقارب إن |ق| < 1.","نعتمد المقارنة."],["1/ن → 0.","(1/2)^ن → 0."],"التقارب نحو قيمة محددة."),
+ L2("القانون الثنائي",["تجربة برنولي: نجاح أو فشل.","ح(ك) = (ن ك) ب^ك (1−ب)^(ن−ك).","التوقع ن ب."],["رمي عملة 3 مرات: ح(2 وجوه) = 3/8.","ن=10 ، ب=0,5: التوقع 5."],"القانون الثنائي لتكرار تجارب مستقلة.")];
+BANK[Y12+"s4"]=[
+ L2("شحن وتفريغ مكثف",["المكثف يخزن شحنة.","السعة س = ش ÷ ت.","ثابت الزمن τ = ر × س."],["شحنة 4 ميكرو كولوم عند 2 فولت: س = 2 ميكرو فاراد.","τ = 1000 × 10⁻⁶ = 1 ميلي ثانية."],"المكثف يشحن ويفرغ أسياً."),
+ L2("الوشيعة",["الوشيعة تقاوم تغير التيار.","ت = ل (دش/دز).","الطاقة ½ ل ش²."],["ل = 1 هنري: ش = 2 أ: الطاقة 2 ج.","ما وحدة ل؟ هنري."],"الوشيعة تخزن طاقة مغناطيسية."),
+ L2("الاهتزازات الميكانيكية الحرة",["النواس المرن: ك ت = −ل س.","الدور ز = 2π√(ك/ل).","الطاقة ثابتة في غياب الاحتكاك."],["ك=1 ، ل=100: ز = 0,63 ث.","ما العلاقة بين التواتر والدور؟ مقلوبان."],"الاهتزاز الحر دوره ثابت."),
+ L2("الحركية الكيميائية",["السرعة تقيس تغير التركيز بالزمن.","العوامل: الحرارة والتركيز والحفاز.","الحفاز يسرع دون أن يستهلك."],["ارتفاع الحرارة يسرع التفاعل.","الحفاز لا يغير الناتج."],"للتفاعل سرعة تتأثر بعوامل."),
+ L2("التوازن الكيميائي",["التفاعل المحدود يبلغ توازناً.","ثابت التوازن ك = [النواتج]/[المتفاعلات].","نغيّر التوازن بتغيير الظروف."],["ك كبير: ناتج أكثر.","هل يتوقف التفاعل في التوازن؟ لا."],"التوازن ديناميكي."),
+ L2("الأحماض والأسس القوية والضعيفة",["الحمض القوي يتفكك كلياً.","الضعيف جزئياً.","pH = −لو[H₃O⁺]."],["HCl قوي.","CH₃COOH ضعيف."],"القوة تتعلق بدرجة التفكك.")];
+BANK[Y12+"s5"]=[
+ L2("تركيب البروتين",["النسخ ينتج ARN من ADN.","الترجمة تنتج البروتين.","الريبوزوم يربط الأحماض الأمينية."],["أين الترجمة؟ الريبوزوم.","ما الناتج؟ بروتين."],"المورثة تُترجم إلى بروتين."),
+ L2("الوراثة والتطور",["الطفرات تنتج تنوعاً.","الانتخاب الطبيعي يختار الأنسب.","تتغير الأنواع عبر الأجيال."],["ما مصدر التنوع؟ الطفرات.","من اقترح الانتخاب؟ داروين."],"التطور تغير الأنواع."),
+ L2("الانقباض العضلي",["الألياف العضلية تحوي أكتين وميوزين.","ATP يوفر الطاقة.","الانقباض انزلاق الخيوط."],["ما مصدر الطاقة؟ ATP.","ما الخيوط؟ أكتين وميوزين."],"العضلة تنقبض بانزلاق الخيوط."),
+ L2("المناعة النوعية",["اللمفاويات ب تنتج أجساماً مضادة.","اللمفاويات ت تقتل الخلايا المصابة.","الذاكرة تحمي."],["ما دور ب؟ أجسام مضادة.","ما دور ت؟ قتل المصابة."],"المناعة النوعية دقيقة وتتذكر.")];
+BANK[Y12+"s0"]=[
+ L2("أدب المهجر",["هاجر الأدباء العرب إلى الأمريكيتين.","الرابطة القلمية وجبران.","تميّز بالروح الرومانسية."],["من جبران؟ شاعر مهجري.","ما الرابطة؟ القلمية."],"أدب المهجر جدّد الأدب العربي."),
+ L2("النقد الأدبي",["النقد تقويم النص.","مناهجه: الفني والاجتماعي والنفسي.","نبني الحكم على الأدلة."],["انقد فقرة بوضوح.","ما المنهج؟ حدده."],"النقد حكم معلل."),
+ L2("القصة الحديثة",["تطورت مع الرواية.","من الأعلام: محمود المسعدي.","تعالج قضايا الإنسان."],["اذكر روائياً تونسياً: المسعدي.","ما موضوع القصة؟"],"القصة الحديثة مرآة المجتمع."),
+ L2("المقال الصحفي",["يعرض رأياً في قضية.","لغته مباشرة.","له عنوان ومقدمة وخاتمة."],["اكتب مقالاً قصيراً.","ما العنوان المناسب؟"],"المقال الصحفي واضح ومقنع.")];
+BANK[Y12+"s2"]=[
+ L("Le résumé de texte",["On lit pour dégager l'idée.","On reformule en réduisant au quart.","On garde l'enchaînement logique."],["Résume un paragraphe.","Quels connecteurs garder ?"],"Résumer, c'est réduire sans trahir.","résumé de texte lycée"),
+ L("Le roman du XIXe siècle",["Réalisme et naturalisme.","Balzac, Zola, Flaubert.","La société décrite."],["Cite un auteur réaliste.","Quel thème ?"],"Le roman du XIXe peint la société.","roman XIXe siècle"),
+ L("L'argumentation : plan",["Introduction avec problématique.","Parties avec arguments et exemples.","Conclusion."],["Écris une problématique.","Organise deux parties."],"Une dissertation suit un plan clair.","dissertation plan lycée")];
+BANK[Y12+"s3"]=[
+ L("Complex sentences",["Use conjunctions: although, while.","Subordinate clauses add detail.","Vary sentence length."],["Join the sentences with although.","Add a clause."],"Complex sentences join ideas.","complex sentences english"),
+ L("Writing an opinion essay",["State your opinion in the introduction.","Give reasons with examples.","Conclude by restating."],["Write a thesis.","Add two reasons."],"An opinion essay argues a viewpoint.","opinion essay english"),
+ L("Idioms",["An idiom has a figurative meaning.","Break a leg = good luck.","Learn idioms in context."],["Meaning of 'piece of cake'? easy.","Use an idiom."],"Idioms add color.","english idioms")];
+BANK[Y12+"s7"]=[
+ L2("ما الفلسفة؟",["الفلسفة محبة الحكمة.","تبدأ بالدهشة والسؤال.","تفحص الآراء بالعقل."],["اذكر سؤالاً فلسفياً.","ما أصل الكلمة؟ فيلو سوفيا."],"الفلسفة تساؤل عقلي."),
+ L2("الإنسان والحرية",["الحرية قدرة على الاختيار.","تقابلها الحتمية.","المسؤولية ثمن الحرية."],["هل نحن أحرار؟ نقاش.","ما علاقة الحرية بالمسؤولية؟"],"الحرية مرتبطة بالمسؤولية."),
+ L2("الوعي والشعور",["الوعي معرفة الذات.","الشعور واللاشعور.","فرويد واللاوعي."],["ما اللاوعي؟ ما لا ندركه.","من فرويد؟ محلل نفسي."],"الوعي يعرف ذاته."),
+ L2("اللغة والفكر",["اللغة أداة للتواصل والفكر.","هل نفكر دون لغة؟","اللغة تنقل المعرفة."],["اذكر وظيفة للغة.","هل الصمت فكر؟"],"اللغة والفكر متلازمان."),
+ L2("الحقيقة والعلم",["الحقيقة مطابقة الواقع.","العلم يتحقق بالتجربة.","الحقيقة نسبية أم مطلقة؟"],["ما معيار الحقيقة؟","هل العلم يقين؟"],"العلم يبحث عن الحقيقة بالتجربة."),
+ L2("الأخلاق والقيم",["الأخلاق قواعد السلوك.","القيم: العدل والصدق.","الضمير الأخلاقي."],["ما القيمة؟ معيار.","اذكر قيمة: العدل."],"الأخلاق تنظم السلوك.")];
+BANK[Y12+"s6"]=[
+ L2("الحرب الباردة",["صراع بين الولايات المتحدة والاتحاد السوفياتي.","سباق التسلح والفضاء.","انتهت بسقوط جدار برلين سنة 1989."],["متى سقط الجدار؟ 1989.","من القطبان؟ أمريكا والاتحاد."],"الحرب الباردة صراع قطبين."),
+ L2("التنمية والتخلف",["التنمية تحسين ظروف المعيشة.","مؤشراتها: الدخل والتعليم والصحة.","تفاوت بين الشمال والجنوب."],["اذكر مؤشراً: متوسط العمر.","ما الجنوب؟ دول نامية."],"التنمية تقاس بمؤشرات."),
+ L2("العولمة",["تواصل وتبادل عالمي.","وسائلها: الاتصال والتجارة.","لها فوائد وتحديات."],["اذكر فائدة: سهولة الاتصال.","اذكر تحدياً: الهوية."],"العولمة تقرب العالم وتطرح تحديات.")];
+BANK[Y12+"s1"].push(
+ L2("المساحة بين منحنيين",["المساحة = ∫ (ر − ك) دس بين حدّين حيث ر ≥ ك.","نجد حدود التكامل بتقاطع المنحنيين.","نأخذ القيمة المطلقة عند الحاجة."],["بين ع = س و ع = س² من 0 إلى 1: 1/6.","المساحة موجبة دائماً."],"التكامل يحسب المساحة بين منحنيين."),
+ L2("الأعداد المركبة والهندسة",["ز تمثل نقطة في المستوي.","|ز₂ − ز₁| هي المسافة.","الضرب في ت دوران 90°."],["|ز − 2| = 3: دائرة مركزها 2.","ز → ت ز: دوران."],"الأعداد المركبة تصف التحويلات."),
+ L2("معادلة تفاضلية بسيطة",["ع\u2032 = ك ع حلها ع = أ أس (ك س).","نحدد الثابت بشرط ابتدائي.","تنمذج النمو والتضاؤل."],["ع\u2032 = 2ع ، ع(0)=1: ع = أس 2س.","ع\u2032 = −ع: تناقص أسي."],"المعادلة التفاضلية ربط الدالة بمشتقها."));
+BANK[Y12+"s4"].push(
+ L2("الدارة RLC",["الدارة فيها مقاومة ووشيعة ومكثف.","تتذبذب شحنة المكثف.","الاضمحلال بالمقاومة."],["غياب المقاومة: تذبذب حر.","ما سبب الاضمحلال؟ المقاومة."],"RLC دارة متذبذبة."),
+ L2("الأمواج الميكانيكية",["الموجة تنقل الطاقة دون نقل المادة.","الطول الموجي = السرعة × الدور.","طولية وعرضية."],["سرعة 340 م/ث وتواتر 340: طول 1 م.","الصوت موجة طولية."],"الموجة تنقل الاضطراب."));
+BANK[Y12+"s5"].push(L2("الانقسام الاختزالي",["ينتج أمشاجاً بنصف الصبغيات.","يحدث في الغدد التناسلية.","يمنح التنوع بالعبور."],["كم خلية ناتجة؟ أربع.","ما الغاية؟ نصف الصبغيات."],"الانقسام الاختزالي يعطي الأمشاج."));
+BANK[Y12+"s0"].push(L2("الشعر العربي المعاصر",["تحرر من القافية الواحدة.","موضوعات إنسانية ووطنية.","من الأعلام: أدونيس ونزار."],["اذكر شاعراً معاصراً: نزار.","ما الشعر الحر؟ التفعيلة."],"الشعر المعاصر يجدد الشكل."));
+BANK[Y12+"s2"].push(L("Le théâtre de l'absurde",["Beckett et Ionesco.","Dialogues sans logique.","Critique du sens."],["Repère un non-sens.","Quel effet ?"],"L'absurde exprime la perte de sens.","théâtre de l'absurde lycée"));
+BANK[Y12+"s3"].push(L("Writing a formal letter",["Formal greeting and closing.","Clear purpose in the first paragraph.","Polite language."],["Write the first line.","Choose a closing."],"A formal letter is clear and polite.","formal letter english"));
+BANK[Y12+"s8"]=[
+ L2("قواعد البيانات",["قاعدة البيانات جداول مترابطة.","المفتاح الأساسي يميز السجل.","نستعلم بـ SQL."],["ما المفتاح الأساسي؟ معرّف فريد.","اكتب استعلام SELECT."],"قواعد البيانات تنظم المعلومات."),
+ L2("الحلقات في البرمجة",["الحلقة تكرر تعليمات.","حلقة for وwhile.","نتجنب الحلقات اللانهائية."],["اطبع الأعداد 1 إلى 5.","ما شرط التوقف؟"],"الحلقة تكرر الأوامر.")];
+const Y13="tn|البكالوريا (رياضيات · علوم تجريبية · اقتصاد وتصرف · تقنية · إعلامية · آداب)|";
+BANK[Y13+"s1"]=[
+ L2("نظرية القيم الوسيطة",["إذا كانت ر مستمرة على [أ، ب] تأخذ كل قيمة بين ر(أ) و ر(ب).","إذا تغيرت إشارتها فلها صفر.","نبرهن وجود حلول."],["ر(0)=−1 ، ر(1)=2: صفر في ]0,1[.","ر رتيبة: الحل وحيد."],"الدالة المستمرة لا تقفز."),
+ L2("التكامل بالتجزئة",["∫ ر ك\u2032 = ر ك − ∫ ر\u2032 ك.","نختار الحدّ الأسهل للاشتقاق.","مثال: ∫ س أس س دس."],["∫ س أس س = (س−1) أس س.","∫ لو س = س لو س − س."],"التجزئة تحوّل التكامل إلى أبسط."),
+ L2("المعادلة من الدرجة الثانية في المركبة",["Δ = ب² − 4أج.","إذا Δ < 0: الجذران مركبان مترافقان.","ز = (−ب ± ت √(−Δ)) ÷ (2أ)."],["ز² + 1 = 0: ±ت.","ز² − 2ز + 5 = 0: 1 ± 2ت."],"المركبة تحلّ كل معادلة تربيعية."),
+ L2("الهندسة في الفضاء",["المستقيم بنقطة ومتجه موجه.","المستوي بنقطة ومتجه ناظمي.","التعامد بالجداء السلمي."],["معادلة مستوٍ ناظمه (1,2,3) من الأصل: س+2ع+3ص = 0.","هل (1,0,0) و(0,1,0) متعامدان؟ نعم."],"الفضاء يوسع الهندسة التحليلية."),
+ L2("القسمة الإقليدية",["أ = ب ق + ر مع 0 ≤ ر < ب.","التوافقات: أ ≡ ب (mod ن).","نطبّقها في الحسابيات."],["17 = 5×3 + 2.","7 ≡ 1 (mod 3)."],"القسمة الإقليدية أساس الحسابيات."),
+ L2("المتتاليات المتجاورة",["حن تزايدية وبن تناقصية.","حن − بن → 0.","كلاهما يتقارب إلى نفس النهاية."],["حن=1−1/ن ، بن=1+1/ن.","النهاية 1."],"المتجاورتان تتقاربان معاً."),
+ L2("التوقع والتباين",["التوقع = مجموع القيم × احتمالاتها.","التباين = توقع مربع القيم − مربع التوقع.","الانحراف جذر التباين."],["نرد: التوقع 3,5.","تباينه 35/12."],"التوقع مركز المتغير العشوائي.")];
+BANK[Y13+"s4"]=[
+ L2("التفكك الإشعاعي",["النواة غير المستقرة تتفكك.","ن = ن₀ أس (−λ ز).","عمر النصف ز½ = لو2/λ."],["عمر النصف 10 سنين: بعد 20 سنة يبقى الربع.","ما وحدة النشاط؟ بيكريل."],"التفكك أسي في الزمن."),
+ L2("الطاقة النووية",["الانشطار والاندماج.","طاقة = Δك × ج².","1 غ كتلة يعادل 9×10¹³ ج."],["الانشطار يشطر نواة ثقيلة.","الاندماج في الشمس."],"الطاقة النووية من نقص الكتلة."),
+ L2("الأسترة والتميؤ",["حمض + كحول ⇌ استر + ماء.","تفاعل بطيء ومحدود.","نسرع بالحفاز والحرارة."],["نسبة التقدم عند التوازن 67%.","الأسترة عكس التميؤ."],"الأسترة تفاعل توازني."),
+ L2("الخلايا الكهروكيميائية",["تحول الطاقة الكيميائية إلى كهربائية.","أنود وكاثود.","القنطرة الملحية."],["في الأنود الأكسدة.","ما دور القنطرة؟ توازن الشحنات."],"الخلية الغلفانية تولد تياراً."),
+ L2("الحيود الضوئي",["الضوء ينحرف عند شق ضيق.","θ = λ ÷ أ.","يثبت الطبيعة الموجية."],["شق أضيق: حيود أكبر.","ما يثبت الموجية؟ الحيود."],"الحيود دليل موجية الضوء.")];
+BANK[Y13+"s5"]=[
+ L2("الإخصاب والتكاثر عند الإنسان",["الإخصاب اتحاد النطفة بالبويضة.","تتكون اللقيحة.","تنقسم لتعطي جنيناً."],["أين الإخصاب؟ قناة فالوب.","ما الناتج؟ لقيحة."],"الإخصاب بداية التكوّن."),
+ L2("وراثة الإنسان",["الأعراض الوراثية بالمورثات.","الصبغي الجنسي XX و XY.","الأمراض الوراثية."],["جنس الذكر XY.","ما المتنحية؟ لا تظهر مع السائدة."],"الوراثة تفسر انتقال الصفات."),
+ L2("الإيكولوجيا والبيئة",["النظام البيئي وعوامله.","السلاسل والشبكات الغذائية.","الحفاظ على التوازن."],["من المنتج؟ النبات.","ما المحلل؟ الفطريات."],"البيئة شبكة علاقات.")];
+BANK[Y13+"s0"]=[
+ L2("الأدب الاجتماعي",["يعالج قضايا المجتمع.","من أعلامه نجيب محفوظ.","نقد الواقع."],["اذكر روائياً: محفوظ.","ما القضية؟"],"الأدب الاجتماعي مرآة الواقع."),
+ L2("أدب النهضة",["الإحياء مع البارودي.","استلهام التراث.","تجديد المعاني."],["من البارودي؟ رائد الإحياء.","ما الإحياء؟ بعث التراث."],"النهضة أعادت للشعر قوته."),
+ L2("مناقشة موضوع أدبي",["نفهم المطلوب.","نبني خطة بحجج وأمثلة.","نختم بموقف."],["حلل عبارة نقدية.","اكتب مقدمة."],"المناقشة تبنى على أدلة.")];
+BANK[Y13+"s2"]=[
+ L("La dissertation",["Problématique et plan.","Arguments illustrés.","Conclusion ouverte."],["Formule une problématique.","Écris une introduction."],"La dissertation argumente avec méthode.","dissertation bac"),
+ L("Le commentaire composé",["Lire et repérer les procédés.","Organiser en axes.","Citer le texte."],["Dégage deux axes.","Relève une figure."],"Le commentaire analyse la forme et le fond.","commentaire composé bac")];
+BANK[Y13+"s3"]=[
+ L("Argumentative essay for the Bac",["Introduce the issue.","Give arguments and counter-arguments.","Conclude with your view."],["Write an introduction.","Add a counter-argument."],"An argumentative essay balances views.","bac english essay"),
+ L("Summary writing",["Read and identify main ideas.","Rewrite in your words.","Respect the word limit."],["Summarize a paragraph.","Cut details."],"Summarizing keeps the essential.","summary writing english")];
+BANK[Y13+"s7"]=[
+ L2("الدولة والحق",["الدولة تنظم المجتمع.","الحق والواجب.","العدل أساس الملك."],["ما أصل الدولة؟","ما الحق؟ ما يُطالب به."],"الدولة تقوم على العدل."),
+ L2("العمل والتقنية",["العمل نشاط إنساني.","التقنية تيسره.","هل تحرّر أم تستعبد؟"],["اذكر فائدة التقنية.","ما خطرها؟ الاستلاب."],"التقنية وعد وتحدٍّ.")];
+BANK[Y13+"s1"].push(
+ L2("دراسة دالة لوغاريتمية",["نحدد المجال والنهايات.","نحسب المشتق ونبني جدول التغيرات.","نرسم المنحنى والمقاربات."],["ر(س) = لو س − س: المشتق 1/س − 1.","القيمة القصوى عند س = 1."],"الدراسة: مجال، نهايات، مشتق، جدول."),
+ L2("دراسة دالة أسية",["مجال الأسية ع.","المشتق يحوي أس س.","نحدد المقاربات."],["ر(س) = س أس −س: مشتقها (1−س) أس −س.","نهاية س أس −س = 0 عند +∞."],"الدالة الأسية تدرس كغيرها بالمشتق."),
+ L2("الدالة العكسية",["دالة رتيبة تقبل عكسية.","منحنى العكسية يناظر المنحنى بالنسبة للمنصف.","(ر⁻¹)\u2032 = 1/ر\u2032(ر⁻¹)."],["ر(س) = أس س: ر⁻¹ = لو.","مشتق لو س = 1/س."],"العكسية تعكس دور المتغيرين."),
+ L2("المركبة وهندسة المستوي",["ز تمثل نقطة والتحويلات بعمليات.","الدوران: ز\u2032 = أس(تθ) ز.","التحاكي: ز\u2032 = ك ز."],["صورة 1 بدوران 90°: ت.","ضعف: ز\u2032 = 2ز."],"المركبة تصف الدوران والتحاكي."),
+ L2("حجم جسم دوراني",["الحجم = π ∫ ر(س)² دس.","نحدد الحدين.","نحسب التكامل."],["ر = س على [0,1]: π/3.","حجم كرة نصف قطرها ر = 4π ر³/3."],"التكامل يحسب أحجام الدوران."),
+ L2("الاحتمال الكلي",["ح(ب) = Σ ح(ب|أ_ي) ح(أ_ي).","شجرة الاحتمالات.","نستعمله مع الأحداث المتنافية."],["صندوقان بنسب مختلفة.","نجمع الفروع."],"الاحتمال الكلي يجمع مسارات الشجرة."),
+ L2("المحل الهندسي",["مجموعة نقاط تحقق شرطاً.","|ز − أ| = |ز − ب|: المنصف العمودي.","|ز − أ| = ر: دائرة."],["|ز − 1| = 2: دائرة مركزها 1.","|ز| = |ز − 2|: المستقيم س = 1."],"المحل الهندسي مجموعة نقاط."),
+ L2("متتاليات ذات علاقة تراجعية",["حن+1 = ر(حن).","نستعمل الدالة والرسم.","نبرهن بالتراجع."],["حن+1 = حن/2 + 1 ، ح₀ = 0.","النهاية 2."],"العلاقة التراجعية تُدرس بالرسم والبرهان."));
+BANK[Y13+"s4"].push(
+ L2("الرنين",["ترددنا يساوي التردد الخاص.","السعة تبلغ الذروة.","مثال: جسر وراقصون."],["ما شرط الرنين؟ تساوي التردد.","ما أثر الاحتكاك؟ تخفض الذروة."],"الرنين ذروة استجابة."),
+ L2("الظاهرة الكهرضوئية",["الضوء يحرر إلكترونات من فلز.","طاقة الفوتون = ث تردد.","عتبة التردد."],["تحت العتبة لا انبعاث.","الشدة تغير العدد لا الطاقة."],"الظاهرة تثبت الطبيعة الجسيمية للضوء."),
+ L2("الأقمار الاصطناعية",["قوة الجذب تعطي حركة دائرية.","ع = √(ج ك ÷ ر).","قوانين كبلر."],["كلما ارتفع القمر قلت سرعته.","قمر ثابت: دوره 24 ساعة."],"الأقمار تتحرك بفعل الجاذبية."),
+ L2("معايرة حمض بأساس",["نضيف الأساس حتى التكافؤ.","ح × ك = ح' × ك'.","نكشف بكاشف ملون."],["20 مل HCl 0,1 م مع NaOH 0,1 م: 20 مل.","عند التكافؤ pH = 7 (قوي/قوي)."],"المعايرة تحدد التركيز."),
+ L2("التيار المتناوب",["جيبي: ش = ش_م جتا(ω ز).","القيمة الفعالة = ش_م ÷ √2.","مولد ومحول."],["220 فولت فعّال: الذروة 311.","التردد 50 هرتز."],"التيار المتناوب يتغير جيبياً."),
+ L2("الحركة في مجال كهربائي منتظم",["القوة = ش ق.","مسار الشحنة قطع مكافئ.","تطبيقات: الشاشات."],["شحنة بين صفيحتين: انحراف.","القوة موازية للمجال."],"المجال الكهربائي يحرف الشحنات."));
+BANK[Y13+"s5"].push(
+ L2("الاتصال العصبي",["السيالة العصبية كهربائية.","المشبك ناقل كيميائي.","الجهد الفعلي."],["ما الناقل؟ أستيل كولين.","أين المشبك؟ بين عصبونين."],"العصبون ينقل الرسالة."),
+ L2("الصفائح التكتونية",["الغلاف الصخري صفائح.","حدود متباعدة ومتقاربة.","الزلازل والبراكين."],["أين الزلزال؟ عند الحدود.","ما الحدود المتقاربة؟ تصادم."],"الصفائح تفسر الزلازل."),
+ L2("الأنسولين والسكري",["الأنسولين يخفض السكر.","السكري عند نقصه.","العلاج بالحقن."],["أين ينتج؟ البنكرياس.","ما الحل؟ حقن الأنسولين."],"الأنسولين ينظم السكر."),
+ L2("التنفس والتخمر",["التنفس يحتاج أكسجين.","التخمر بدونه.","النواتج مختلفة."],["مخمرة الخميرة: كحول.","عضلة بلا أكسجين: لبنيك."],"التخمر طاقة بلا أكسجين."));
+BANK[Y13+"s0"].push(
+ L2("أدب المقاومة",["أدب يرافق النضال.","يعبّر عن الهوية.","من الأعلام: محمود درويش."],["من درويش؟ شاعر فلسطيني.","ما الغرض؟ المقاومة."],"أدب المقاومة صوت الشعوب."),
+ L2("المقال الأدبي الحجاجي",["مقدمة بإشكال.","حجج مع شواهد.","خاتمة بموقف."],["اكتب إشكالاً.","اختر شاهداً."],"الحجاج الأدبي بشواهد."),
+ L2("التفعيلة والقصيدة الحرة",["التفعيلة وحدة الإيقاع.","الشطر الحر.","السطر الشعري."],["حدد التفعيلة.","كم تفعيلة في السطر؟"],"الحر يتحرر من عدد التفعيلات."));
+BANK[Y13+"s2"].push(
+ L("La poésie engagée",["Le poète défend une cause.","Ton et images.","Résistance et liberté."],["Repère la cause.","Quel ton ?"],"La poésie engagée porte une cause.","poésie engagée"),
+ L("Le roman contemporain",["Narration éclatée.","Point de vue multiple.","Thèmes de l'identité."],["Repère le narrateur.","Quel thème ?"],"Le roman contemporain explore l'identité.","roman contemporain"));
+BANK[Y13+"s3"].push(L("Cause and effect writing",["Name the cause.","Show the effect.","Use linkers: because, therefore."],["Write a cause sentence.","Add a result."],"Link causes and effects clearly.","cause and effect writing"));
+BANK[Y13+"s7"].push(
+ L2("الفن والجمال",["الجمال تجربة حسية وفكرية.","الفن تعبير.","هل الجمال ذاتي؟"],["ما الفن؟ إبداع جمالي.","هل نحكم بالذوق؟"],"الفن يعبر عن الجمال."),
+ L2("التاريخ والزمن",["التاريخ ذاكرة الإنسان.","الزمن الخطي والدائري.","هل نتعلم من التاريخ؟"],["ما الزمن؟","ما فائدة التاريخ؟ العبرة."],"التاريخ يربط الماضي بالحاضر."));
+const subjectsOf=(p,lv)=>{
+ if(p=="tn"&&lv=="السنة 1 ابتدائي")return TN1;
+ const gi=DATA[p].groups.findIndex(g=>g.levels.includes(lv));
+ return (SUBJ[p][gi]||[]).map((n,i)=>({id:"s"+i,name:n,icon:ICONS[n]||"📘",lessons:BANK[p+"|"+lv+"|s"+i]||[]}));
+};
+const lessonsOf=(p,lv,sid)=>{const b=(subjectsOf(p,lv).find(s=>s.id==sid)||{lessons:[]}).lessons;return b.concat(S.extra[p+lv+sid]||[])};
+const canSee=l=>true;
+function go(p){path=p;render();scrollTo({top:0,behavior:"smooth"})}
+
+/* ===================== 4) العرض ===================== */
+function home(){
+ let lv=0,ls=0;Object.entries(DATA).forEach(([p,d])=>d.groups.forEach(g=>g.levels.forEach(l=>{lv++;subjectsOf(p,l).forEach(x=>ls+=lessonsOf(p,l,x.id).length)})));
+ const F=[["🧭","تسلسل رسمي","البرنامج ← السنة ← المادة ← الدرس بلا خلط."],["🪄","شرح خطوة بخطوة","لغة بسيطة مع أمثلة وملخصات مركّزة."],["🎨","رسوم من صنع المنصة","مخططات SVG توضّح فكرة الدرس."],["🎬","فيديوهات منتقاة","روابط شروحات ممتعة تدعم الفهم."],["⚡","بحث فوري","ابحث بين البرامج والمواد والدروس."],["💎","باقات مرنة","الدروس الأساسية مجانية، والشرح الموسّع والفيديوهات بالاشتراك."]];
+ return `<section class="hero2"><div class="orb o1"></div><div class="orb o2"></div><span class="pill">✦ منصة تعليمية بلا حدود</span>
+ <h1>تعلّم من أربع مدارس<br>في <em>مكان واحد</em></h1>
+ <p>المناهج التونسية والبريطانية والفرنسية والأمريكية بدروس مفصّلة ومنظّمة، من أول سنة حتى البكالوريا.</p>
+ <div class="cta"><button class="btn g" onclick="document.getElementById('programs').scrollIntoView({behavior:'smooth'})">ابدأ رحلتك</button><button class="btn o" onclick="showPlans()">الباقات</button></div></section>
+ <div class="strip rv"><div><b data-n="4">0</b>برامج تعليمية</div><div><b data-n="${lv}">0</b>سنة دراسية</div><div><b data-n="${ls}">0</b>درس مدرج</div><div><b data-n="3">0</b>أنظمة دفع وباقات</div></div>
+ <h2 class="sec rv" id="programs">اختر برنامجك<small>أربع مدارس، طريق واحد واضح</small></h2>
+ <div class="grid rv">`+Object.entries(DATA).map(([k,d])=>`<div class="card" style="--c:${d.c}" tabindex="0" onclick="go(['${k}'])" onkeydown="if(event.key=='Enter')go(['${k}'])"><div class="art">${pat()}<span style="position:relative">${d.icon}</span></div><div class="b"><h3>${d.name}</h3><small>${d.sub}</small></div></div>`).join("")+`</div>
+ <h2 class="sec rv">كيف تعمل المنصة<small>ثلاث خطوات فقط</small></h2>
+ <div class="steps rv"><div class="st"><i>1</i><h3>اختر</h3><p>البرنامج والسنة والمادة.</p></div><div class="st"><i>2</i><h3>تعلّم</h3><p>شرح مفصّل وأمثلة ورسوم.</p></div><div class="st"><i>3</i><h3>رسّخ</h3><p>ملخصات وفيديوهات داعمة.</p></div></div>
+ <h2 class="sec rv">لماذا هذه المنصة<small>كل ما تحتاجه للتعلّم الجاد</small></h2>
+ <div class="feats rv">`+F.map(x=>`<div class="ft"><div class="ic">${x[0]}</div><h3>${x[1]}</h3><p>${x[2]}</p></div>`).join("")+`</div>
+ <div class="band rv"><h2>جاهز لتبدأ؟</h2><p>كل الدروس الأساسية مجانية. اشترك للشرح الموسّع والفيديوهات.</p><button class="btn g" onclick="showPlans()">شاهد الباقات</button></div>`;
+}
+function fx(){
+ const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in2");io.unobserve(e.target)}}),{threshold:.12});
+ document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+ document.querySelectorAll("[data-n]").forEach(el=>{const n=+el.dataset.n;let t0=null;const st=ts=>{t0=t0||ts;const k=Math.min(1,(ts-t0)/1200);el.textContent=Math.round(n*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(st)};requestAnimationFrame(st)});
+ document.querySelectorAll(".card .art").forEach(a=>{const c=a.parentElement;c.onmousemove=e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(700px) rotateY(${x*8}deg) rotateX(${-y*8}deg) translateY(-6px)`};c.onmouseleave=()=>c.style.transform=""});
+}
+function crumbs(){const [p,g,lv,sid]=path;const a=[["الرئيسية",[]]];
+ if(p)a.push([DATA[p].name,[p]]);if(lv)a.push([lv,[p,g,lv]]);if(sid)a.push([subjectsOf(p,lv).find(s=>s.id==sid)?.name,path.slice(0,4)]);
+ return `<nav class="crumbs">`+a.map((x,i)=>`<a onclick='go(${JSON.stringify(x[1])})'>${x[0]}</a>${i<a.length-1?" ‹":""}`).join(" ")+`</nav>`}
+function render(){
+ const [p,g,lv,sid,lid]=path;let h="";
+ if(!p){
+  h=home();
+ }else if(!lv){
+  const d=DATA[p];h=crumbs()+`<h2>${d.name}</h2>`+d.groups.map((gr,gi)=>`<h3>${gr.g}</h3><div class="grid">`+gr.levels.map(l=>`<div class="card" style="--c:${d.c}" tabindex="0" onclick='go(["${p}",${gi},${JSON.stringify(l)}])'><div class="b"><h3>${l}</h3><small>${subjectsOf(p,l).length} مواد · ${subjectsOf(p,l).reduce((a,x)=>a+lessonsOf(p,l,x.id).length,0)} دروس مدرجة</small></div></div>`).join("")+`</div>`).join("");
+ }else if(!sid){
+  const ss=subjectsOf(p,lv);h=crumbs()+`<h2>${lv}</h2>`+(ss.length?`<div class="grid">`+ss.map(s=>`<div class="card" style="--c:${DATA[p].c}" tabindex="0" onclick='go(["${p}",${g},${JSON.stringify(lv)},"${s.id}"])'><div class="art">${s.icon}</div><div class="b"><h3>${s.name}</h3><small>${lessonsOf(p,lv,s.id).length} دروس</small></div></div>`).join("")+`</div>`:`<p>لم تُدرَج دروس هذه السنة بعد. أضفها من لوحة الإدارة أو في الخطوة التالية من البناء.</p>`);
+ }else if(!lid&&lid!==0){
+  h=crumbs()+(lessonsOf(p,lv,sid).length?"":`<p>لا توجد دروس مدرجة لهذه المادة بعد. أضفها من لوحة الإدارة.</p>`)+`<div class="grid">`+lessonsOf(p,lv,sid).map((l,i)=>`<div class="card" tabindex="0" onclick='go(["${p}",${g},${JSON.stringify(lv)},"${sid}",${i}])'><div class="b"><span class="tag f">أساسي مجاني</span><h3>الدرس ${i+1}: ${l.t}</h3></div></div>`).join("")+`</div>`;
+ }else{
+  const l=lessonsOf(p,lv,sid)[lid];h=crumbs()+(canSee(l)?`<article class="lesson"><h2>${l.t}</h2>
+  ${l.diagram&&DIAG[l.diagram]?`<div class="fig">${DIAG[l.diagram]()}</div>`:""}
+  <h4>الشرح خطوة بخطوة</h4><ol>${l.steps.map(s=>`<li>${s}</li>`).join("")}</ol>
+  <h4>أمثلة تطبيقية</h4>${l.ex.map(e=>`<div class="ex">${e}</div>`).join("")}
+  <h4>الملخص</h4><div class="sum">${l.sum}</div>
+  ${S.plan!="free"?`<h4>الشرح الموسّع</h4><div>${l.more||"سيُضاف الشرح الموسّع لهذا الدرس قريباً."}</div><h4>فيديوهات خارجية منتقاة</h4><div class="vid">${(l.videos||[]).map(v=>`<a href="${v[1]}" target="_blank" rel="noopener">▶ ${v[0]}</a>`).join("")||"لا توجد روابط بعد."}</div>`:`<div class="lock" style="margin-top:22px;padding:22px"><h3>🔒 الشرح الموسّع والفيديوهات</h3><p>هذا القسم للمشتركين فقط. الدرس الأساسي أعلاه مجاني بالكامل.</p><button class="btn g" onclick="showPlans()">اختر باقة</button></div>`}</article>`
+  :`<div class="lock"><h2>🔒 درس للمشتركين</h2><p>اشترك لفتح كل الدروس المميزة.</p><button class="btn g" onclick="showPlans()">اختر باقة</button></div>`);
+ }
+ app.innerHTML=`<div class="view">${h}</div>`;
+ $("#planBtn").textContent="باقتي: "+PLANS.find(x=>x.id==S.plan).name;drawUser();fx();
+}
+function showPlans(){
+ app.innerHTML=`<div class="view"><h2>الباقات والاشتراكات</h2><div class="plans">`+PLANS.map(x=>`<div class="plan ${x.best?"best":""}"><h3>${x.name}</h3><div class="p">${x.price?"$"+x.price:"0"}<small>${x.per}</small></div><ul>${x.perks.map(k=>`<li>✓ ${k}</li>`).join("")}</ul>${S.plan==x.id?`<b>باقتك الحالية</b>`:`<button class="btn ${x.best?"g":""}" onclick="buy('${x.id}')">${x.price?"اشترك":"استخدم المجاني"}</button>`}</div>`).join("")+`</div></div>`;
+}
+function buy(id){const p=PLANS.find(x=>x.id==id);if(!p.price){S.plan="free";save();return showPlans()}pending=p;$("#payT").textContent=`الدفع: ${p.name} ($${p.price})`;pay.showModal()}
+function charge(){
+ /* استبدل هذا بنداء حقيقي لبوابة الدفع من الخادم، ولا تحفظ بيانات البطاقة في المتصفح */
+ if(($("#cc").value.replace(/\s/g,"")).length<12||!$("#cn").value)return $("#payMsg").textContent="أدخل اسم حامل البطاقة ورقماً صحيحاً.";
+ S.plan=pending.id;S.sales.push({plan:pending.name,amt:pending.price,d:new Date().toLocaleDateString("ar")});save();pay.close();
+ ["#cn","#cc","#ce","#cv"].forEach(s=>$(s).value="");showPlans();
+}
+
+/* ===================== 5) لوحة الإدارة ===================== */
+function adminView(){
+ const rev=S.sales.reduce((a,s)=>a+s.amt,0);
+ app.innerHTML=`<div class="view"><h2>لوحة الإدارة</h2>
+ <p style="color:var(--mut)">تنبيه: احمِ هذه اللوحة بتسجيل دخول من الخادم قبل النشر.</p>
+ <div class="stats"><div class="stat"><b>$${rev}</b>إجمالي الأرباح</div><div class="stat"><b>${S.sales.length}</b>عدد الاشتراكات</div><div class="stat"><b>${Object.values(S.extra).flat().length}</b>دروس مضافة</div></div>
+ <h3>إضافة درس</h3>
+ <select id="aP" onchange="fillAdmin()">${Object.entries(DATA).map(([k,d])=>`<option value="${k}">${d.name}</option>`).join("")}</select><select id="aL" onchange="fillAdmin(1)"></select><select id="aS"></select>
+ <input id="aT" placeholder="عنوان الدرس"><textarea id="aSt" rows="4" placeholder="خطوات الشرح (خطوة في كل سطر)"></textarea>
+ <textarea id="aEx" rows="2" placeholder="الأمثلة (مثال في كل سطر)"></textarea><input id="aSm" placeholder="الملخص">
+ <textarea id="aMore" rows="3" placeholder="شرح موسّع (للمشتركين فقط)"></textarea><input id="aV" placeholder="رابط فيديو (https://…)"><label><input type="checkbox" id="aF" style="width:auto"> درس مجاني</label><br>
+ <button class="btn g" onclick="addLesson()">حفظ الدرس</button>
+ <h3>استيراد دروس دفعة واحدة (JSON)</h3>
+ <textarea id="imp" rows="5" placeholder='[{"p":"uk","lv":"Year 2","s":"s1","t":"عنوان","steps":["..."],"ex":["..."],"sum":"...","video":"https://...","free":false}]'></textarea>
+ <button class="btn o" onclick="importJSON()">استيراد</button>
+ <h3>سجل المبيعات</h3><table><tr><th>الباقة</th><th>المبلغ</th><th>التاريخ</th></tr>${S.sales.map(s=>`<tr><td>${s.plan}</td><td>$${s.amt}</td><td>${s.d}</td></tr>`).join("")||"<tr><td colspan=3>لا مبيعات بعد.</td></tr>"}</table></div>`;fillAdmin();
+}
+function fillAdmin(keep){const p=$("#aP").value,L=$("#aL");if(!keep)L.innerHTML=DATA[p].groups.flatMap(g=>g.levels).map(l=>`<option>${l}</option>`).join("");$("#aS").innerHTML=subjectsOf(p,L.value).map(x=>`<option value="${x.id}">${x.name}</option>`).join("")}
+function importJSON(){
+ try{const a=JSON.parse($("#imp").value);let n=0;
+  a.forEach(x=>{if(!DATA[x.p]||!x.t)return;const k=x.p+x.lv+x.s;(S.extra[k]=S.extra[k]||[]).push({id:"i"+Date.now()+n,t:x.t,free:x.free?1:0,steps:x.steps||[],ex:x.ex||[],sum:x.sum||"",more:x.more||"",videos:x.video?[["فيديو الدرس",x.video]]:[]});n++});
+  save();alert("تم استيراد "+n+" درس");adminView();
+ }catch(e){alert("صيغة JSON غير صحيحة")}
+}
+function addLesson(){
+ const k=$("#aP").value+$("#aL").value+$("#aS").value,t=$("#aT").value.trim(),v=$("#aV").value.trim();if(!t)return alert("أدخل عنوان الدرس");
+ const L=s=>$(s).value.split("\n").map(x=>x.trim()).filter(Boolean);
+ (S.extra[k]=S.extra[k]||[]).push({id:"x"+Date.now(),t,free:$("#aF").checked,steps:L("#aSt"),ex:L("#aEx"),sum:$("#aSm").value,more:$("#aMore").value,videos:v?[["فيديو الدرس",v]]:[]});
+ save();adminView();
+}
+
+/* ===================== 6) البحث الفوري ===================== */
+/* ===== تسجيل الدخول عبر Google =====
+ أنشئ Client ID من console.cloud.google.com (OAuth Web) وضعه هنا، وأضف نطاق موقعك في Authorized JavaScript origins.
+ مهم: تحقق من رمز الدخول (ID token) في الخادم قبل الوثوق بالهوية. */
+const GOOGLE_CLIENT_ID="YOUR_CLIENT_ID.apps.googleusercontent.com";
+/* ===== Firebase Authentication: نافذة اختيار حساب Google مثل Claude =====
+ أنشئ مشروعاً مجانياً في console.firebase.google.com وفعّل Google (وFacebook) ثم ضع إعدادات تطبيق الويب هنا. */
+const FIREBASE_CONFIG={apiKey:"AIzaSyBdQ68p77gzbMWyNtQg1Gawxj8YaX-XV3c",authDomain:"youssefmsd-61b19.firebaseapp.com",projectId:"youssefmsd-61b19",storageBucket:"youssefmsd-61b19.firebasestorage.app",messagingSenderId:"705423031048",appId:"1:705423031048:web:45dcf79e2c91e4f23acabd"};
+let FA=null;
+function fbReady(){
+ if(FA)return true;
+ if(FIREBASE_CONFIG.apiKey.startsWith("YOUR_")||!window.firebase)return false;
+ firebase.initializeApp(FIREBASE_CONFIG);FA=firebase.auth();
+ FA.onAuthStateChanged(u=>{if(u&&!S.user){S.user={name:u.displayName||u.email||"مستخدم",email:u.email||"",picture:u.photoURL||"",provider:"firebase"};save();$("#login").hidden=true;render()}});
+ return true;
+}
+function fbAuth(kind){
+ if(!fbReady())return showSetup(kind);
+ const p=kind=="g"?new firebase.auth.GoogleAuthProvider():new firebase.auth.FacebookAuthProvider();
+ if(kind=="g")p.setCustomParameters({prompt:"select_account"});
+ FA.signInWithPopup(p).then(r=>{const u=r.user;S.user={name:u.displayName||u.email||"مستخدم",email:u.email||"",picture:u.photoURL||"",provider:kind=="g"?"google":"facebook"};save();$("#login").hidden=true;render()})
+  .catch(e=>{$("#gnote").textContent=e.code=="auth/popup-closed-by-user"?"أُغلقت النافذة قبل إكمال الدخول.":"تعذّر تسجيل الدخول: "+(e.code||e.message)});
+}
+function initGoogle(){fbReady()}
+function gLogin(){
+ if(!FIREBASE_CONFIG.apiKey.startsWith("YOUR_"))return fbAuth("g");if(GOOGLE_CLIENT_ID.startsWith("YOUR_"))return showSetup("g");
+ if(!window.google||!google.accounts)return $("#gnote").textContent="تعذّر تحميل Google. تحقق من الاتصال وافتح الموقع عبر HTTPS.";
+ google.accounts.oauth2.initTokenClient({client_id:GOOGLE_CLIENT_ID,scope:"openid email profile",callback:r=>{
+  if(!r.access_token)return;
+  fetch("https://www.googleapis.com/oauth2/v3/userinfo",{headers:{Authorization:"Bearer "+r.access_token}}).then(x=>x.json()).then(u=>{
+   S.user={name:u.name,email:u.email,picture:u.picture,provider:"google"};save();$("#login").hidden=true;render()}).catch(()=>$("#gnote").textContent="فشل تسجيل الدخول.")
+ }}).requestAccessToken();
+}
+function showSetup(k){
+ $("#sbody").innerHTML=`<h3>تفعيل الدخول بحساب ${k=="g"?"Google":"Facebook"}</h3>
+ <p style="color:var(--mut)">الزر يفتح نافذة اختيار الحساب مثل Claude، لكنه يحتاج مشروعاً خاصاً بك. الخطوات (مجانية):</p><ol>
+ <li>افتح console.firebase.google.com ← Add project.</li>
+ <li>Build ← Authentication ← Get started ← Sign-in method، وفعّل <b>Google</b>${k=="g"?"":" و<b>Facebook</b> (يطلب App ID وSecret من developers.facebook.com)"}.</li>
+ <li>Project settings ← Your apps ← أضف تطبيق Web ← انسخ <code>firebaseConfig</code> وضعه في <code>FIREBASE_CONFIG</code> داخل الكود.</li>
+ <li>Authentication ← Settings ← Authorized domains ← أضف نطاق موقعك (localhost مضاف تلقائياً).</li>
+ <li>استضف الملف على HTTPS (Netlify أو Vercel أو GitHub Pages).</li></ol>
+ <p>في الأثناء يمكنك استعمال الحساب المحلي أو الضيف.</p>`;
+ sdlg.showModal();
+}
+function localAcc(){
+ const n=$("#lname").value.trim(),m=$("#lmail").value.trim();
+ if(!n||!/^\S+@\S+\.\S+$/.test(m))return $("#gnote").textContent="أدخل اسماً وبريداً صحيحاً.";
+ S.user={name:n,email:m,picture:"",provider:"local"};save();$("#login").hidden=true;render();
+}
+window.onGoogleLibraryLoad=initGoogle;
+function onCred(r){
+ try{const b=r.credential.split(".")[1].replace(/-/g,"+").replace(/_/g,"/");
+  const u=JSON.parse(decodeURIComponent(escape(atob(b))));
+  S.user={name:u.name,email:u.email,picture:u.picture};save();$("#login").hidden=true;render();
+ }catch(e){$("#gnote").textContent="تعذّر تسجيل الدخول. حاول مرة أخرى."}
+}
+/* Facebook: أنشئ تطبيقاً من developers.facebook.com وفعّل Facebook Login وأضف نطاقك. يلزم HTTPS. تحقق من الرمز في الخادم. */
+const FB_APP_ID="YOUR_FACEBOOK_APP_ID";
+window.fbAsyncInit=function(){if(!FB_APP_ID.startsWith("YOUR_"))FB.init({appId:FB_APP_ID,cookie:true,xfbml:false,version:"v21.0"})};
+function fbLogin(){
+ if(!FIREBASE_CONFIG.apiKey.startsWith("YOUR_"))return fbAuth("f");if(FB_APP_ID.startsWith("YOUR_"))return showSetup("f");if(!window.FB){$("#gnote").textContent="تعذّر تحميل Facebook. افتح الموقع عبر HTTPS.";return}
+ FB.login(r=>{if(!r.authResponse)return;FB.api("/me",{fields:"name,email,picture.width(100)"},u=>{
+  S.user={name:u.name,email:u.email||"",picture:(u.picture&&u.picture.data&&u.picture.data.url)||"",provider:"facebook"};save();$("#login").hidden=true;render()})},{scope:"public_profile,email"});
+}
+function guest(){S.user={name:"ضيف",email:"",picture:""};save();$("#login").hidden=true;render()}
+function logout(){S.user=null;save();try{FA&&FA.signOut()}catch(e){}try{google.accounts.id.disableAutoSelect()}catch(e){}$("#login").hidden=false;initGoogle()}
+function drawUser(){const u=S.user;$("#usr").innerHTML=u?`${u.picture?`<img src="${u.picture}" alt="" referrerpolicy="no-referrer">`:""}<span>${u.name}</span><button class="btn o" onclick="logout()">خروج</button>`:""}
+if(!S.user)$("#login").hidden=false;
+let HITS=[];
+function openHit(i){$("#q").value="";go(HITS[i][1])}
+$("#q").addEventListener("input",e=>{
+ const q=e.target.value.trim().toLowerCase();if(!q)return render();
+ HITS=[];
+ Object.entries(DATA).forEach(([p,d])=>{
+  if(d.name.toLowerCase().includes(q))HITS.push([d.name,[p]]);
+  d.groups.forEach((gr,gi)=>gr.levels.forEach(lv=>subjectsOf(p,lv).forEach(sb=>{
+   if(sb.name.toLowerCase().includes(q))HITS.push([d.name+" · "+lv+" · "+sb.name,[p,gi,lv,sb.id]]);
+   lessonsOf(p,lv,sb.id).forEach((l,i)=>{if(l.t.toLowerCase().includes(q))HITS.push([l.t+" — "+sb.name+" ("+lv+")",[p,gi,lv,sb.id,i]])});
+  })));
+ });
+ app.innerHTML=`<div class="view"><h3>نتائج البحث (${Math.min(HITS.length,40)})</h3>`+(HITS.slice(0,40).map((h,i)=>`<div class="card" style="margin-bottom:8px" onclick="openHit(${i})"><div class="b">${h[0]}</div></div>`).join("")||"لا نتائج. جرّب كلمة أخرى.")+`</div>`;
+});
+render();
+</script>
+</body>
+</html>
